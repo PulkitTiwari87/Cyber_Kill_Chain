@@ -1,0 +1,5001 @@
+rule_id,severity,event_type,src_ip_matches_ioc,failed_logins_count,stage
+528,14,network,0,0,Actions on Objectives
+570,8,syscheck,0,0,Installation
+3458,7,network,0,0,Delivery
+3661,4,network,1,0,Delivery
+5729,6,auth,0,25,Exploitation
+31459,3,network,0,0,Reconnaissance
+5788,5,auth,0,46,Exploitation
+5759,7,auth,0,7,Exploitation
+556,11,syscheck,0,0,Installation
+1387,3,syscheck,0,0,Weaponization
+5713,6,auth,0,30,Exploitation
+551,10,syscheck,0,0,Installation
+5770,8,auth,0,39,Exploitation
+100080,13,network,1,0,Command & Control
+1871,6,syscheck,0,0,Weaponization
+1389,4,syscheck,0,0,Weaponization
+1771,4,syscheck,0,0,Weaponization
+567,8,syscheck,0,0,Installation
+1957,6,syscheck,0,0,Weaponization
+100350,13,network,1,0,Command & Control
+31189,5,network,0,0,Reconnaissance
+567,11,syscheck,1,0,Installation
+31251,5,network,0,0,Reconnaissance
+31156,4,network,0,0,Reconnaissance
+31326,2,network,0,0,Reconnaissance
+5707,7,auth,0,12,Exploitation
+3418,4,network,0,0,Delivery
+1230,4,syscheck,0,0,Weaponization
+31027,4,network,0,0,Reconnaissance
+5733,5,auth,0,27,Exploitation
+100215,14,network,1,0,Command & Control
+3683,7,network,0,0,Delivery
+3960,6,network,0,0,Delivery
+100130,10,network,1,0,Command & Control
+575,9,syscheck,1,0,Installation
+525,13,network,1,0,Actions on Objectives
+581,7,syscheck,0,0,Installation
+5793,9,auth,0,49,Exploitation
+542,12,network,1,0,Actions on Objectives
+581,9,syscheck,1,0,Installation
+5765,6,auth,1,10,Exploitation
+5727,8,auth,0,34,Exploitation
+100330,11,network,1,0,Command & Control
+527,12,network,0,0,Actions on Objectives
+100224,10,network,1,0,Command & Control
+31282,3,network,0,0,Reconnaissance
+590,9,syscheck,0,0,Installation
+3648,5,network,0,0,Delivery
+3233,7,network,0,0,Delivery
+3373,7,network,0,0,Delivery
+31179,2,network,0,0,Reconnaissance
+1563,6,syscheck,0,0,Weaponization
+100294,11,network,1,0,Command & Control
+3112,4,network,0,0,Delivery
+31186,2,network,1,0,Reconnaissance
+5753,9,auth,0,5,Exploitation
+3637,5,network,0,0,Delivery
+1671,4,syscheck,0,0,Weaponization
+503,14,network,0,0,Actions on Objectives
+3400,6,network,1,0,Delivery
+583,9,syscheck,1,0,Installation
+31200,5,network,0,0,Reconnaissance
+552,10,syscheck,0,0,Installation
+5718,6,auth,0,23,Exploitation
+5795,8,auth,1,44,Exploitation
+517,12,network,0,0,Actions on Objectives
+5756,5,auth,0,35,Exploitation
+100297,12,network,1,0,Command & Control
+515,13,network,1,0,Actions on Objectives
+31499,5,network,0,0,Reconnaissance
+31303,3,network,0,0,Reconnaissance
+581,9,syscheck,0,0,Installation
+31098,4,network,0,0,Reconnaissance
+3403,7,network,0,0,Delivery
+31407,5,network,0,0,Reconnaissance
+5737,8,auth,0,29,Exploitation
+3152,4,network,0,0,Delivery
+100337,11,network,1,0,Command & Control
+100162,14,network,1,0,Command & Control
+31483,2,network,0,0,Reconnaissance
+100276,13,network,1,0,Command & Control
+502,12,network,1,0,Actions on Objectives
+31175,5,network,0,0,Reconnaissance
+100374,14,network,1,0,Command & Control
+3437,7,network,0,0,Delivery
+1276,4,syscheck,0,0,Weaponization
+31283,4,network,0,0,Reconnaissance
+597,9,syscheck,1,0,Installation
+31016,5,network,1,0,Reconnaissance
+595,11,syscheck,1,0,Installation
+5736,9,auth,0,35,Exploitation
+3699,4,network,0,0,Delivery
+570,7,syscheck,0,0,Installation
+1792,4,syscheck,0,0,Weaponization
+502,13,network,1,0,Actions on Objectives
+1287,5,syscheck,0,0,Weaponization
+100150,11,network,1,0,Command & Control
+526,13,network,1,0,Actions on Objectives
+1784,6,syscheck,0,0,Weaponization
+31392,4,network,0,0,Reconnaissance
+528,13,network,0,0,Actions on Objectives
+1866,4,syscheck,0,0,Weaponization
+31407,2,network,0,0,Reconnaissance
+535,12,network,1,0,Actions on Objectives
+31263,5,network,0,0,Reconnaissance
+100459,12,network,1,0,Command & Control
+514,13,network,1,0,Actions on Objectives
+521,14,network,0,0,Actions on Objectives
+1574,4,syscheck,0,0,Weaponization
+571,8,syscheck,1,0,Installation
+31179,3,network,0,0,Reconnaissance
+100490,13,network,1,0,Command & Control
+582,11,syscheck,0,0,Installation
+5704,8,auth,1,36,Exploitation
+5793,7,auth,0,20,Exploitation
+599,10,syscheck,1,0,Installation
+3656,7,network,0,0,Delivery
+5757,6,auth,0,27,Exploitation
+508,12,network,0,0,Actions on Objectives
+1633,3,syscheck,0,0,Weaponization
+533,13,network,1,0,Actions on Objectives
+31487,2,network,0,0,Reconnaissance
+588,11,syscheck,1,0,Installation
+502,13,network,1,0,Actions on Objectives
+3996,5,network,0,0,Delivery
+100219,14,network,1,0,Command & Control
+548,13,network,1,0,Actions on Objectives
+100499,14,network,1,0,Command & Control
+5715,6,auth,1,25,Exploitation
+535,12,network,1,0,Actions on Objectives
+100356,11,network,1,0,Command & Control
+1757,3,syscheck,0,0,Weaponization
+5733,8,auth,0,23,Exploitation
+1607,3,syscheck,0,0,Weaponization
+594,10,syscheck,1,0,Installation
+501,12,network,1,0,Actions on Objectives
+3851,7,network,0,0,Delivery
+3379,4,network,0,0,Delivery
+3426,4,network,0,0,Delivery
+31416,5,network,1,0,Reconnaissance
+5728,9,auth,0,6,Exploitation
+599,9,syscheck,0,0,Installation
+1775,3,syscheck,0,0,Weaponization
+1969,4,syscheck,0,0,Weaponization
+100417,12,network,1,0,Command & Control
+31390,5,network,0,0,Reconnaissance
+1492,5,syscheck,0,0,Weaponization
+585,7,syscheck,1,0,Installation
+31163,3,network,0,0,Reconnaissance
+3688,6,network,0,0,Delivery
+1998,6,syscheck,0,0,Weaponization
+531,12,network,1,0,Actions on Objectives
+31182,2,network,0,0,Reconnaissance
+3872,5,network,1,0,Delivery
+100083,10,network,1,0,Command & Control
+100396,12,network,1,0,Command & Control
+3176,7,network,0,0,Delivery
+31402,5,network,0,0,Reconnaissance
+5777,8,auth,0,20,Exploitation
+554,9,syscheck,1,0,Installation
+5784,8,auth,1,20,Exploitation
+31038,2,network,1,0,Reconnaissance
+1934,4,syscheck,0,0,Weaponization
+504,14,network,0,0,Actions on Objectives
+592,9,syscheck,0,0,Installation
+5708,6,auth,1,21,Exploitation
+587,11,syscheck,0,0,Installation
+31433,4,network,0,0,Reconnaissance
+578,11,syscheck,0,0,Installation
+550,10,syscheck,0,0,Installation
+524,12,network,1,0,Actions on Objectives
+5769,8,auth,0,48,Exploitation
+100166,12,network,1,0,Command & Control
+1857,5,syscheck,0,0,Weaponization
+502,12,network,0,0,Actions on Objectives
+1219,4,syscheck,0,0,Weaponization
+1659,6,syscheck,0,0,Weaponization
+590,7,syscheck,1,0,Installation
+5761,5,auth,0,29,Exploitation
+31421,2,network,1,0,Reconnaissance
+5744,9,auth,0,25,Exploitation
+100212,12,network,1,0,Command & Control
+5735,7,auth,0,22,Exploitation
+540,12,network,1,0,Actions on Objectives
+530,12,network,0,0,Actions on Objectives
+100373,12,network,1,0,Command & Control
+510,13,network,1,0,Actions on Objectives
+100459,13,network,1,0,Command & Control
+557,8,syscheck,0,0,Installation
+1647,4,syscheck,0,0,Weaponization
+5749,8,auth,0,45,Exploitation
+5763,7,auth,0,21,Exploitation
+31416,2,network,0,0,Reconnaissance
+5728,9,auth,1,10,Exploitation
+1882,6,syscheck,0,0,Weaponization
+596,7,syscheck,0,0,Installation
+100241,12,network,1,0,Command & Control
+554,7,syscheck,1,0,Installation
+1223,5,syscheck,0,0,Weaponization
+31266,2,network,0,0,Reconnaissance
+31341,4,network,0,0,Reconnaissance
+582,8,syscheck,0,0,Installation
+500,12,network,1,0,Actions on Objectives
+505,12,network,0,0,Actions on Objectives
+504,13,network,0,0,Actions on Objectives
+572,11,syscheck,1,0,Installation
+1457,5,syscheck,0,0,Weaponization
+31084,3,network,0,0,Reconnaissance
+31050,2,network,0,0,Reconnaissance
+100448,10,network,1,0,Command & Control
+1347,5,syscheck,0,0,Weaponization
+525,13,network,1,0,Actions on Objectives
+100117,12,network,1,0,Command & Control
+3305,7,network,1,0,Delivery
+5704,7,auth,0,27,Exploitation
+536,12,network,1,0,Actions on Objectives
+1074,5,syscheck,0,0,Weaponization
+537,13,network,1,0,Actions on Objectives
+1097,4,syscheck,0,0,Weaponization
+100334,12,network,1,0,Command & Control
+3446,5,network,0,0,Delivery
+100480,13,network,1,0,Command & Control
+100246,11,network,1,0,Command & Control
+3080,4,network,0,0,Delivery
+1183,3,syscheck,0,0,Weaponization
+1784,6,syscheck,0,0,Weaponization
+5787,9,auth,1,6,Exploitation
+592,9,syscheck,0,0,Installation
+3110,4,network,0,0,Delivery
+510,13,network,1,0,Actions on Objectives
+5703,5,auth,1,7,Exploitation
+3092,7,network,0,0,Delivery
+1050,5,syscheck,0,0,Weaponization
+554,8,syscheck,0,0,Installation
+571,11,syscheck,1,0,Installation
+590,10,syscheck,0,0,Installation
+1944,4,syscheck,0,0,Weaponization
+1812,5,syscheck,0,0,Weaponization
+31281,2,network,0,0,Reconnaissance
+100238,12,network,1,0,Command & Control
+547,12,network,0,0,Actions on Objectives
+1803,3,syscheck,0,0,Weaponization
+31354,2,network,1,0,Reconnaissance
+521,13,network,1,0,Actions on Objectives
+5786,6,auth,1,18,Exploitation
+3311,6,network,0,0,Delivery
+522,13,network,0,0,Actions on Objectives
+544,13,network,1,0,Actions on Objectives
+100226,12,network,1,0,Command & Control
+524,14,network,0,0,Actions on Objectives
+5773,5,auth,1,26,Exploitation
+1125,6,syscheck,0,0,Weaponization
+31144,2,network,0,0,Reconnaissance
+5709,7,auth,0,22,Exploitation
+535,14,network,1,0,Actions on Objectives
+1622,6,syscheck,0,0,Weaponization
+31235,4,network,0,0,Reconnaissance
+555,10,syscheck,1,0,Installation
+1442,6,syscheck,0,0,Weaponization
+3876,5,network,0,0,Delivery
+31436,3,network,0,0,Reconnaissance
+100111,13,network,1,0,Command & Control
+100330,10,network,1,0,Command & Control
+502,14,network,0,0,Actions on Objectives
+585,8,syscheck,1,0,Installation
+3003,6,network,1,0,Delivery
+31093,5,network,0,0,Reconnaissance
+100440,11,network,1,0,Command & Control
+510,13,network,0,0,Actions on Objectives
+593,11,syscheck,0,0,Installation
+100323,12,network,1,0,Command & Control
+5796,8,auth,0,5,Exploitation
+1653,6,syscheck,0,0,Weaponization
+100292,12,network,1,0,Command & Control
+535,12,network,0,0,Actions on Objectives
+3672,5,network,0,0,Delivery
+1260,5,syscheck,0,0,Weaponization
+1171,4,syscheck,0,0,Weaponization
+589,8,syscheck,0,0,Installation
+536,12,network,0,0,Actions on Objectives
+31458,4,network,0,0,Reconnaissance
+534,13,network,0,0,Actions on Objectives
+31068,3,network,0,0,Reconnaissance
+1333,3,syscheck,0,0,Weaponization
+3136,5,network,0,0,Delivery
+3512,7,network,0,0,Delivery
+5763,9,auth,0,45,Exploitation
+563,10,syscheck,0,0,Installation
+586,11,syscheck,0,0,Installation
+100409,13,network,1,0,Command & Control
+31236,3,network,0,0,Reconnaissance
+539,13,network,1,0,Actions on Objectives
+3636,5,network,0,0,Delivery
+514,12,network,0,0,Actions on Objectives
+31224,4,network,0,0,Reconnaissance
+100308,12,network,1,0,Command & Control
+505,13,network,0,0,Actions on Objectives
+507,13,network,1,0,Actions on Objectives
+5714,9,auth,0,34,Exploitation
+526,12,network,1,0,Actions on Objectives
+31096,2,network,0,0,Reconnaissance
+532,13,network,1,0,Actions on Objectives
+100321,11,network,1,0,Command & Control
+559,7,syscheck,0,0,Installation
+580,10,syscheck,0,0,Installation
+5755,9,auth,0,33,Exploitation
+503,12,network,1,0,Actions on Objectives
+3094,6,network,0,0,Delivery
+5725,7,auth,0,24,Exploitation
+3253,5,network,0,0,Delivery
+100199,11,network,1,0,Command & Control
+100362,13,network,1,0,Command & Control
+1140,6,syscheck,0,0,Weaponization
+100209,10,network,1,0,Command & Control
+31110,5,network,0,0,Reconnaissance
+5799,8,auth,1,41,Exploitation
+541,12,network,1,0,Actions on Objectives
+508,13,network,0,0,Actions on Objectives
+563,7,syscheck,1,0,Installation
+500,13,network,0,0,Actions on Objectives
+575,10,syscheck,0,0,Installation
+31000,4,network,0,0,Reconnaissance
+3935,6,network,0,0,Delivery
+31308,2,network,0,0,Reconnaissance
+31116,3,network,0,0,Reconnaissance
+524,13,network,0,0,Actions on Objectives
+100385,11,network,1,0,Command & Control
+3417,6,network,0,0,Delivery
+3954,7,network,1,0,Delivery
+100151,10,network,1,0,Command & Control
+505,12,network,1,0,Actions on Objectives
+31176,2,network,0,0,Reconnaissance
+100153,13,network,1,0,Command & Control
+1468,3,syscheck,0,0,Weaponization
+516,12,network,0,0,Actions on Objectives
+5785,8,auth,0,44,Exploitation
+31326,2,network,0,0,Reconnaissance
+100214,12,network,1,0,Command & Control
+3951,6,network,0,0,Delivery
+100284,10,network,1,0,Command & Control
+578,9,syscheck,0,0,Installation
+100370,11,network,1,0,Command & Control
+1501,6,syscheck,0,0,Weaponization
+31113,3,network,0,0,Reconnaissance
+503,12,network,1,0,Actions on Objectives
+588,9,syscheck,0,0,Installation
+1978,4,syscheck,0,0,Weaponization
+1379,3,syscheck,0,0,Weaponization
+527,13,network,0,0,Actions on Objectives
+557,7,syscheck,1,0,Installation
+3983,6,network,0,0,Delivery
+557,7,syscheck,1,0,Installation
+3050,4,network,0,0,Delivery
+1802,6,syscheck,0,0,Weaponization
+100287,12,network,1,0,Command & Control
+5736,9,auth,0,22,Exploitation
+509,14,network,0,0,Actions on Objectives
+520,14,network,1,0,Actions on Objectives
+568,10,syscheck,1,0,Installation
+1513,3,syscheck,0,0,Weaponization
+504,14,network,1,0,Actions on Objectives
+501,14,network,0,0,Actions on Objectives
+511,12,network,0,0,Actions on Objectives
+100255,10,network,1,0,Command & Control
+1052,6,syscheck,0,0,Weaponization
+3499,5,network,0,0,Delivery
+31201,3,network,0,0,Reconnaissance
+100214,10,network,1,0,Command & Control
+1114,3,syscheck,0,0,Weaponization
+100008,11,network,1,0,Command & Control
+574,7,syscheck,0,0,Installation
+3493,7,network,0,0,Delivery
+594,8,syscheck,0,0,Installation
+3837,5,network,0,0,Delivery
+1355,3,syscheck,0,0,Weaponization
+100033,10,network,1,0,Command & Control
+574,8,syscheck,1,0,Installation
+591,11,syscheck,0,0,Installation
+505,14,network,1,0,Actions on Objectives
+1267,3,syscheck,0,0,Weaponization
+31308,4,network,0,0,Reconnaissance
+31409,2,network,0,0,Reconnaissance
+1557,6,syscheck,0,0,Weaponization
+1821,5,syscheck,0,0,Weaponization
+31306,2,network,0,0,Reconnaissance
+1028,3,syscheck,0,0,Weaponization
+3295,6,network,0,0,Delivery
+31186,4,network,0,0,Reconnaissance
+100097,14,network,1,0,Command & Control
+31249,5,network,0,0,Reconnaissance
+3738,7,network,0,0,Delivery
+100364,12,network,1,0,Command & Control
+1200,4,syscheck,0,0,Weaponization
+1500,3,syscheck,0,0,Weaponization
+31295,2,network,0,0,Reconnaissance
+592,8,syscheck,0,0,Installation
+3130,5,network,0,0,Delivery
+5750,6,auth,0,41,Exploitation
+5758,7,auth,1,21,Exploitation
+1568,5,syscheck,0,0,Weaponization
+31302,5,network,0,0,Reconnaissance
+3775,6,network,1,0,Delivery
+536,13,network,1,0,Actions on Objectives
+100199,10,network,1,0,Command & Control
+1088,6,syscheck,0,0,Weaponization
+525,12,network,0,0,Actions on Objectives
+1046,6,syscheck,0,0,Weaponization
+1015,5,syscheck,0,0,Weaponization
+31406,3,network,0,0,Reconnaissance
+1390,4,syscheck,0,0,Weaponization
+506,12,network,0,0,Actions on Objectives
+1826,5,syscheck,0,0,Weaponization
+567,10,syscheck,1,0,Installation
+1442,4,syscheck,0,0,Weaponization
+516,13,network,0,0,Actions on Objectives
+3619,7,network,0,0,Delivery
+3804,6,network,0,0,Delivery
+522,14,network,0,0,Actions on Objectives
+31003,2,network,0,0,Reconnaissance
+567,7,syscheck,1,0,Installation
+1107,4,syscheck,0,0,Weaponization
+1310,5,syscheck,0,0,Weaponization
+1545,4,syscheck,0,0,Weaponization
+3758,4,network,0,0,Delivery
+3890,6,network,0,0,Delivery
+598,11,syscheck,0,0,Installation
+5756,8,auth,1,14,Exploitation
+100408,13,network,1,0,Command & Control
+550,7,syscheck,0,0,Installation
+100375,11,network,1,0,Command & Control
+5717,9,auth,0,5,Exploitation
+595,7,syscheck,0,0,Installation
+31343,5,network,0,0,Reconnaissance
+1804,3,syscheck,0,0,Weaponization
+592,10,syscheck,0,0,Installation
+545,14,network,1,0,Actions on Objectives
+583,7,syscheck,1,0,Installation
+5758,8,auth,1,49,Exploitation
+100329,12,network,1,0,Command & Control
+1824,4,syscheck,0,0,Weaponization
+31240,3,network,0,0,Reconnaissance
+100004,14,network,1,0,Command & Control
+100046,10,network,1,0,Command & Control
+31098,5,network,1,0,Reconnaissance
+591,9,syscheck,1,0,Installation
+100144,12,network,1,0,Command & Control
+3997,4,network,0,0,Delivery
+524,12,network,1,0,Actions on Objectives
+100356,11,network,1,0,Command & Control
+3616,7,network,0,0,Delivery
+5728,5,auth,0,38,Exploitation
+5741,5,auth,0,29,Exploitation
+560,9,syscheck,0,0,Installation
+5778,7,auth,1,30,Exploitation
+1453,3,syscheck,0,0,Weaponization
+5747,9,auth,1,17,Exploitation
+31113,5,network,0,0,Reconnaissance
+100348,12,network,1,0,Command & Control
+1322,6,syscheck,0,0,Weaponization
+1039,5,syscheck,0,0,Weaponization
+594,7,syscheck,1,0,Installation
+3335,7,network,0,0,Delivery
+3570,7,network,0,0,Delivery
+3556,4,network,1,0,Delivery
+5762,7,auth,1,11,Exploitation
+592,11,syscheck,1,0,Installation
+3030,6,network,0,0,Delivery
+3436,5,network,1,0,Delivery
+1355,4,syscheck,0,0,Weaponization
+100076,14,network,1,0,Command & Control
+5738,6,auth,0,31,Exploitation
+31232,2,network,0,0,Reconnaissance
+1699,6,syscheck,0,0,Weaponization
+584,9,syscheck,1,0,Installation
+1232,6,syscheck,0,0,Weaponization
+1830,6,syscheck,0,0,Weaponization
+5778,9,auth,0,8,Exploitation
+5795,8,auth,0,31,Exploitation
+31011,3,network,0,0,Reconnaissance
+100192,11,network,1,0,Command & Control
+3209,5,network,1,0,Delivery
+528,14,network,0,0,Actions on Objectives
+5775,9,auth,0,10,Exploitation
+514,14,network,0,0,Actions on Objectives
+1982,4,syscheck,0,0,Weaponization
+1429,4,syscheck,0,0,Weaponization
+553,7,syscheck,0,0,Installation
+31038,4,network,0,0,Reconnaissance
+560,10,syscheck,1,0,Installation
+513,13,network,0,0,Actions on Objectives
+3706,4,network,1,0,Delivery
+5792,9,auth,1,41,Exploitation
+3083,5,network,0,0,Delivery
+552,9,syscheck,0,0,Installation
+5737,6,auth,0,29,Exploitation
+5717,8,auth,0,12,Exploitation
+5745,5,auth,1,12,Exploitation
+526,13,network,1,0,Actions on Objectives
+5770,7,auth,1,48,Exploitation
+573,10,syscheck,1,0,Installation
+5745,5,auth,0,11,Exploitation
+31381,5,network,0,0,Reconnaissance
+31165,5,network,0,0,Reconnaissance
+521,13,network,0,0,Actions on Objectives
+551,9,syscheck,1,0,Installation
+31071,2,network,0,0,Reconnaissance
+1365,5,syscheck,0,0,Weaponization
+537,14,network,0,0,Actions on Objectives
+31288,5,network,0,0,Reconnaissance
+3213,6,network,0,0,Delivery
+31075,2,network,0,0,Reconnaissance
+515,13,network,1,0,Actions on Objectives
+5719,5,auth,0,36,Exploitation
+1864,4,syscheck,0,0,Weaponization
+31288,2,network,0,0,Reconnaissance
+31076,5,network,0,0,Reconnaissance
+501,13,network,0,0,Actions on Objectives
+1685,4,syscheck,0,0,Weaponization
+1142,4,syscheck,0,0,Weaponization
+1886,6,syscheck,0,0,Weaponization
+31359,4,network,0,0,Reconnaissance
+3901,4,network,1,0,Delivery
+530,12,network,1,0,Actions on Objectives
+5707,6,auth,0,24,Exploitation
+100110,12,network,1,0,Command & Control
+506,14,network,1,0,Actions on Objectives
+5705,6,auth,1,7,Exploitation
+540,13,network,1,0,Actions on Objectives
+3977,5,network,0,0,Delivery
+5712,5,auth,1,23,Exploitation
+545,12,network,1,0,Actions on Objectives
+581,9,syscheck,0,0,Installation
+100401,12,network,1,0,Command & Control
+100036,10,network,1,0,Command & Control
+3642,7,network,0,0,Delivery
+3444,4,network,0,0,Delivery
+532,14,network,1,0,Actions on Objectives
+31349,2,network,0,0,Reconnaissance
+573,10,syscheck,1,0,Installation
+5719,8,auth,0,36,Exploitation
+31419,3,network,0,0,Reconnaissance
+5765,6,auth,1,43,Exploitation
+1754,5,syscheck,0,0,Weaponization
+1245,3,syscheck,0,0,Weaponization
+5702,9,auth,0,25,Exploitation
+532,14,network,1,0,Actions on Objectives
+5793,6,auth,0,18,Exploitation
+1374,3,syscheck,0,0,Weaponization
+587,11,syscheck,0,0,Installation
+100315,14,network,1,0,Command & Control
+513,14,network,0,0,Actions on Objectives
+5701,5,auth,0,32,Exploitation
+1162,3,syscheck,0,0,Weaponization
+550,10,syscheck,0,0,Installation
+572,9,syscheck,1,0,Installation
+100269,11,network,1,0,Command & Control
+559,10,syscheck,1,0,Installation
+31132,5,network,0,0,Reconnaissance
+5700,5,auth,0,24,Exploitation
+5736,9,auth,0,48,Exploitation
+5778,8,auth,0,24,Exploitation
+1333,4,syscheck,0,0,Weaponization
+31292,5,network,0,0,Reconnaissance
+31118,4,network,0,0,Reconnaissance
+554,7,syscheck,1,0,Installation
+100011,11,network,1,0,Command & Control
+5752,6,auth,1,47,Exploitation
+100481,10,network,1,0,Command & Control
+1796,3,syscheck,0,0,Weaponization
+530,14,network,0,0,Actions on Objectives
+1918,6,syscheck,0,0,Weaponization
+100339,14,network,1,0,Command & Control
+5779,6,auth,0,12,Exploitation
+1340,3,syscheck,0,0,Weaponization
+507,12,network,1,0,Actions on Objectives
+100004,11,network,1,0,Command & Control
+31310,4,network,1,0,Reconnaissance
+1413,4,syscheck,0,0,Weaponization
+1144,4,syscheck,0,0,Weaponization
+539,12,network,1,0,Actions on Objectives
+3839,4,network,0,0,Delivery
+31000,4,network,1,0,Reconnaissance
+100052,14,network,1,0,Command & Control
+31089,3,network,0,0,Reconnaissance
+1703,4,syscheck,0,0,Weaponization
+508,12,network,0,0,Actions on Objectives
+31175,2,network,0,0,Reconnaissance
+580,7,syscheck,0,0,Installation
+1380,4,syscheck,0,0,Weaponization
+100131,12,network,1,0,Command & Control
+100481,11,network,1,0,Command & Control
+590,9,syscheck,1,0,Installation
+31343,3,network,0,0,Reconnaissance
+31212,4,network,0,0,Reconnaissance
+1710,5,syscheck,0,0,Weaponization
+568,10,syscheck,1,0,Installation
+31304,5,network,0,0,Reconnaissance
+5789,7,auth,0,18,Exploitation
+1961,4,syscheck,0,0,Weaponization
+31002,2,network,0,0,Reconnaissance
+1453,6,syscheck,0,0,Weaponization
+578,8,syscheck,0,0,Installation
+583,11,syscheck,0,0,Installation
+5714,7,auth,1,10,Exploitation
+100497,13,network,1,0,Command & Control
+3426,4,network,1,0,Delivery
+3335,6,network,0,0,Delivery
+524,14,network,0,0,Actions on Objectives
+503,12,network,0,0,Actions on Objectives
+100274,11,network,1,0,Command & Control
+100380,13,network,1,0,Command & Control
+595,9,syscheck,1,0,Installation
+5734,6,auth,0,22,Exploitation
+1944,3,syscheck,0,0,Weaponization
+5789,5,auth,0,11,Exploitation
+543,13,network,0,0,Actions on Objectives
+580,7,syscheck,1,0,Installation
+1951,6,syscheck,0,0,Weaponization
+5767,5,auth,0,49,Exploitation
+1558,5,syscheck,0,0,Weaponization
+571,11,syscheck,1,0,Installation
+31025,2,network,0,0,Reconnaissance
+1632,3,syscheck,0,0,Weaponization
+1583,6,syscheck,0,0,Weaponization
+31153,4,network,0,0,Reconnaissance
+1663,5,syscheck,0,0,Weaponization
+5759,6,auth,1,23,Exploitation
+5773,5,auth,0,9,Exploitation
+548,14,network,1,0,Actions on Objectives
+1672,5,syscheck,0,0,Weaponization
+566,11,syscheck,1,0,Installation
+5770,7,auth,0,18,Exploitation
+574,8,syscheck,0,0,Installation
+520,13,network,0,0,Actions on Objectives
+1373,3,syscheck,0,0,Weaponization
+540,12,network,0,0,Actions on Objectives
+523,13,network,0,0,Actions on Objectives
+5789,6,auth,1,49,Exploitation
+100035,14,network,1,0,Command & Control
+31163,4,network,0,0,Reconnaissance
+31378,3,network,0,0,Reconnaissance
+5712,5,auth,1,9,Exploitation
+5726,9,auth,0,12,Exploitation
+1066,4,syscheck,0,0,Weaponization
+5757,7,auth,0,6,Exploitation
+543,13,network,1,0,Actions on Objectives
+31290,3,network,0,0,Reconnaissance
+5707,8,auth,0,9,Exploitation
+578,7,syscheck,0,0,Installation
+1445,4,syscheck,0,0,Weaponization
+31054,5,network,0,0,Reconnaissance
+5707,8,auth,0,34,Exploitation
+572,10,syscheck,1,0,Installation
+100004,13,network,1,0,Command & Control
+5764,5,auth,0,24,Exploitation
+100405,11,network,1,0,Command & Control
+531,12,network,0,0,Actions on Objectives
+5737,8,auth,1,18,Exploitation
+5796,6,auth,0,45,Exploitation
+551,9,syscheck,0,0,Installation
+31330,4,network,0,0,Reconnaissance
+525,13,network,0,0,Actions on Objectives
+100418,12,network,1,0,Command & Control
+521,12,network,1,0,Actions on Objectives
+1011,5,syscheck,0,0,Weaponization
+31041,3,network,0,0,Reconnaissance
+3157,7,network,0,0,Delivery
+100133,12,network,1,0,Command & Control
+513,12,network,0,0,Actions on Objectives
+584,8,syscheck,0,0,Installation
+3465,5,network,1,0,Delivery
+1536,4,syscheck,0,0,Weaponization
+31252,3,network,0,0,Reconnaissance
+513,12,network,1,0,Actions on Objectives
+100237,14,network,1,0,Command & Control
+5702,7,auth,0,29,Exploitation
+583,11,syscheck,0,0,Installation
+31078,5,network,0,0,Reconnaissance
+5731,8,auth,0,18,Exploitation
+5717,9,auth,0,10,Exploitation
+592,8,syscheck,1,0,Installation
+3286,6,network,0,0,Delivery
+1777,3,syscheck,0,0,Weaponization
+1381,5,syscheck,0,0,Weaponization
+1252,5,syscheck,0,0,Weaponization
+508,14,network,0,0,Actions on Objectives
+31098,2,network,0,0,Reconnaissance
+100493,12,network,1,0,Command & Control
+515,12,network,1,0,Actions on Objectives
+5739,5,auth,0,33,Exploitation
+5735,8,auth,1,41,Exploitation
+5762,9,auth,0,31,Exploitation
+5785,9,auth,0,9,Exploitation
+100182,11,network,1,0,Command & Control
+100218,14,network,1,0,Command & Control
+100229,14,network,1,0,Command & Control
+1470,4,syscheck,0,0,Weaponization
+504,12,network,0,0,Actions on Objectives
+575,8,syscheck,1,0,Installation
+567,11,syscheck,1,0,Installation
+5780,7,auth,0,15,Exploitation
+520,14,network,0,0,Actions on Objectives
+1509,6,syscheck,0,0,Weaponization
+1563,6,syscheck,0,0,Weaponization
+5781,7,auth,0,33,Exploitation
+100041,14,network,1,0,Command & Control
+1396,3,syscheck,0,0,Weaponization
+31191,2,network,0,0,Reconnaissance
+31128,3,network,0,0,Reconnaissance
+582,8,syscheck,1,0,Installation
+5720,8,auth,0,38,Exploitation
+3725,7,network,0,0,Delivery
+31443,4,network,0,0,Reconnaissance
+3580,7,network,1,0,Delivery
+536,12,network,1,0,Actions on Objectives
+31086,4,network,0,0,Reconnaissance
+3407,6,network,0,0,Delivery
+569,11,syscheck,0,0,Installation
+545,14,network,1,0,Actions on Objectives
+518,14,network,0,0,Actions on Objectives
+5750,7,auth,0,9,Exploitation
+100351,11,network,1,0,Command & Control
+100110,13,network,1,0,Command & Control
+31222,5,network,0,0,Reconnaissance
+31328,3,network,0,0,Reconnaissance
+3560,7,network,0,0,Delivery
+100104,10,network,1,0,Command & Control
+31377,4,network,0,0,Reconnaissance
+1777,3,syscheck,0,0,Weaponization
+5711,7,auth,1,17,Exploitation
+581,10,syscheck,0,0,Installation
+1782,3,syscheck,0,0,Weaponization
+1182,3,syscheck,0,0,Weaponization
+31487,4,network,0,0,Reconnaissance
+1984,4,syscheck,0,0,Weaponization
+100499,13,network,1,0,Command & Control
+593,9,syscheck,1,0,Installation
+584,8,syscheck,1,0,Installation
+538,12,network,1,0,Actions on Objectives
+31430,3,network,0,0,Reconnaissance
+100148,13,network,1,0,Command & Control
+3255,5,network,0,0,Delivery
+31021,5,network,0,0,Reconnaissance
+1769,3,syscheck,0,0,Weaponization
+564,10,syscheck,1,0,Installation
+514,14,network,0,0,Actions on Objectives
+5776,7,auth,1,37,Exploitation
+3702,5,network,0,0,Delivery
+579,10,syscheck,1,0,Installation
+596,8,syscheck,1,0,Installation
+31363,2,network,0,0,Reconnaissance
+5798,6,auth,0,29,Exploitation
+1404,6,syscheck,0,0,Weaponization
+100230,12,network,1,0,Command & Control
+3065,4,network,0,0,Delivery
+31499,5,network,0,0,Reconnaissance
+1313,4,syscheck,0,0,Weaponization
+5780,5,auth,1,24,Exploitation
+3911,6,network,1,0,Delivery
+100311,12,network,1,0,Command & Control
+553,11,syscheck,1,0,Installation
+1535,4,syscheck,0,0,Weaponization
+3153,4,network,0,0,Delivery
+100487,14,network,1,0,Command & Control
+1037,4,syscheck,0,0,Weaponization
+5759,5,auth,0,21,Exploitation
+506,12,network,1,0,Actions on Objectives
+3727,4,network,0,0,Delivery
+503,13,network,1,0,Actions on Objectives
+1669,4,syscheck,0,0,Weaponization
+3158,7,network,1,0,Delivery
+31318,3,network,0,0,Reconnaissance
+561,8,syscheck,1,0,Installation
+535,14,network,1,0,Actions on Objectives
+585,7,syscheck,0,0,Installation
+1830,6,syscheck,0,0,Weaponization
+31250,5,network,0,0,Reconnaissance
+3824,7,network,0,0,Delivery
+31400,3,network,0,0,Reconnaissance
+526,14,network,1,0,Actions on Objectives
+513,14,network,0,0,Actions on Objectives
+31089,5,network,0,0,Reconnaissance
+5760,6,auth,0,17,Exploitation
+3624,5,network,1,0,Delivery
+555,7,syscheck,1,0,Installation
+3756,6,network,0,0,Delivery
+100409,12,network,1,0,Command & Control
+578,11,syscheck,0,0,Installation
+559,11,syscheck,1,0,Installation
+1259,4,syscheck,0,0,Weaponization
+538,13,network,0,0,Actions on Objectives
+31279,2,network,0,0,Reconnaissance
+31181,3,network,0,0,Reconnaissance
+5756,8,auth,0,40,Exploitation
+579,10,syscheck,0,0,Installation
+100219,12,network,1,0,Command & Control
+527,13,network,1,0,Actions on Objectives
+1847,6,syscheck,0,0,Weaponization
+100478,11,network,1,0,Command & Control
+31204,3,network,0,0,Reconnaissance
+585,9,syscheck,0,0,Installation
+1874,3,syscheck,0,0,Weaponization
+553,8,syscheck,0,0,Installation
+505,14,network,0,0,Actions on Objectives
+1671,6,syscheck,0,0,Weaponization
+3147,7,network,0,0,Delivery
+520,13,network,1,0,Actions on Objectives
+5713,5,auth,0,25,Exploitation
+1580,5,syscheck,0,0,Weaponization
+525,12,network,1,0,Actions on Objectives
+31402,4,network,1,0,Reconnaissance
+5760,5,auth,0,8,Exploitation
+541,12,network,0,0,Actions on Objectives
+100288,10,network,1,0,Command & Control
+583,10,syscheck,1,0,Installation
+31422,3,network,0,0,Reconnaissance
+1965,4,syscheck,0,0,Weaponization
+100097,10,network,1,0,Command & Control
+1852,3,syscheck,0,0,Weaponization
+1021,6,syscheck,0,0,Weaponization
+31065,3,network,0,0,Reconnaissance
+3636,6,network,0,0,Delivery
+539,13,network,1,0,Actions on Objectives
+3649,6,network,0,0,Delivery
+548,14,network,0,0,Actions on Objectives
+5725,8,auth,1,26,Exploitation
+539,12,network,0,0,Actions on Objectives
+100115,13,network,1,0,Command & Control
+100410,14,network,1,0,Command & Control
+31167,3,network,0,0,Reconnaissance
+31446,3,network,0,0,Reconnaissance
+100386,13,network,1,0,Command & Control
+31041,5,network,0,0,Reconnaissance
+522,12,network,0,0,Actions on Objectives
+1426,5,syscheck,0,0,Weaponization
+560,10,syscheck,1,0,Installation
+5791,5,auth,0,25,Exploitation
+508,14,network,0,0,Actions on Objectives
+100103,11,network,1,0,Command & Control
+1827,6,syscheck,0,0,Weaponization
+100267,11,network,1,0,Command & Control
+515,14,network,0,0,Actions on Objectives
+3282,5,network,0,0,Delivery
+100416,13,network,1,0,Command & Control
+31007,2,network,0,0,Reconnaissance
+3612,7,network,0,0,Delivery
+100245,12,network,1,0,Command & Control
+31011,4,network,0,0,Reconnaissance
+31062,2,network,1,0,Reconnaissance
+579,11,syscheck,0,0,Installation
+5794,7,auth,0,31,Exploitation
+574,9,syscheck,1,0,Installation
+31403,3,network,0,0,Reconnaissance
+100132,12,network,1,0,Command & Control
+577,11,syscheck,0,0,Installation
+100433,12,network,1,0,Command & Control
+5743,5,auth,0,48,Exploitation
+5772,9,auth,0,26,Exploitation
+3587,7,network,0,0,Delivery
+577,8,syscheck,0,0,Installation
+584,10,syscheck,1,0,Installation
+3942,5,network,0,0,Delivery
+31278,5,network,0,0,Reconnaissance
+31324,5,network,0,0,Reconnaissance
+526,14,network,0,0,Actions on Objectives
+5715,6,auth,0,44,Exploitation
+5746,5,auth,0,5,Exploitation
+522,14,network,0,0,Actions on Objectives
+5757,5,auth,0,19,Exploitation
+520,14,network,0,0,Actions on Objectives
+595,10,syscheck,1,0,Installation
+5716,5,auth,1,17,Exploitation
+517,14,network,0,0,Actions on Objectives
+100250,12,network,1,0,Command & Control
+526,13,network,1,0,Actions on Objectives
+100037,13,network,1,0,Command & Control
+557,9,syscheck,0,0,Installation
+513,14,network,1,0,Actions on Objectives
+31280,5,network,0,0,Reconnaissance
+1613,5,syscheck,0,0,Weaponization
+100431,10,network,1,0,Command & Control
+3621,6,network,1,0,Delivery
+3712,7,network,0,0,Delivery
+513,14,network,0,0,Actions on Objectives
+3635,6,network,0,0,Delivery
+3942,7,network,0,0,Delivery
+100436,14,network,1,0,Command & Control
+5739,5,auth,0,37,Exploitation
+5788,7,auth,0,45,Exploitation
+3333,5,network,0,0,Delivery
+3067,7,network,1,0,Delivery
+31124,3,network,0,0,Reconnaissance
+515,12,network,1,0,Actions on Objectives
+31431,3,network,0,0,Reconnaissance
+3575,5,network,1,0,Delivery
+520,12,network,1,0,Actions on Objectives
+5766,8,auth,0,13,Exploitation
+558,10,syscheck,1,0,Installation
+1727,6,syscheck,0,0,Weaponization
+31007,2,network,0,0,Reconnaissance
+5753,8,auth,0,19,Exploitation
+31146,3,network,0,0,Reconnaissance
+100231,14,network,1,0,Command & Control
+3549,7,network,0,0,Delivery
+3131,6,network,0,0,Delivery
+5703,8,auth,0,26,Exploitation
+5765,6,auth,0,45,Exploitation
+31071,4,network,0,0,Reconnaissance
+100152,11,network,1,0,Command & Control
+31060,5,network,0,0,Reconnaissance
+3647,6,network,0,0,Delivery
+31440,2,network,0,0,Reconnaissance
+3423,5,network,0,0,Delivery
+569,7,syscheck,1,0,Installation
+100048,10,network,1,0,Command & Control
+100135,12,network,1,0,Command & Control
+5796,6,auth,0,46,Exploitation
+3821,5,network,0,0,Delivery
+598,7,syscheck,1,0,Installation
+588,7,syscheck,0,0,Installation
+3493,6,network,0,0,Delivery
+545,12,network,0,0,Actions on Objectives
+5718,8,auth,1,49,Exploitation
+5760,5,auth,1,43,Exploitation
+5768,5,auth,0,27,Exploitation
+100492,10,network,1,0,Command & Control
+519,13,network,1,0,Actions on Objectives
+1323,4,syscheck,0,0,Weaponization
+31126,5,network,0,0,Reconnaissance
+3750,7,network,0,0,Delivery
+31224,5,network,0,0,Reconnaissance
+540,14,network,1,0,Actions on Objectives
+528,12,network,1,0,Actions on Objectives
+1818,5,syscheck,0,0,Weaponization
+559,8,syscheck,0,0,Installation
+31376,4,network,0,0,Reconnaissance
+5769,7,auth,1,33,Exploitation
+100386,11,network,1,0,Command & Control
+31424,3,network,0,0,Reconnaissance
+3832,6,network,0,0,Delivery
+1356,3,syscheck,0,0,Weaponization
+100048,10,network,1,0,Command & Control
+523,12,network,1,0,Actions on Objectives
+5720,7,auth,0,39,Exploitation
+558,11,syscheck,1,0,Installation
+100187,13,network,1,0,Command & Control
+1799,5,syscheck,0,0,Weaponization
+3155,7,network,1,0,Delivery
+522,14,network,1,0,Actions on Objectives
+1824,4,syscheck,0,0,Weaponization
+5732,6,auth,0,41,Exploitation
+503,12,network,1,0,Actions on Objectives
+31192,4,network,0,0,Reconnaissance
+559,10,syscheck,0,0,Installation
+3426,6,network,0,0,Delivery
+100394,10,network,1,0,Command & Control
+31293,5,network,0,0,Reconnaissance
+1687,6,syscheck,0,0,Weaponization
+5764,8,auth,0,9,Exploitation
+100375,12,network,1,0,Command & Control
+3074,4,network,0,0,Delivery
+3429,5,network,1,0,Delivery
+3233,6,network,0,0,Delivery
+3124,6,network,0,0,Delivery
+1484,4,syscheck,0,0,Weaponization
+586,8,syscheck,0,0,Installation
+3086,5,network,0,0,Delivery
+5772,5,auth,0,21,Exploitation
+581,10,syscheck,1,0,Installation
+31304,2,network,0,0,Reconnaissance
+100308,12,network,1,0,Command & Control
+502,13,network,1,0,Actions on Objectives
+598,11,syscheck,0,0,Installation
+5720,8,auth,1,8,Exploitation
+3384,7,network,0,0,Delivery
+584,11,syscheck,1,0,Installation
+3995,6,network,0,0,Delivery
+3763,5,network,0,0,Delivery
+31151,3,network,0,0,Reconnaissance
+520,12,network,0,0,Actions on Objectives
+585,9,syscheck,0,0,Installation
+3116,5,network,0,0,Delivery
+596,10,syscheck,0,0,Installation
+100394,13,network,1,0,Command & Control
+566,10,syscheck,0,0,Installation
+1523,4,syscheck,0,0,Weaponization
+31370,4,network,0,0,Reconnaissance
+5751,6,auth,0,15,Exploitation
+31445,5,network,0,0,Reconnaissance
+3714,7,network,0,0,Delivery
+1464,5,syscheck,0,0,Weaponization
+563,9,syscheck,0,0,Installation
+3686,6,network,0,0,Delivery
+544,14,network,1,0,Actions on Objectives
+508,12,network,0,0,Actions on Objectives
+31368,2,network,0,0,Reconnaissance
+3574,5,network,0,0,Delivery
+562,11,syscheck,1,0,Installation
+1479,4,syscheck,0,0,Weaponization
+571,9,syscheck,1,0,Installation
+1809,6,syscheck,0,0,Weaponization
+100276,13,network,1,0,Command & Control
+1680,6,syscheck,0,0,Weaponization
+3695,5,network,1,0,Delivery
+534,14,network,1,0,Actions on Objectives
+1112,6,syscheck,0,0,Weaponization
+529,14,network,0,0,Actions on Objectives
+31291,2,network,0,0,Reconnaissance
+536,12,network,1,0,Actions on Objectives
+558,7,syscheck,1,0,Installation
+1702,6,syscheck,0,0,Weaponization
+508,13,network,1,0,Actions on Objectives
+100383,13,network,1,0,Command & Control
+100478,12,network,1,0,Command & Control
+3583,6,network,0,0,Delivery
+594,8,syscheck,0,0,Installation
+3122,5,network,0,0,Delivery
+31374,3,network,0,0,Reconnaissance
+100187,11,network,1,0,Command & Control
+1473,3,syscheck,0,0,Weaponization
+530,13,network,0,0,Actions on Objectives
+3903,6,network,1,0,Delivery
+100054,12,network,1,0,Command & Control
+100220,14,network,1,0,Command & Control
+500,12,network,0,0,Actions on Objectives
+100436,14,network,1,0,Command & Control
+568,11,syscheck,0,0,Installation
+31213,4,network,0,0,Reconnaissance
+531,13,network,1,0,Actions on Objectives
+1483,6,syscheck,0,0,Weaponization
+100051,13,network,1,0,Command & Control
+1013,4,syscheck,0,0,Weaponization
+5752,8,auth,0,27,Exploitation
+1011,5,syscheck,0,0,Weaponization
+513,13,network,1,0,Actions on Objectives
+1638,5,syscheck,0,0,Weaponization
+31203,2,network,0,0,Reconnaissance
+548,13,network,0,0,Actions on Objectives
+1785,6,syscheck,0,0,Weaponization
+100293,10,network,1,0,Command & Control
+523,13,network,1,0,Actions on Objectives
+31389,2,network,1,0,Reconnaissance
+577,9,syscheck,1,0,Installation
+3658,4,network,1,0,Delivery
+5767,8,auth,1,17,Exploitation
+3176,5,network,0,0,Delivery
+5750,9,auth,0,27,Exploitation
+1924,3,syscheck,0,0,Weaponization
+5790,5,auth,1,14,Exploitation
+522,12,network,0,0,Actions on Objectives
+3012,4,network,1,0,Delivery
+5710,5,auth,0,29,Exploitation
+100200,14,network,1,0,Command & Control
+5782,7,auth,0,46,Exploitation
+31100,3,network,1,0,Reconnaissance
+5740,7,auth,0,22,Exploitation
+100226,13,network,1,0,Command & Control
+31379,4,network,0,0,Reconnaissance
+1740,3,syscheck,0,0,Weaponization
+5730,6,auth,0,13,Exploitation
+100458,10,network,1,0,Command & Control
+5786,9,auth,0,13,Exploitation
+535,13,network,0,0,Actions on Objectives
+5769,8,auth,0,32,Exploitation
+100437,10,network,1,0,Command & Control
+5720,8,auth,0,17,Exploitation
+31048,3,network,0,0,Reconnaissance
+593,11,syscheck,1,0,Installation
+586,8,syscheck,0,0,Installation
+5713,6,auth,0,7,Exploitation
+537,12,network,1,0,Actions on Objectives
+100371,14,network,1,0,Command & Control
+3408,7,network,0,0,Delivery
+1229,3,syscheck,0,0,Weaponization
+5727,5,auth,0,16,Exploitation
+3501,4,network,0,0,Delivery
+529,12,network,1,0,Actions on Objectives
+555,11,syscheck,0,0,Installation
+506,12,network,1,0,Actions on Objectives
+5715,7,auth,0,17,Exploitation
+535,14,network,0,0,Actions on Objectives
+31159,4,network,0,0,Reconnaissance
+524,12,network,1,0,Actions on Objectives
+3643,7,network,0,0,Delivery
+31156,3,network,0,0,Reconnaissance
+564,10,syscheck,0,0,Installation
+1515,4,syscheck,0,0,Weaponization
+31118,2,network,0,0,Reconnaissance
+5749,7,auth,1,32,Exploitation
+100232,10,network,1,0,Command & Control
+3089,7,network,0,0,Delivery
+31025,2,network,0,0,Reconnaissance
+568,9,syscheck,1,0,Installation
+5794,8,auth,0,5,Exploitation
+31174,5,network,0,0,Reconnaissance
+100187,10,network,1,0,Command & Control
+530,12,network,1,0,Actions on Objectives
+1793,3,syscheck,0,0,Weaponization
+1004,6,syscheck,0,0,Weaponization
+5774,5,auth,1,31,Exploitation
+1014,6,syscheck,0,0,Weaponization
+570,11,syscheck,1,0,Installation
+100085,11,network,1,0,Command & Control
+100201,14,network,1,0,Command & Control
+529,14,network,1,0,Actions on Objectives
+100092,13,network,1,0,Command & Control
+592,10,syscheck,1,0,Installation
+3332,5,network,1,0,Delivery
+5769,5,auth,0,39,Exploitation
+5747,7,auth,1,16,Exploitation
+3356,4,network,1,0,Delivery
+537,13,network,1,0,Actions on Objectives
+1389,6,syscheck,0,0,Weaponization
+5728,7,auth,0,21,Exploitation
+3810,4,network,1,0,Delivery
+1246,6,syscheck,0,0,Weaponization
+591,10,syscheck,0,0,Installation
+31426,4,network,0,0,Reconnaissance
+5787,6,auth,1,26,Exploitation
+5708,9,auth,0,41,Exploitation
+5727,6,auth,1,25,Exploitation
+1763,6,syscheck,0,0,Weaponization
+1566,6,syscheck,0,0,Weaponization
+3789,4,network,0,0,Delivery
+552,10,syscheck,1,0,Installation
+1739,3,syscheck,0,0,Weaponization
+100247,12,network,1,0,Command & Control
+1498,3,syscheck,0,0,Weaponization
+31092,4,network,0,0,Reconnaissance
+5719,9,auth,0,39,Exploitation
+31358,4,network,0,0,Reconnaissance
+31273,2,network,0,0,Reconnaissance
+5752,7,auth,0,5,Exploitation
+1768,4,syscheck,0,0,Weaponization
+1876,6,syscheck,0,0,Weaponization
+5786,6,auth,1,45,Exploitation
+31388,3,network,1,0,Reconnaissance
+100353,14,network,1,0,Command & Control
+31220,5,network,0,0,Reconnaissance
+3823,6,network,0,0,Delivery
+5725,7,auth,0,11,Exploitation
+506,13,network,1,0,Actions on Objectives
+570,10,syscheck,1,0,Installation
+5714,6,auth,0,33,Exploitation
+31367,4,network,0,0,Reconnaissance
+100411,10,network,1,0,Command & Control
+3835,5,network,1,0,Delivery
+550,9,syscheck,0,0,Installation
+3039,6,network,0,0,Delivery
+1988,6,syscheck,0,0,Weaponization
+1003,5,syscheck,0,0,Weaponization
+1952,3,syscheck,0,0,Weaponization
+522,12,network,0,0,Actions on Objectives
+540,12,network,0,0,Actions on Objectives
+31187,3,network,0,0,Reconnaissance
+31137,5,network,0,0,Reconnaissance
+100084,14,network,1,0,Command & Control
+5702,7,auth,0,8,Exploitation
+5775,7,auth,0,45,Exploitation
+562,8,syscheck,0,0,Installation
+100356,10,network,1,0,Command & Control
+3946,5,network,0,0,Delivery
+3046,5,network,0,0,Delivery
+100212,14,network,1,0,Command & Control
+31271,4,network,0,0,Reconnaissance
+1201,6,syscheck,0,0,Weaponization
+3161,6,network,0,0,Delivery
+31138,5,network,0,0,Reconnaissance
+31272,5,network,1,0,Reconnaissance
+524,14,network,0,0,Actions on Objectives
+587,7,syscheck,1,0,Installation
+31050,5,network,1,0,Reconnaissance
+523,13,network,1,0,Actions on Objectives
+531,14,network,0,0,Actions on Objectives
+100000,11,network,1,0,Command & Control
+516,13,network,0,0,Actions on Objectives
+31476,2,network,0,0,Reconnaissance
+100339,13,network,1,0,Command & Control
+552,7,syscheck,1,0,Installation
+5746,9,auth,1,5,Exploitation
+31450,3,network,0,0,Reconnaissance
+5717,5,auth,0,39,Exploitation
+100313,10,network,1,0,Command & Control
+100161,14,network,1,0,Command & Control
+503,14,network,0,0,Actions on Objectives
+3901,4,network,0,0,Delivery
+3192,4,network,0,0,Delivery
+100487,14,network,1,0,Command & Control
+100482,12,network,1,0,Command & Control
+5779,7,auth,1,29,Exploitation
+5794,8,auth,0,6,Exploitation
+100370,10,network,1,0,Command & Control
+557,9,syscheck,1,0,Installation
+518,14,network,1,0,Actions on Objectives
+5779,8,auth,0,16,Exploitation
+100052,12,network,1,0,Command & Control
+576,10,syscheck,1,0,Installation
+31004,2,network,0,0,Reconnaissance
+582,8,syscheck,0,0,Installation
+3725,4,network,0,0,Delivery
+100046,13,network,1,0,Command & Control
+31140,5,network,0,0,Reconnaissance
+522,13,network,0,0,Actions on Objectives
+3127,5,network,0,0,Delivery
+5728,6,auth,1,45,Exploitation
+31391,3,network,0,0,Reconnaissance
+1016,4,syscheck,0,0,Weaponization
+100057,14,network,1,0,Command & Control
+5761,5,auth,1,30,Exploitation
+5740,5,auth,0,16,Exploitation
+502,13,network,1,0,Actions on Objectives
+31290,5,network,0,0,Reconnaissance
+1165,4,syscheck,0,0,Weaponization
+1938,5,syscheck,0,0,Weaponization
+526,12,network,0,0,Actions on Objectives
+100019,12,network,1,0,Command & Control
+31437,5,network,0,0,Reconnaissance
+5798,6,auth,0,38,Exploitation
+100322,12,network,1,0,Command & Control
+1072,3,syscheck,0,0,Weaponization
+100232,12,network,1,0,Command & Control
+5758,8,auth,0,8,Exploitation
+31082,3,network,0,0,Reconnaissance
+564,9,syscheck,1,0,Installation
+571,10,syscheck,1,0,Installation
+31492,5,network,0,0,Reconnaissance
+553,7,syscheck,1,0,Installation
+3896,5,network,0,0,Delivery
+595,8,syscheck,1,0,Installation
+100175,10,network,1,0,Command & Control
+1369,5,syscheck,0,0,Weaponization
+100177,12,network,1,0,Command & Control
+5784,5,auth,0,19,Exploitation
+5792,7,auth,1,30,Exploitation
+3247,7,network,0,0,Delivery
+31040,3,network,0,0,Reconnaissance
+589,7,syscheck,1,0,Installation
+531,14,network,1,0,Actions on Objectives
+532,12,network,1,0,Actions on Objectives
+592,8,syscheck,0,0,Installation
+599,9,syscheck,0,0,Installation
+31330,5,network,0,0,Reconnaissance
+509,13,network,1,0,Actions on Objectives
+518,14,network,0,0,Actions on Objectives
+595,9,syscheck,1,0,Installation
+31375,4,network,0,0,Reconnaissance
+3493,5,network,0,0,Delivery
+555,9,syscheck,1,0,Installation
+31443,5,network,1,0,Reconnaissance
+558,8,syscheck,1,0,Installation
+551,11,syscheck,1,0,Installation
+3187,5,network,0,0,Delivery
+5736,8,auth,0,26,Exploitation
+3697,4,network,0,0,Delivery
+100255,14,network,1,0,Command & Control
+3821,7,network,1,0,Delivery
+500,14,network,0,0,Actions on Objectives
+100421,11,network,1,0,Command & Control
+31384,3,network,0,0,Reconnaissance
+554,7,syscheck,0,0,Installation
+599,9,syscheck,1,0,Installation
+5782,7,auth,1,5,Exploitation
+5711,8,auth,0,46,Exploitation
+524,12,network,0,0,Actions on Objectives
+523,12,network,0,0,Actions on Objectives
+545,14,network,1,0,Actions on Objectives
+585,8,syscheck,0,0,Installation
+1806,6,syscheck,0,0,Weaponization
+31368,2,network,1,0,Reconnaissance
+100498,14,network,1,0,Command & Control
+3038,5,network,0,0,Delivery
+591,7,syscheck,0,0,Installation
+3413,4,network,0,0,Delivery
+31284,4,network,0,0,Reconnaissance
+581,10,syscheck,0,0,Installation
+544,12,network,0,0,Actions on Objectives
+551,11,syscheck,1,0,Installation
+1605,4,syscheck,0,0,Weaponization
+100288,10,network,1,0,Command & Control
+100234,11,network,1,0,Command & Control
+3973,5,network,0,0,Delivery
+5735,6,auth,0,32,Exploitation
+3205,6,network,0,0,Delivery
+100126,12,network,1,0,Command & Control
+100398,13,network,1,0,Command & Control
+3508,4,network,0,0,Delivery
+100480,12,network,1,0,Command & Control
+3329,7,network,0,0,Delivery
+31412,3,network,0,0,Reconnaissance
+550,8,syscheck,0,0,Installation
+512,12,network,0,0,Actions on Objectives
+578,8,syscheck,1,0,Installation
+554,8,syscheck,1,0,Installation
+548,14,network,0,0,Actions on Objectives
+31240,3,network,0,0,Reconnaissance
+31250,2,network,0,0,Reconnaissance
+592,8,syscheck,0,0,Installation
+31309,5,network,0,0,Reconnaissance
+31092,2,network,0,0,Reconnaissance
+31498,5,network,0,0,Reconnaissance
+31198,3,network,0,0,Reconnaissance
+3961,4,network,1,0,Delivery
+3138,4,network,0,0,Delivery
+31231,3,network,1,0,Reconnaissance
+1735,6,syscheck,0,0,Weaponization
+100005,13,network,1,0,Command & Control
+539,14,network,1,0,Actions on Objectives
+5756,5,auth,0,6,Exploitation
+594,10,syscheck,1,0,Installation
+3745,4,network,0,0,Delivery
+3693,5,network,0,0,Delivery
+3950,5,network,0,0,Delivery
+5774,6,auth,0,36,Exploitation
+3413,6,network,1,0,Delivery
+31392,5,network,0,0,Reconnaissance
+1316,6,syscheck,0,0,Weaponization
+547,12,network,1,0,Actions on Objectives
+31249,3,network,0,0,Reconnaissance
+588,8,syscheck,1,0,Installation
+3484,6,network,0,0,Delivery
+556,10,syscheck,0,0,Installation
+5705,9,auth,0,20,Exploitation
+530,14,network,0,0,Actions on Objectives
+1803,4,syscheck,0,0,Weaponization
+571,8,syscheck,0,0,Installation
+562,9,syscheck,0,0,Installation
+3824,7,network,0,0,Delivery
+1605,4,syscheck,0,0,Weaponization
+5709,8,auth,1,20,Exploitation
+31217,3,network,0,0,Reconnaissance
+3857,6,network,0,0,Delivery
+31383,3,network,0,0,Reconnaissance
+502,13,network,0,0,Actions on Objectives
+100060,10,network,1,0,Command & Control
+100172,13,network,1,0,Command & Control
+595,11,syscheck,1,0,Installation
+521,13,network,0,0,Actions on Objectives
+564,10,syscheck,0,0,Installation
+505,13,network,0,0,Actions on Objectives
+5775,5,auth,0,5,Exploitation
+571,11,syscheck,1,0,Installation
+3590,4,network,0,0,Delivery
+100177,10,network,1,0,Command & Control
+100186,14,network,1,0,Command & Control
+539,12,network,1,0,Actions on Objectives
+1257,6,syscheck,0,0,Weaponization
+3992,5,network,0,0,Delivery
+100175,12,network,1,0,Command & Control
+5711,7,auth,1,31,Exploitation
+559,9,syscheck,1,0,Installation
+3350,6,network,0,0,Delivery
+598,9,syscheck,0,0,Installation
+3916,6,network,0,0,Delivery
+100303,14,network,1,0,Command & Control
+3597,5,network,0,0,Delivery
+1432,6,syscheck,0,0,Weaponization
+5731,7,auth,0,7,Exploitation
+570,11,syscheck,1,0,Installation
+31067,2,network,0,0,Reconnaissance
+3682,5,network,0,0,Delivery
+3664,7,network,0,0,Delivery
+523,14,network,1,0,Actions on Objectives
+1694,6,syscheck,0,0,Weaponization
+554,9,syscheck,0,0,Installation
+1899,4,syscheck,0,0,Weaponization
+31169,5,network,1,0,Reconnaissance
+100202,12,network,1,0,Command & Control
+567,9,syscheck,1,0,Installation
+1887,5,syscheck,0,0,Weaponization
+3276,7,network,0,0,Delivery
+31058,4,network,1,0,Reconnaissance
+100457,12,network,1,0,Command & Control
+31063,4,network,0,0,Reconnaissance
+539,13,network,1,0,Actions on Objectives
+1942,3,syscheck,0,0,Weaponization
+595,8,syscheck,0,0,Installation
+31374,4,network,0,0,Reconnaissance
+5739,8,auth,1,7,Exploitation
+5755,6,auth,0,17,Exploitation
+1804,3,syscheck,0,0,Weaponization
+100321,13,network,1,0,Command & Control
+100025,12,network,1,0,Command & Control
+5739,7,auth,0,12,Exploitation
+589,8,syscheck,0,0,Installation
+5754,7,auth,0,49,Exploitation
+3238,7,network,0,0,Delivery
+572,7,syscheck,1,0,Installation
+5736,6,auth,0,35,Exploitation
+507,14,network,0,0,Actions on Objectives
+579,10,syscheck,0,0,Installation
+561,7,syscheck,1,0,Installation
+1349,3,syscheck,0,0,Weaponization
+3493,6,network,0,0,Delivery
+543,13,network,1,0,Actions on Objectives
+3275,5,network,0,0,Delivery
+1927,6,syscheck,0,0,Weaponization
+536,14,network,0,0,Actions on Objectives
+100295,13,network,1,0,Command & Control
+539,14,network,1,0,Actions on Objectives
+579,10,syscheck,1,0,Installation
+5748,8,auth,0,36,Exploitation
+5725,8,auth,0,42,Exploitation
+523,14,network,1,0,Actions on Objectives
+521,13,network,0,0,Actions on Objectives
+510,13,network,1,0,Actions on Objectives
+100452,11,network,1,0,Command & Control
+100407,12,network,1,0,Command & Control
+5759,5,auth,0,35,Exploitation
+541,12,network,0,0,Actions on Objectives
+1180,6,syscheck,0,0,Weaponization
+1776,4,syscheck,0,0,Weaponization
+574,8,syscheck,1,0,Installation
+31398,3,network,0,0,Reconnaissance
+538,12,network,0,0,Actions on Objectives
+31039,5,network,0,0,Reconnaissance
+567,11,syscheck,1,0,Installation
+511,13,network,0,0,Actions on Objectives
+5770,5,auth,1,22,Exploitation
+538,14,network,0,0,Actions on Objectives
+100487,14,network,1,0,Command & Control
+566,7,syscheck,0,0,Installation
+3588,4,network,0,0,Delivery
+100094,13,network,1,0,Command & Control
+5738,5,auth,1,42,Exploitation
+537,12,network,1,0,Actions on Objectives
+3411,6,network,0,0,Delivery
+1719,4,syscheck,0,0,Weaponization
+587,7,syscheck,1,0,Installation
+3905,6,network,1,0,Delivery
+5748,7,auth,1,9,Exploitation
+100307,10,network,1,0,Command & Control
+540,14,network,1,0,Actions on Objectives
+569,10,syscheck,0,0,Installation
+541,13,network,0,0,Actions on Objectives
+5776,5,auth,0,37,Exploitation
+31398,2,network,0,0,Reconnaissance
+1327,4,syscheck,0,0,Weaponization
+3108,6,network,0,0,Delivery
+3473,6,network,1,0,Delivery
+536,12,network,1,0,Actions on Objectives
+31188,5,network,0,0,Reconnaissance
+100209,10,network,1,0,Command & Control
+100358,14,network,1,0,Command & Control
+1732,4,syscheck,0,0,Weaponization
+100337,14,network,1,0,Command & Control
+3980,5,network,0,0,Delivery
+516,14,network,1,0,Actions on Objectives
+508,13,network,1,0,Actions on Objectives
+522,13,network,0,0,Actions on Objectives
+31307,2,network,0,0,Reconnaissance
+31043,4,network,0,0,Reconnaissance
+31287,4,network,0,0,Reconnaissance
+563,7,syscheck,1,0,Installation
+3189,7,network,0,0,Delivery
+1701,5,syscheck,0,0,Weaponization
+3614,6,network,0,0,Delivery
+31415,3,network,0,0,Reconnaissance
+589,8,syscheck,0,0,Installation
+557,7,syscheck,0,0,Installation
+3138,7,network,0,0,Delivery
+3449,6,network,0,0,Delivery
+527,14,network,0,0,Actions on Objectives
+100146,13,network,1,0,Command & Control
+1549,5,syscheck,0,0,Weaponization
+553,8,syscheck,1,0,Installation
+5757,9,auth,0,36,Exploitation
+31104,5,network,0,0,Reconnaissance
+100082,11,network,1,0,Command & Control
+5798,7,auth,1,46,Exploitation
+1815,6,syscheck,0,0,Weaponization
+31446,5,network,0,0,Reconnaissance
+1899,4,syscheck,0,0,Weaponization
+5726,5,auth,0,16,Exploitation
+523,14,network,1,0,Actions on Objectives
+574,8,syscheck,0,0,Installation
+100117,11,network,1,0,Command & Control
+31281,5,network,0,0,Reconnaissance
+1210,5,syscheck,0,0,Weaponization
+552,8,syscheck,1,0,Installation
+31270,4,network,0,0,Reconnaissance
+593,8,syscheck,1,0,Installation
+530,13,network,1,0,Actions on Objectives
+5786,8,auth,0,5,Exploitation
+100088,11,network,1,0,Command & Control
+100386,11,network,1,0,Command & Control
+574,10,syscheck,1,0,Installation
+100468,14,network,1,0,Command & Control
+31371,3,network,0,0,Reconnaissance
+1249,4,syscheck,0,0,Weaponization
+5778,5,auth,0,9,Exploitation
+100112,12,network,1,0,Command & Control
+5746,8,auth,0,25,Exploitation
+5798,7,auth,0,14,Exploitation
+31179,2,network,0,0,Reconnaissance
+3572,7,network,0,0,Delivery
+586,9,syscheck,1,0,Installation
+554,7,syscheck,1,0,Installation
+1448,6,syscheck,0,0,Weaponization
+5750,7,auth,0,16,Exploitation
+525,12,network,0,0,Actions on Objectives
+527,13,network,1,0,Actions on Objectives
+31102,4,network,0,0,Reconnaissance
+533,14,network,0,0,Actions on Objectives
+5788,8,auth,0,26,Exploitation
+596,7,syscheck,0,0,Installation
+541,13,network,1,0,Actions on Objectives
+564,7,syscheck,0,0,Installation
+3207,7,network,0,0,Delivery
+31016,3,network,0,0,Reconnaissance
+31165,2,network,0,0,Reconnaissance
+555,9,syscheck,0,0,Installation
+507,12,network,0,0,Actions on Objectives
+100282,14,network,1,0,Command & Control
+31414,2,network,0,0,Reconnaissance
+5705,9,auth,1,27,Exploitation
+31417,3,network,1,0,Reconnaissance
+1531,4,syscheck,0,0,Weaponization
+100058,11,network,1,0,Command & Control
+1387,3,syscheck,0,0,Weaponization
+31013,3,network,0,0,Reconnaissance
+5714,7,auth,1,48,Exploitation
+3336,6,network,0,0,Delivery
+5734,6,auth,1,44,Exploitation
+566,9,syscheck,1,0,Installation
+3799,7,network,0,0,Delivery
+1127,4,syscheck,0,0,Weaponization
+597,10,syscheck,1,0,Installation
+5715,8,auth,0,32,Exploitation
+551,9,syscheck,0,0,Installation
+542,14,network,0,0,Actions on Objectives
+544,13,network,1,0,Actions on Objectives
+543,14,network,0,0,Actions on Objectives
+1124,3,syscheck,0,0,Weaponization
+3797,5,network,0,0,Delivery
+1196,3,syscheck,0,0,Weaponization
+588,10,syscheck,0,0,Installation
+100172,14,network,1,0,Command & Control
+100389,11,network,1,0,Command & Control
+595,10,syscheck,0,0,Installation
+505,13,network,1,0,Actions on Objectives
+539,13,network,1,0,Actions on Objectives
+31228,3,network,0,0,Reconnaissance
+3446,6,network,1,0,Delivery
+3400,7,network,1,0,Delivery
+5780,5,auth,0,36,Exploitation
+100453,12,network,1,0,Command & Control
+100192,13,network,1,0,Command & Control
+100367,12,network,1,0,Command & Control
+591,9,syscheck,1,0,Installation
+5786,5,auth,0,45,Exploitation
+31278,3,network,0,0,Reconnaissance
+504,14,network,1,0,Actions on Objectives
+529,12,network,1,0,Actions on Objectives
+1236,6,syscheck,0,0,Weaponization
+524,13,network,1,0,Actions on Objectives
+1493,4,syscheck,0,0,Weaponization
+100374,10,network,1,0,Command & Control
+31333,4,network,0,0,Reconnaissance
+1777,5,syscheck,0,0,Weaponization
+3522,4,network,1,0,Delivery
+556,7,syscheck,0,0,Installation
+1843,3,syscheck,0,0,Weaponization
+1977,4,syscheck,0,0,Weaponization
+3330,7,network,0,0,Delivery
+1482,3,syscheck,0,0,Weaponization
+3857,7,network,0,0,Delivery
+5746,6,auth,0,17,Exploitation
+5701,6,auth,0,31,Exploitation
+507,14,network,0,0,Actions on Objectives
+545,14,network,1,0,Actions on Objectives
+5711,9,auth,1,21,Exploitation
+516,12,network,1,0,Actions on Objectives
+575,10,syscheck,0,0,Installation
+596,10,syscheck,0,0,Installation
+515,13,network,1,0,Actions on Objectives
+544,12,network,0,0,Actions on Objectives
+552,10,syscheck,1,0,Installation
+5718,9,auth,0,41,Exploitation
+3310,7,network,0,0,Delivery
+31325,4,network,0,0,Reconnaissance
+100223,11,network,1,0,Command & Control
+585,11,syscheck,0,0,Installation
+1652,5,syscheck,0,0,Weaponization
+100373,14,network,1,0,Command & Control
+5721,8,auth,1,40,Exploitation
+31230,4,network,0,0,Reconnaissance
+100115,10,network,1,0,Command & Control
+5708,8,auth,0,9,Exploitation
+5786,7,auth,0,8,Exploitation
+593,8,syscheck,0,0,Installation
+31105,4,network,1,0,Reconnaissance
+3489,5,network,0,0,Delivery
+3440,4,network,1,0,Delivery
+3606,4,network,0,0,Delivery
+3883,5,network,0,0,Delivery
+5787,5,auth,0,20,Exploitation
+100422,14,network,1,0,Command & Control
+542,12,network,0,0,Actions on Objectives
+520,14,network,1,0,Actions on Objectives
+549,14,network,0,0,Actions on Objectives
+31458,5,network,0,0,Reconnaissance
+527,12,network,1,0,Actions on Objectives
+501,13,network,1,0,Actions on Objectives
+5718,6,auth,0,47,Exploitation
+3492,6,network,0,0,Delivery
+1794,3,syscheck,0,0,Weaponization
+100449,10,network,1,0,Command & Control
+1315,4,syscheck,0,0,Weaponization
+100083,13,network,1,0,Command & Control
+31095,2,network,0,0,Reconnaissance
+1807,3,syscheck,0,0,Weaponization
+590,8,syscheck,0,0,Installation
+100207,14,network,1,0,Command & Control
+100184,13,network,1,0,Command & Control
+1362,5,syscheck,0,0,Weaponization
+31335,3,network,0,0,Reconnaissance
+31321,5,network,0,0,Reconnaissance
+5789,5,auth,0,38,Exploitation
+5738,8,auth,1,40,Exploitation
+100410,11,network,1,0,Command & Control
+513,13,network,0,0,Actions on Objectives
+511,12,network,1,0,Actions on Objectives
+5723,9,auth,0,18,Exploitation
+567,8,syscheck,1,0,Installation
+5721,8,auth,1,26,Exploitation
+100126,14,network,1,0,Command & Control
+5755,5,auth,0,49,Exploitation
+5719,6,auth,0,27,Exploitation
+565,9,syscheck,1,0,Installation
+589,9,syscheck,1,0,Installation
+513,13,network,1,0,Actions on Objectives
+31492,4,network,0,0,Reconnaissance
+545,14,network,1,0,Actions on Objectives
+31168,3,network,1,0,Reconnaissance
+1772,3,syscheck,0,0,Weaponization
+3371,6,network,0,0,Delivery
+3205,6,network,1,0,Delivery
+580,9,syscheck,0,0,Installation
+3109,5,network,0,0,Delivery
+569,9,syscheck,1,0,Installation
+555,7,syscheck,0,0,Installation
+1940,3,syscheck,0,0,Weaponization
+5790,5,auth,0,5,Exploitation
+5743,7,auth,1,28,Exploitation
+3924,5,network,1,0,Delivery
+3531,5,network,0,0,Delivery
+546,12,network,0,0,Actions on Objectives
+1924,6,syscheck,0,0,Weaponization
+100007,14,network,1,0,Command & Control
+3672,6,network,0,0,Delivery
+576,10,syscheck,1,0,Installation
+569,7,syscheck,1,0,Installation
+3786,5,network,0,0,Delivery
+3652,4,network,0,0,Delivery
+100475,13,network,1,0,Command & Control
+544,13,network,0,0,Actions on Objectives
+3967,7,network,0,0,Delivery
+1751,5,syscheck,0,0,Weaponization
+1918,5,syscheck,0,0,Weaponization
+577,7,syscheck,0,0,Installation
+3751,6,network,1,0,Delivery
+530,14,network,1,0,Actions on Objectives
+3665,5,network,1,0,Delivery
+100097,12,network,1,0,Command & Control
+3447,5,network,0,0,Delivery
+100368,11,network,1,0,Command & Control
+5764,7,auth,1,11,Exploitation
+3358,4,network,1,0,Delivery
+5725,8,auth,0,41,Exploitation
+100308,10,network,1,0,Command & Control
+574,11,syscheck,1,0,Installation
+31115,3,network,0,0,Reconnaissance
+31006,3,network,0,0,Reconnaissance
+5753,5,auth,0,27,Exploitation
+1539,5,syscheck,0,0,Weaponization
+525,12,network,1,0,Actions on Objectives
+568,7,syscheck,1,0,Installation
+100034,13,network,1,0,Command & Control
+31450,5,network,0,0,Reconnaissance
+5792,9,auth,0,29,Exploitation
+3357,5,network,0,0,Delivery
+587,7,syscheck,1,0,Installation
+100336,11,network,1,0,Command & Control
+31168,3,network,0,0,Reconnaissance
+547,12,network,1,0,Actions on Objectives
+100474,13,network,1,0,Command & Control
+31000,5,network,0,0,Reconnaissance
+1515,3,syscheck,0,0,Weaponization
+5742,6,auth,0,11,Exploitation
+100177,10,network,1,0,Command & Control
+584,11,syscheck,0,0,Installation
+5749,8,auth,0,31,Exploitation
+100376,11,network,1,0,Command & Control
+5728,7,auth,0,35,Exploitation
+5736,5,auth,0,30,Exploitation
+540,13,network,1,0,Actions on Objectives
+100202,11,network,1,0,Command & Control
+5711,8,auth,1,11,Exploitation
+550,8,syscheck,1,0,Installation
+1748,4,syscheck,0,0,Weaponization
+100043,12,network,1,0,Command & Control
+567,11,syscheck,0,0,Installation
+1032,4,syscheck,0,0,Weaponization
+561,9,syscheck,0,0,Installation
+100404,13,network,1,0,Command & Control
+528,12,network,0,0,Actions on Objectives
+100116,11,network,1,0,Command & Control
+5743,6,auth,0,47,Exploitation
+1747,4,syscheck,0,0,Weaponization
+582,10,syscheck,0,0,Installation
+1522,6,syscheck,0,0,Weaponization
+3721,7,network,0,0,Delivery
+573,8,syscheck,1,0,Installation
+100425,10,network,1,0,Command & Control
+520,14,network,0,0,Actions on Objectives
+513,14,network,1,0,Actions on Objectives
+5750,5,auth,0,49,Exploitation
+100415,14,network,1,0,Command & Control
+504,13,network,0,0,Actions on Objectives
+3329,6,network,0,0,Delivery
+506,12,network,0,0,Actions on Objectives
+502,14,network,1,0,Actions on Objectives
+5728,7,auth,0,42,Exploitation
+578,9,syscheck,1,0,Installation
+519,14,network,1,0,Actions on Objectives
+3596,6,network,0,0,Delivery
+515,12,network,0,0,Actions on Objectives
+31315,3,network,1,0,Reconnaissance
+31326,4,network,0,0,Reconnaissance
+1424,4,syscheck,0,0,Weaponization
+31484,5,network,0,0,Reconnaissance
+3207,5,network,0,0,Delivery
+31472,3,network,0,0,Reconnaissance
+31187,3,network,0,0,Reconnaissance
+100424,13,network,1,0,Command & Control
+31278,4,network,0,0,Reconnaissance
+592,7,syscheck,0,0,Installation
+592,10,syscheck,0,0,Installation
+5762,5,auth,0,31,Exploitation
+508,12,network,1,0,Actions on Objectives
+100248,11,network,1,0,Command & Control
+3921,7,network,0,0,Delivery
+529,12,network,0,0,Actions on Objectives
+574,10,syscheck,0,0,Installation
+517,13,network,1,0,Actions on Objectives
+544,13,network,0,0,Actions on Objectives
+511,14,network,0,0,Actions on Objectives
+1110,3,syscheck,0,0,Weaponization
+510,14,network,0,0,Actions on Objectives
+525,13,network,1,0,Actions on Objectives
+100044,13,network,1,0,Command & Control
+31192,4,network,0,0,Reconnaissance
+100150,12,network,1,0,Command & Control
+1075,5,syscheck,0,0,Weaponization
+5791,8,auth,0,23,Exploitation
+5751,9,auth,0,41,Exploitation
+1610,4,syscheck,0,0,Weaponization
+534,13,network,0,0,Actions on Objectives
+100342,13,network,1,0,Command & Control
+100149,13,network,1,0,Command & Control
+3443,4,network,0,0,Delivery
+5754,9,auth,0,25,Exploitation
+31488,2,network,0,0,Reconnaissance
+3063,6,network,0,0,Delivery
+531,13,network,0,0,Actions on Objectives
+3657,6,network,0,0,Delivery
+588,9,syscheck,1,0,Installation
+1087,5,syscheck,0,0,Weaponization
+539,14,network,1,0,Actions on Objectives
+549,14,network,1,0,Actions on Objectives
+3648,4,network,0,0,Delivery
+520,13,network,1,0,Actions on Objectives
+562,7,syscheck,0,0,Installation
+577,7,syscheck,1,0,Installation
+1536,4,syscheck,0,0,Weaponization
+1296,4,syscheck,0,0,Weaponization
+3248,4,network,0,0,Delivery
+560,8,syscheck,1,0,Installation
+534,12,network,1,0,Actions on Objectives
+3145,7,network,0,0,Delivery
+573,11,syscheck,0,0,Installation
+31483,2,network,0,0,Reconnaissance
+5797,5,auth,0,33,Exploitation
+3918,6,network,0,0,Delivery
+100498,10,network,1,0,Command & Control
+31041,4,network,0,0,Reconnaissance
+5754,6,auth,0,49,Exploitation
+100020,11,network,1,0,Command & Control
+100351,10,network,1,0,Command & Control
+3550,6,network,0,0,Delivery
+100243,11,network,1,0,Command & Control
+5787,8,auth,0,35,Exploitation
+503,14,network,1,0,Actions on Objectives
+31108,2,network,0,0,Reconnaissance
+31271,4,network,0,0,Reconnaissance
+5768,9,auth,0,22,Exploitation
+501,12,network,0,0,Actions on Objectives
+5741,9,auth,1,35,Exploitation
+31007,4,network,0,0,Reconnaissance
+100255,10,network,1,0,Command & Control
+100116,12,network,1,0,Command & Control
+3484,4,network,0,0,Delivery
+5712,8,auth,0,13,Exploitation
+5770,6,auth,0,27,Exploitation
+539,14,network,0,0,Actions on Objectives
+528,13,network,1,0,Actions on Objectives
+3196,6,network,0,0,Delivery
+549,14,network,0,0,Actions on Objectives
+551,7,syscheck,1,0,Installation
+527,13,network,0,0,Actions on Objectives
+100194,11,network,1,0,Command & Control
+3593,6,network,0,0,Delivery
+568,9,syscheck,0,0,Installation
+100366,10,network,1,0,Command & Control
+5714,5,auth,0,39,Exploitation
+513,12,network,0,0,Actions on Objectives
+100099,12,network,1,0,Command & Control
+31472,5,network,0,0,Reconnaissance
+3583,5,network,0,0,Delivery
+5782,6,auth,0,49,Exploitation
+556,9,syscheck,1,0,Installation
+5724,6,auth,1,33,Exploitation
+100408,10,network,1,0,Command & Control
+100151,12,network,1,0,Command & Control
+1382,5,syscheck,0,0,Weaponization
+100481,13,network,1,0,Command & Control
+3074,5,network,0,0,Delivery
+3601,7,network,0,0,Delivery
+529,14,network,1,0,Actions on Objectives
+3787,7,network,0,0,Delivery
+3326,4,network,1,0,Delivery
+557,10,syscheck,1,0,Installation
+3757,4,network,0,0,Delivery
+3000,6,network,0,0,Delivery
+543,14,network,0,0,Actions on Objectives
+3842,5,network,0,0,Delivery
+1574,6,syscheck,0,0,Weaponization
+590,9,syscheck,1,0,Installation
+3431,4,network,1,0,Delivery
+3371,6,network,0,0,Delivery
+5713,9,auth,1,35,Exploitation
+31379,5,network,0,0,Reconnaissance
+1049,4,syscheck,0,0,Weaponization
+100497,12,network,1,0,Command & Control
+549,14,network,1,0,Actions on Objectives
+502,13,network,0,0,Actions on Objectives
+590,8,syscheck,1,0,Installation
+581,10,syscheck,1,0,Installation
+31033,3,network,0,0,Reconnaissance
+100376,14,network,1,0,Command & Control
+1081,4,syscheck,0,0,Weaponization
+528,14,network,0,0,Actions on Objectives
+574,9,syscheck,0,0,Installation
+31356,3,network,0,0,Reconnaissance
+100092,13,network,1,0,Command & Control
+571,9,syscheck,1,0,Installation
+1633,6,syscheck,0,0,Weaponization
+31426,2,network,0,0,Reconnaissance
+501,12,network,0,0,Actions on Objectives
+1861,4,syscheck,0,0,Weaponization
+31486,2,network,0,0,Reconnaissance
+5763,7,auth,0,44,Exploitation
+31196,3,network,0,0,Reconnaissance
+31362,5,network,0,0,Reconnaissance
+100277,11,network,1,0,Command & Control
+528,13,network,0,0,Actions on Objectives
+100096,11,network,1,0,Command & Control
+500,14,network,0,0,Actions on Objectives
+31215,5,network,0,0,Reconnaissance
+1282,5,syscheck,0,0,Weaponization
+3543,4,network,0,0,Delivery
+31438,5,network,1,0,Reconnaissance
+100463,11,network,1,0,Command & Control
+549,13,network,1,0,Actions on Objectives
+31012,5,network,0,0,Reconnaissance
+598,11,syscheck,1,0,Installation
+591,7,syscheck,1,0,Installation
+529,13,network,1,0,Actions on Objectives
+1707,5,syscheck,0,0,Weaponization
+517,13,network,0,0,Actions on Objectives
+100469,11,network,1,0,Command & Control
+31067,3,network,0,0,Reconnaissance
+1362,3,syscheck,0,0,Weaponization
+575,7,syscheck,0,0,Installation
+5741,7,auth,0,10,Exploitation
+5787,7,auth,0,5,Exploitation
+100240,10,network,1,0,Command & Control
+506,14,network,1,0,Actions on Objectives
+534,13,network,1,0,Actions on Objectives
+571,9,syscheck,1,0,Installation
+590,8,syscheck,0,0,Installation
+529,13,network,0,0,Actions on Objectives
+1272,4,syscheck,0,0,Weaponization
+100470,10,network,1,0,Command & Control
+545,13,network,0,0,Actions on Objectives
+518,12,network,1,0,Actions on Objectives
+1802,4,syscheck,0,0,Weaponization
+550,10,syscheck,1,0,Installation
+100420,10,network,1,0,Command & Control
+3896,6,network,0,0,Delivery
+5760,6,auth,0,5,Exploitation
+5773,7,auth,0,27,Exploitation
+543,12,network,0,0,Actions on Objectives
+5778,6,auth,0,8,Exploitation
+100077,12,network,1,0,Command & Control
+1009,4,syscheck,0,0,Weaponization
+566,11,syscheck,1,0,Installation
+100287,10,network,1,0,Command & Control
+5700,9,auth,0,23,Exploitation
+1901,3,syscheck,0,0,Weaponization
+31278,4,network,0,0,Reconnaissance
+514,14,network,1,0,Actions on Objectives
+31462,5,network,0,0,Reconnaissance
+3184,4,network,0,0,Delivery
+532,14,network,1,0,Actions on Objectives
+515,13,network,0,0,Actions on Objectives
+1546,5,syscheck,0,0,Weaponization
+3854,4,network,0,0,Delivery
+31168,4,network,0,0,Reconnaissance
+1031,5,syscheck,0,0,Weaponization
+1042,5,syscheck,0,0,Weaponization
+31000,2,network,0,0,Reconnaissance
+100102,11,network,1,0,Command & Control
+525,13,network,1,0,Actions on Objectives
+5720,8,auth,0,14,Exploitation
+3190,6,network,0,0,Delivery
+5755,5,auth,0,31,Exploitation
+5780,7,auth,1,6,Exploitation
+535,13,network,0,0,Actions on Objectives
+564,7,syscheck,1,0,Installation
+100446,11,network,1,0,Command & Control
+31202,3,network,0,0,Reconnaissance
+3116,5,network,0,0,Delivery
+100119,10,network,1,0,Command & Control
+31215,2,network,0,0,Reconnaissance
+31317,5,network,0,0,Reconnaissance
+31272,2,network,0,0,Reconnaissance
+100167,11,network,1,0,Command & Control
+3340,4,network,0,0,Delivery
+573,8,syscheck,1,0,Installation
+1553,6,syscheck,0,0,Weaponization
+5744,6,auth,0,18,Exploitation
+31156,4,network,0,0,Reconnaissance
+3403,7,network,0,0,Delivery
+3619,4,network,0,0,Delivery
+3782,7,network,0,0,Delivery
+3857,7,network,0,0,Delivery
+1153,4,syscheck,0,0,Weaponization
+5748,6,auth,1,7,Exploitation
+1992,4,syscheck,0,0,Weaponization
+3272,7,network,0,0,Delivery
+31183,4,network,0,0,Reconnaissance
+31054,3,network,0,0,Reconnaissance
+5799,9,auth,0,40,Exploitation
+550,7,syscheck,0,0,Installation
+100463,11,network,1,0,Command & Control
+588,10,syscheck,1,0,Installation
+5779,5,auth,0,30,Exploitation
+1333,5,syscheck,0,0,Weaponization
+31025,2,network,0,0,Reconnaissance
+502,12,network,1,0,Actions on Objectives
+3513,5,network,1,0,Delivery
+31139,3,network,0,0,Reconnaissance
+563,8,syscheck,1,0,Installation
+577,10,syscheck,0,0,Installation
+1456,5,syscheck,0,0,Weaponization
+512,14,network,0,0,Actions on Objectives
+100303,13,network,1,0,Command & Control
+1595,6,syscheck,0,0,Weaponization
+3557,6,network,0,0,Delivery
+1511,6,syscheck,0,0,Weaponization
+100271,12,network,1,0,Command & Control
+1555,3,syscheck,0,0,Weaponization
+100133,14,network,1,0,Command & Control
+5721,6,auth,0,34,Exploitation
+589,9,syscheck,0,0,Installation
+3564,6,network,0,0,Delivery
+504,14,network,0,0,Actions on Objectives
+3377,4,network,0,0,Delivery
+558,9,syscheck,0,0,Installation
+31153,2,network,0,0,Reconnaissance
+31266,3,network,0,0,Reconnaissance
+584,8,syscheck,1,0,Installation
+5733,5,auth,1,21,Exploitation
+31450,3,network,0,0,Reconnaissance
+31267,4,network,0,0,Reconnaissance
+583,8,syscheck,1,0,Installation
+31131,3,network,0,0,Reconnaissance
+1011,3,syscheck,0,0,Weaponization
+1865,4,syscheck,0,0,Weaponization
+560,7,syscheck,1,0,Installation
+31001,5,network,0,0,Reconnaissance
+5752,8,auth,0,24,Exploitation
+5792,6,auth,0,18,Exploitation
+100241,14,network,1,0,Command & Control
+100148,13,network,1,0,Command & Control
+1477,5,syscheck,0,0,Weaponization
+5787,5,auth,0,42,Exploitation
+100245,14,network,1,0,Command & Control
+5785,8,auth,1,10,Exploitation
+31050,3,network,0,0,Reconnaissance
+3265,7,network,1,0,Delivery
+100340,10,network,1,0,Command & Control
+100038,10,network,1,0,Command & Control
+3017,7,network,0,0,Delivery
+5795,8,auth,0,31,Exploitation
+1109,3,syscheck,0,0,Weaponization
+5741,6,auth,0,15,Exploitation
+533,12,network,1,0,Actions on Objectives
+100342,14,network,1,0,Command & Control
+506,12,network,0,0,Actions on Objectives
+1529,5,syscheck,0,0,Weaponization
+31228,3,network,0,0,Reconnaissance
+3881,4,network,0,0,Delivery
+100253,14,network,1,0,Command & Control
+100171,14,network,1,0,Command & Control
+1342,6,syscheck,0,0,Weaponization
+31138,3,network,1,0,Reconnaissance
+5732,9,auth,1,8,Exploitation
+1914,4,syscheck,0,0,Weaponization
+579,9,syscheck,0,0,Installation
+3309,7,network,0,0,Delivery
+1820,3,syscheck,0,0,Weaponization
+1056,6,syscheck,0,0,Weaponization
+575,11,syscheck,0,0,Installation
+3089,7,network,0,0,Delivery
+1254,6,syscheck,0,0,Weaponization
+1970,6,syscheck,0,0,Weaponization
+5781,9,auth,1,16,Exploitation
+1638,3,syscheck,0,0,Weaponization
+525,13,network,1,0,Actions on Objectives
+5715,8,auth,1,19,Exploitation
+562,11,syscheck,0,0,Installation
+5776,5,auth,0,19,Exploitation
+1759,5,syscheck,0,0,Weaponization
+539,14,network,0,0,Actions on Objectives
+547,12,network,1,0,Actions on Objectives
+31387,4,network,0,0,Reconnaissance
+586,11,syscheck,0,0,Installation
+594,7,syscheck,1,0,Installation
+572,9,syscheck,0,0,Installation
+553,11,syscheck,0,0,Installation
+5711,6,auth,1,37,Exploitation
+5708,8,auth,0,32,Exploitation
+3196,5,network,1,0,Delivery
+588,8,syscheck,0,0,Installation
+1589,5,syscheck,0,0,Weaponization
+1421,6,syscheck,0,0,Weaponization
+582,7,syscheck,1,0,Installation
+3585,6,network,0,0,Delivery
+100398,14,network,1,0,Command & Control
+568,9,syscheck,0,0,Installation
+100003,11,network,1,0,Command & Control
+5724,8,auth,0,41,Exploitation
+3520,4,network,1,0,Delivery
+3930,5,network,0,0,Delivery
+533,12,network,1,0,Actions on Objectives
+5792,5,auth,0,19,Exploitation
+5741,8,auth,0,38,Exploitation
+1512,5,syscheck,0,0,Weaponization
+1784,6,syscheck,0,0,Weaponization
+3858,7,network,0,0,Delivery
+1757,5,syscheck,0,0,Weaponization
+1560,4,syscheck,0,0,Weaponization
+100406,13,network,1,0,Command & Control
+31058,2,network,0,0,Reconnaissance
+501,12,network,1,0,Actions on Objectives
+530,14,network,0,0,Actions on Objectives
+539,14,network,0,0,Actions on Objectives
+1950,6,syscheck,0,0,Weaponization
+31379,3,network,0,0,Reconnaissance
+512,14,network,0,0,Actions on Objectives
+5779,8,auth,0,7,Exploitation
+100368,11,network,1,0,Command & Control
+31241,4,network,0,0,Reconnaissance
+5754,9,auth,0,35,Exploitation
+5730,6,auth,1,24,Exploitation
+522,12,network,0,0,Actions on Objectives
+516,13,network,0,0,Actions on Objectives
+568,11,syscheck,0,0,Installation
+100419,13,network,1,0,Command & Control
+5751,7,auth,0,11,Exploitation
+31427,2,network,0,0,Reconnaissance
+1705,3,syscheck,0,0,Weaponization
+509,13,network,0,0,Actions on Objectives
+588,11,syscheck,0,0,Installation
+1357,5,syscheck,0,0,Weaponization
+5750,9,auth,0,32,Exploitation
+31230,3,network,0,0,Reconnaissance
+598,7,syscheck,0,0,Installation
+1696,4,syscheck,0,0,Weaponization
+539,13,network,0,0,Actions on Objectives
+518,13,network,0,0,Actions on Objectives
+563,7,syscheck,1,0,Installation
+3944,7,network,0,0,Delivery
+1094,4,syscheck,0,0,Weaponization
+31384,4,network,0,0,Reconnaissance
+577,10,syscheck,0,0,Installation
+100024,13,network,1,0,Command & Control
+570,8,syscheck,0,0,Installation
+31092,4,network,0,0,Reconnaissance
+31236,4,network,0,0,Reconnaissance
+3744,7,network,0,0,Delivery
+544,13,network,0,0,Actions on Objectives
+519,12,network,1,0,Actions on Objectives
+597,9,syscheck,0,0,Installation
+31086,2,network,0,0,Reconnaissance
+1274,5,syscheck,0,0,Weaponization
+541,13,network,0,0,Actions on Objectives
+5772,5,auth,0,6,Exploitation
+535,14,network,0,0,Actions on Objectives
+588,8,syscheck,0,0,Installation
+3966,4,network,1,0,Delivery
+553,7,syscheck,1,0,Installation
+5767,9,auth,0,28,Exploitation
+100324,11,network,1,0,Command & Control
+1056,5,syscheck,0,0,Weaponization
+5781,5,auth,1,15,Exploitation
+3278,4,network,1,0,Delivery
+5708,8,auth,0,39,Exploitation
+100282,12,network,1,0,Command & Control
+561,10,syscheck,0,0,Installation
+31108,2,network,0,0,Reconnaissance
+3826,7,network,0,0,Delivery
+5785,6,auth,1,36,Exploitation
+3731,5,network,0,0,Delivery
+31476,3,network,0,0,Reconnaissance
+100478,11,network,1,0,Command & Control
+535,13,network,1,0,Actions on Objectives
+100442,10,network,1,0,Command & Control
+3712,5,network,0,0,Delivery
+3546,5,network,0,0,Delivery
+5729,8,auth,1,29,Exploitation
+5775,6,auth,0,26,Exploitation
+522,12,network,1,0,Actions on Objectives
+503,14,network,1,0,Actions on Objectives
+31000,4,network,0,0,Reconnaissance
+5704,8,auth,0,42,Exploitation
+5711,6,auth,1,19,Exploitation
+100107,11,network,1,0,Command & Control
+31195,4,network,0,0,Reconnaissance
+538,14,network,1,0,Actions on Objectives
+100497,14,network,1,0,Command & Control
+1178,4,syscheck,0,0,Weaponization
+1555,5,syscheck,0,0,Weaponization
+100325,11,network,1,0,Command & Control
+599,9,syscheck,1,0,Installation
+100073,12,network,1,0,Command & Control
+3508,7,network,0,0,Delivery
+31006,2,network,0,0,Reconnaissance
+5709,5,auth,0,23,Exploitation
+581,8,syscheck,0,0,Installation
+568,11,syscheck,0,0,Installation
+5723,7,auth,0,8,Exploitation
+31356,5,network,0,0,Reconnaissance
+3478,7,network,0,0,Delivery
+553,11,syscheck,0,0,Installation
+31419,5,network,0,0,Reconnaissance
+31488,3,network,0,0,Reconnaissance
+5765,8,auth,0,30,Exploitation
+100366,12,network,1,0,Command & Control
+502,14,network,1,0,Actions on Objectives
+1395,6,syscheck,0,0,Weaponization
+569,11,syscheck,0,0,Installation
+594,10,syscheck,1,0,Installation
+1352,3,syscheck,0,0,Weaponization
+100335,14,network,1,0,Command & Control
+3258,7,network,0,0,Delivery
+3893,6,network,0,0,Delivery
+1873,6,syscheck,0,0,Weaponization
+1578,6,syscheck,0,0,Weaponization
+510,12,network,0,0,Actions on Objectives
+551,7,syscheck,0,0,Installation
+5756,6,auth,0,29,Exploitation
+5770,5,auth,0,10,Exploitation
+572,9,syscheck,1,0,Installation
+100129,13,network,1,0,Command & Control
+31334,5,network,0,0,Reconnaissance
+598,10,syscheck,0,0,Installation
+1238,3,syscheck,0,0,Weaponization
+517,13,network,1,0,Actions on Objectives
+586,9,syscheck,0,0,Installation
+1590,4,syscheck,0,0,Weaponization
+3687,7,network,0,0,Delivery
+31015,3,network,0,0,Reconnaissance
+1667,4,syscheck,0,0,Weaponization
+100396,10,network,1,0,Command & Control
+3836,6,network,0,0,Delivery
+544,12,network,0,0,Actions on Objectives
+100313,14,network,1,0,Command & Control
+3921,7,network,0,0,Delivery
+537,12,network,0,0,Actions on Objectives
+5797,9,auth,1,30,Exploitation
+518,12,network,1,0,Actions on Objectives
+588,10,syscheck,0,0,Installation
+560,7,syscheck,1,0,Installation
+3410,4,network,1,0,Delivery
+537,13,network,1,0,Actions on Objectives
+3163,6,network,0,0,Delivery
+3704,6,network,0,0,Delivery
+527,14,network,0,0,Actions on Objectives
+31042,3,network,0,0,Reconnaissance
+501,13,network,1,0,Actions on Objectives
+5763,6,auth,0,6,Exploitation
+1187,4,syscheck,0,0,Weaponization
+580,8,syscheck,0,0,Installation
+5784,5,auth,0,7,Exploitation
+1388,4,syscheck,0,0,Weaponization
+1700,3,syscheck,0,0,Weaponization
+575,10,syscheck,0,0,Installation
+564,9,syscheck,0,0,Installation
+552,10,syscheck,1,0,Installation
+565,9,syscheck,0,0,Installation
+100154,11,network,1,0,Command & Control
+1829,5,syscheck,0,0,Weaponization
+100173,10,network,1,0,Command & Control
+3455,7,network,0,0,Delivery
+537,12,network,1,0,Actions on Objectives
+3958,4,network,0,0,Delivery
+5707,6,auth,0,33,Exploitation
+31270,3,network,0,0,Reconnaissance
+565,10,syscheck,0,0,Installation
+100036,10,network,1,0,Command & Control
+565,10,syscheck,0,0,Installation
+513,12,network,0,0,Actions on Objectives
+31072,2,network,0,0,Reconnaissance
+575,11,syscheck,1,0,Installation
+3987,7,network,0,0,Delivery
+554,8,syscheck,0,0,Installation
+5726,6,auth,0,29,Exploitation
+31372,4,network,1,0,Reconnaissance
+1425,6,syscheck,0,0,Weaponization
+31181,2,network,0,0,Reconnaissance
+555,11,syscheck,1,0,Installation
+1081,5,syscheck,0,0,Weaponization
+1203,4,syscheck,0,0,Weaponization
+569,10,syscheck,1,0,Installation
+31250,2,network,0,0,Reconnaissance
+579,7,syscheck,0,0,Installation
+100310,12,network,1,0,Command & Control
+100447,13,network,1,0,Command & Control
+575,11,syscheck,0,0,Installation
+509,14,network,1,0,Actions on Objectives
+5799,7,auth,0,19,Exploitation
+533,14,network,0,0,Actions on Objectives
+525,14,network,1,0,Actions on Objectives
+3836,6,network,0,0,Delivery
+3977,5,network,0,0,Delivery
+1177,5,syscheck,0,0,Weaponization
+538,14,network,1,0,Actions on Objectives
+548,13,network,0,0,Actions on Objectives
+597,8,syscheck,1,0,Installation
+531,13,network,0,0,Actions on Objectives
+5731,8,auth,0,39,Exploitation
+100309,13,network,1,0,Command & Control
+31438,2,network,0,0,Reconnaissance
+3576,4,network,0,0,Delivery
+100215,12,network,1,0,Command & Control
+586,11,syscheck,1,0,Installation
+5735,8,auth,1,20,Exploitation
+31401,3,network,0,0,Reconnaissance
+5743,9,auth,0,25,Exploitation
+31335,5,network,0,0,Reconnaissance
+31478,3,network,0,0,Reconnaissance
+1755,6,syscheck,0,0,Weaponization
+100397,12,network,1,0,Command & Control
+31098,3,network,0,0,Reconnaissance
+519,13,network,0,0,Actions on Objectives
+31210,4,network,1,0,Reconnaissance
+5711,9,auth,0,16,Exploitation
+3388,4,network,0,0,Delivery
+1170,3,syscheck,0,0,Weaponization
+594,8,syscheck,1,0,Installation
+31483,5,network,0,0,Reconnaissance
+100184,14,network,1,0,Command & Control
+599,7,syscheck,0,0,Installation
+1156,5,syscheck,0,0,Weaponization
+553,8,syscheck,0,0,Installation
+31171,4,network,0,0,Reconnaissance
+100386,12,network,1,0,Command & Control
+1061,4,syscheck,0,0,Weaponization
+100428,11,network,1,0,Command & Control
+1953,5,syscheck,0,0,Weaponization
+5757,5,auth,1,17,Exploitation
+5777,5,auth,1,41,Exploitation
+5797,8,auth,0,9,Exploitation
+544,12,network,1,0,Actions on Objectives
+31125,4,network,0,0,Reconnaissance
+5728,7,auth,0,34,Exploitation
+31409,3,network,1,0,Reconnaissance
+100067,10,network,1,0,Command & Control
+3140,6,network,1,0,Delivery
+522,12,network,1,0,Actions on Objectives
+590,10,syscheck,0,0,Installation
+5746,6,auth,0,17,Exploitation
+100068,11,network,1,0,Command & Control
+1811,4,syscheck,0,0,Weaponization
+3382,4,network,0,0,Delivery
+100070,12,network,1,0,Command & Control
+552,8,syscheck,1,0,Installation
+555,9,syscheck,0,0,Installation
+31297,5,network,0,0,Reconnaissance
+1522,5,syscheck,0,0,Weaponization
+1985,4,syscheck,0,0,Weaponization
+585,10,syscheck,0,0,Installation
+100180,12,network,1,0,Command & Control
+100113,12,network,1,0,Command & Control
+529,13,network,0,0,Actions on Objectives
+508,14,network,1,0,Actions on Objectives
+31274,2,network,0,0,Reconnaissance
+3726,6,network,0,0,Delivery
+1026,4,syscheck,0,0,Weaponization
+3895,5,network,0,0,Delivery
+540,12,network,0,0,Actions on Objectives
+568,7,syscheck,0,0,Installation
+506,13,network,1,0,Actions on Objectives
+5771,9,auth,0,9,Exploitation
+31281,2,network,0,0,Reconnaissance
+577,7,syscheck,1,0,Installation
+31234,3,network,0,0,Reconnaissance
+100281,14,network,1,0,Command & Control
+532,13,network,1,0,Actions on Objectives
+31240,3,network,0,0,Reconnaissance
+100045,11,network,1,0,Command & Control
+100105,11,network,1,0,Command & Control
+3424,7,network,0,0,Delivery
+31246,3,network,0,0,Reconnaissance
+100461,11,network,1,0,Command & Control
+511,14,network,1,0,Actions on Objectives
+100050,11,network,1,0,Command & Control
+31140,2,network,0,0,Reconnaissance
+558,10,syscheck,0,0,Installation
+583,9,syscheck,1,0,Installation
+3741,6,network,0,0,Delivery
+3837,6,network,0,0,Delivery
+31402,4,network,0,0,Reconnaissance
+31371,5,network,0,0,Reconnaissance
+3120,5,network,0,0,Delivery
+31090,5,network,0,0,Reconnaissance
+1523,3,syscheck,0,0,Weaponization
+31129,2,network,0,0,Reconnaissance
+3405,7,network,1,0,Delivery
+1173,3,syscheck,0,0,Weaponization
+3495,5,network,0,0,Delivery
+541,12,network,0,0,Actions on Objectives
+1944,6,syscheck,0,0,Weaponization
+3769,7,network,0,0,Delivery
+100030,12,network,1,0,Command & Control
+1540,5,syscheck,0,0,Weaponization
+1333,6,syscheck,0,0,Weaponization
+31303,2,network,0,0,Reconnaissance
+100345,11,network,1,0,Command & Control
+31293,4,network,0,0,Reconnaissance
+31404,4,network,1,0,Reconnaissance
+100043,13,network,1,0,Command & Control
+5744,5,auth,1,44,Exploitation
+1755,5,syscheck,0,0,Weaponization
+5775,6,auth,0,26,Exploitation
+529,12,network,0,0,Actions on Objectives
+560,11,syscheck,0,0,Installation
+31449,5,network,1,0,Reconnaissance
+529,13,network,0,0,Actions on Objectives
+3219,7,network,0,0,Delivery
+501,12,network,0,0,Actions on Objectives
+3001,6,network,0,0,Delivery
+1388,6,syscheck,0,0,Weaponization
+570,11,syscheck,1,0,Installation
+587,10,syscheck,1,0,Installation
+1632,6,syscheck,0,0,Weaponization
+1453,3,syscheck,0,0,Weaponization
+31322,2,network,0,0,Reconnaissance
+562,9,syscheck,1,0,Installation
+31312,4,network,0,0,Reconnaissance
+100260,11,network,1,0,Command & Control
+100358,14,network,1,0,Command & Control
+31174,3,network,0,0,Reconnaissance
+569,11,syscheck,0,0,Installation
+100160,11,network,1,0,Command & Control
+5715,6,auth,0,17,Exploitation
+591,7,syscheck,0,0,Installation
+100215,13,network,1,0,Command & Control
+31487,3,network,0,0,Reconnaissance
+1588,6,syscheck,0,0,Weaponization
+3991,5,network,0,0,Delivery
+31318,2,network,0,0,Reconnaissance
+31329,5,network,0,0,Reconnaissance
+1774,6,syscheck,0,0,Weaponization
+1452,6,syscheck,0,0,Weaponization
+515,14,network,1,0,Actions on Objectives
+1977,3,syscheck,0,0,Weaponization
+513,14,network,0,0,Actions on Objectives
+31152,2,network,1,0,Reconnaissance
+31490,2,network,0,0,Reconnaissance
+569,9,syscheck,1,0,Installation
+567,7,syscheck,1,0,Installation
+1072,3,syscheck,0,0,Weaponization
+566,9,syscheck,0,0,Installation
+3631,4,network,0,0,Delivery
+31195,3,network,0,0,Reconnaissance
+560,9,syscheck,1,0,Installation
+579,7,syscheck,0,0,Installation
+3015,7,network,0,0,Delivery
+3752,4,network,1,0,Delivery
+5716,5,auth,0,31,Exploitation
+5724,6,auth,0,42,Exploitation
+3979,5,network,0,0,Delivery
+500,12,network,1,0,Actions on Objectives
+583,11,syscheck,1,0,Installation
+100181,11,network,1,0,Command & Control
+523,14,network,0,0,Actions on Objectives
+591,7,syscheck,1,0,Installation
+5757,9,auth,0,31,Exploitation
+31186,5,network,0,0,Reconnaissance
+100401,14,network,1,0,Command & Control
+1136,6,syscheck,0,0,Weaponization
+3319,7,network,0,0,Delivery
+1085,5,syscheck,0,0,Weaponization
+100052,13,network,1,0,Command & Control
+3234,6,network,1,0,Delivery
+31495,4,network,0,0,Reconnaissance
+518,14,network,0,0,Actions on Objectives
+3612,4,network,0,0,Delivery
+1618,4,syscheck,0,0,Weaponization
+5701,8,auth,0,8,Exploitation
+100305,12,network,1,0,Command & Control
+1882,5,syscheck,0,0,Weaponization
+5765,7,auth,1,15,Exploitation
+567,8,syscheck,0,0,Installation
+1994,3,syscheck,0,0,Weaponization
+3394,6,network,0,0,Delivery
+3692,6,network,0,0,Delivery
+5774,5,auth,1,47,Exploitation
+518,13,network,0,0,Actions on Objectives
+5795,6,auth,1,9,Exploitation
+5791,5,auth,0,39,Exploitation
+570,8,syscheck,0,0,Installation
+3752,7,network,0,0,Delivery
+533,13,network,1,0,Actions on Objectives
+100066,13,network,1,0,Command & Control
+5711,9,auth,0,19,Exploitation
+528,12,network,1,0,Actions on Objectives
+529,13,network,1,0,Actions on Objectives
+100464,12,network,1,0,Command & Control
+100282,11,network,1,0,Command & Control
+573,8,syscheck,1,0,Installation
+510,13,network,1,0,Actions on Objectives
+31273,5,network,0,0,Reconnaissance
+3667,7,network,0,0,Delivery
+520,13,network,0,0,Actions on Objectives
+100233,12,network,1,0,Command & Control
+5792,6,auth,0,22,Exploitation
+100465,13,network,1,0,Command & Control
+1117,3,syscheck,0,0,Weaponization
+557,10,syscheck,0,0,Installation
+582,7,syscheck,0,0,Installation
+546,13,network,0,0,Actions on Objectives
+583,10,syscheck,1,0,Installation
+527,14,network,1,0,Actions on Objectives
+599,10,syscheck,0,0,Installation
+5724,8,auth,0,48,Exploitation
+546,13,network,1,0,Actions on Objectives
+5782,8,auth,0,7,Exploitation
+506,14,network,0,0,Actions on Objectives
+545,13,network,1,0,Actions on Objectives
+3057,4,network,0,0,Delivery
+1040,6,syscheck,0,0,Weaponization
+591,7,syscheck,1,0,Installation
+5724,7,auth,1,19,Exploitation
+3615,5,network,0,0,Delivery
+3146,6,network,1,0,Delivery
+3717,4,network,1,0,Delivery
+3797,5,network,0,0,Delivery
+31465,4,network,1,0,Reconnaissance
+5753,7,auth,0,48,Exploitation
+579,8,syscheck,1,0,Installation
+1348,3,syscheck,0,0,Weaponization
+1737,6,syscheck,0,0,Weaponization
+507,12,network,1,0,Actions on Objectives
+5796,8,auth,0,49,Exploitation
+3479,6,network,0,0,Delivery
+5732,9,auth,0,12,Exploitation
+31297,3,network,0,0,Reconnaissance
+534,13,network,0,0,Actions on Objectives
+519,13,network,0,0,Actions on Objectives
+3763,5,network,0,0,Delivery
+1301,4,syscheck,0,0,Weaponization
+3687,7,network,0,0,Delivery
+3560,5,network,0,0,Delivery
+100420,12,network,1,0,Command & Control
+5739,6,auth,0,48,Exploitation
+516,12,network,0,0,Actions on Objectives
+100307,14,network,1,0,Command & Control
+31288,5,network,0,0,Reconnaissance
+570,8,syscheck,1,0,Installation
+1773,6,syscheck,0,0,Weaponization
+3120,4,network,0,0,Delivery
+31238,3,network,0,0,Reconnaissance
+31368,2,network,0,0,Reconnaissance
+5709,5,auth,0,29,Exploitation
+3445,5,network,0,0,Delivery
+575,7,syscheck,0,0,Installation
+5729,8,auth,0,17,Exploitation
+5730,7,auth,1,20,Exploitation
+521,12,network,0,0,Actions on Objectives
+31057,2,network,1,0,Reconnaissance
+511,14,network,1,0,Actions on Objectives
+3566,6,network,1,0,Delivery
+1231,3,syscheck,0,0,Weaponization
+31353,2,network,0,0,Reconnaissance
+535,12,network,1,0,Actions on Objectives
+5716,6,auth,0,33,Exploitation
+1283,6,syscheck,0,0,Weaponization
+3654,6,network,0,0,Delivery
+31275,3,network,0,0,Reconnaissance
+31022,5,network,0,0,Reconnaissance
+100346,10,network,1,0,Command & Control
+570,11,syscheck,1,0,Installation
+1362,4,syscheck,0,0,Weaponization
+562,10,syscheck,1,0,Installation
+3098,6,network,0,0,Delivery
+100479,12,network,1,0,Command & Control
+100108,14,network,1,0,Command & Control
+549,13,network,1,0,Actions on Objectives
+31051,4,network,0,0,Reconnaissance
+31297,5,network,0,0,Reconnaissance
+100154,13,network,1,0,Command & Control
+1380,3,syscheck,0,0,Weaponization
+3253,4,network,0,0,Delivery
+31207,4,network,0,0,Reconnaissance
+100037,14,network,1,0,Command & Control
+590,10,syscheck,0,0,Installation
+5759,8,auth,0,19,Exploitation
+31422,3,network,0,0,Reconnaissance
+31102,3,network,0,0,Reconnaissance
+100121,13,network,1,0,Command & Control
+3115,6,network,0,0,Delivery
+100248,14,network,1,0,Command & Control
+1655,6,syscheck,0,0,Weaponization
+31095,3,network,0,0,Reconnaissance
+100414,12,network,1,0,Command & Control
+1695,3,syscheck,0,0,Weaponization
+5791,7,auth,0,27,Exploitation
+31313,4,network,0,0,Reconnaissance
+100045,12,network,1,0,Command & Control
+5750,9,auth,0,15,Exploitation
+100103,10,network,1,0,Command & Control
+543,13,network,1,0,Actions on Objectives
+548,13,network,1,0,Actions on Objectives
+545,14,network,1,0,Actions on Objectives
+31188,4,network,0,0,Reconnaissance
+5733,5,auth,0,48,Exploitation
+100272,12,network,1,0,Command & Control
+1866,6,syscheck,0,0,Weaponization
+1044,6,syscheck,0,0,Weaponization
+3442,5,network,1,0,Delivery
+5762,6,auth,0,10,Exploitation
+3488,5,network,0,0,Delivery
+5716,8,auth,0,23,Exploitation
+3593,4,network,0,0,Delivery
+3302,5,network,0,0,Delivery
+1691,6,syscheck,0,0,Weaponization
+3294,7,network,0,0,Delivery
+5709,5,auth,0,25,Exploitation
+573,7,syscheck,0,0,Installation
+1208,3,syscheck,0,0,Weaponization
+100326,10,network,1,0,Command & Control
+523,14,network,0,0,Actions on Objectives
+5734,8,auth,1,17,Exploitation
+518,13,network,0,0,Actions on Objectives
+523,12,network,1,0,Actions on Objectives
+1454,5,syscheck,0,0,Weaponization
+528,13,network,0,0,Actions on Objectives
+501,14,network,0,0,Actions on Objectives
+31074,3,network,0,0,Reconnaissance
+3028,5,network,1,0,Delivery
+512,12,network,0,0,Actions on Objectives
+593,10,syscheck,1,0,Installation
+100391,14,network,1,0,Command & Control
+551,7,syscheck,1,0,Installation
+100060,11,network,1,0,Command & Control
+538,14,network,1,0,Actions on Objectives
+3668,6,network,0,0,Delivery
+3323,5,network,1,0,Delivery
+31164,2,network,0,0,Reconnaissance
+508,12,network,0,0,Actions on Objectives
+500,14,network,1,0,Actions on Objectives
+1009,6,syscheck,0,0,Weaponization
+3480,4,network,0,0,Delivery
+5764,8,auth,0,45,Exploitation
+100286,12,network,1,0,Command & Control
+31438,3,network,0,0,Reconnaissance
+575,11,syscheck,1,0,Installation
+574,8,syscheck,1,0,Installation
+553,10,syscheck,1,0,Installation
+562,11,syscheck,0,0,Installation
+1950,5,syscheck,0,0,Weaponization
+5732,8,auth,0,20,Exploitation
+100271,13,network,1,0,Command & Control
+577,9,syscheck,1,0,Installation
+31065,4,network,0,0,Reconnaissance
+1977,4,syscheck,0,0,Weaponization
+100112,12,network,1,0,Command & Control
+582,11,syscheck,0,0,Installation
+3376,7,network,0,0,Delivery
+3750,6,network,1,0,Delivery
+100482,13,network,1,0,Command & Control
+5743,9,auth,1,44,Exploitation
+31340,2,network,1,0,Reconnaissance
+3696,4,network,0,0,Delivery
+1362,6,syscheck,0,0,Weaponization
+100355,13,network,1,0,Command & Control
+3886,6,network,0,0,Delivery
+31236,2,network,0,0,Reconnaissance
+100433,10,network,1,0,Command & Control
+31124,4,network,0,0,Reconnaissance
+3727,7,network,0,0,Delivery
+100245,12,network,1,0,Command & Control
+1192,6,syscheck,0,0,Weaponization
+100035,11,network,1,0,Command & Control
+5737,7,auth,0,43,Exploitation
+510,14,network,0,0,Actions on Objectives
+567,7,syscheck,1,0,Installation
+31127,4,network,0,0,Reconnaissance
+31265,5,network,0,0,Reconnaissance
+502,14,network,0,0,Actions on Objectives
+100322,12,network,1,0,Command & Control
+544,13,network,1,0,Actions on Objectives
+549,13,network,0,0,Actions on Objectives
+517,13,network,1,0,Actions on Objectives
+31087,3,network,0,0,Reconnaissance
+1042,4,syscheck,0,0,Weaponization
+537,13,network,1,0,Actions on Objectives
+560,7,syscheck,1,0,Installation
+31466,3,network,0,0,Reconnaissance
+572,11,syscheck,1,0,Installation
+511,13,network,1,0,Actions on Objectives
+1640,4,syscheck,0,0,Weaponization
+100352,13,network,1,0,Command & Control
+560,10,syscheck,0,0,Installation
+565,11,syscheck,0,0,Installation
+1705,6,syscheck,0,0,Weaponization
+100237,10,network,1,0,Command & Control
+31074,4,network,0,0,Reconnaissance
+586,7,syscheck,0,0,Installation
+541,12,network,0,0,Actions on Objectives
+3137,6,network,1,0,Delivery
+5746,6,auth,1,36,Exploitation
+1415,4,syscheck,0,0,Weaponization
+3384,7,network,0,0,Delivery
+1129,3,syscheck,0,0,Weaponization
+100375,13,network,1,0,Command & Control
+3392,5,network,0,0,Delivery
+31128,2,network,0,0,Reconnaissance
+3355,7,network,1,0,Delivery
+5708,5,auth,0,22,Exploitation
+5742,5,auth,0,11,Exploitation
+565,7,syscheck,1,0,Installation
+518,13,network,0,0,Actions on Objectives
+566,8,syscheck,1,0,Installation
+582,8,syscheck,1,0,Installation
+5759,6,auth,0,14,Exploitation
+5736,8,auth,1,17,Exploitation
+1764,5,syscheck,0,0,Weaponization
+1175,3,syscheck,0,0,Weaponization
+1466,3,syscheck,0,0,Weaponization
+5734,5,auth,1,14,Exploitation
+31041,2,network,0,0,Reconnaissance
+514,14,network,0,0,Actions on Objectives
+590,8,syscheck,1,0,Installation
+31214,4,network,0,0,Reconnaissance
+5724,7,auth,1,38,Exploitation
+508,12,network,0,0,Actions on Objectives
+31306,5,network,0,0,Reconnaissance
+533,12,network,1,0,Actions on Objectives
+563,10,syscheck,0,0,Installation
+507,13,network,1,0,Actions on Objectives
+577,10,syscheck,1,0,Installation
+100203,12,network,1,0,Command & Control
+100425,14,network,1,0,Command & Control
+567,8,syscheck,0,0,Installation
+1768,5,syscheck,0,0,Weaponization
+550,10,syscheck,0,0,Installation
+5709,5,auth,1,37,Exploitation
+1742,3,syscheck,0,0,Weaponization
+1693,6,syscheck,0,0,Weaponization
+31332,2,network,0,0,Reconnaissance
+548,14,network,0,0,Actions on Objectives
+592,7,syscheck,1,0,Installation
+563,9,syscheck,1,0,Installation
+3316,6,network,0,0,Delivery
+31494,2,network,0,0,Reconnaissance
+562,9,syscheck,0,0,Installation
+100029,10,network,1,0,Command & Control
+3019,7,network,0,0,Delivery
+550,10,syscheck,1,0,Installation
+1792,5,syscheck,0,0,Weaponization
+31469,4,network,0,0,Reconnaissance
+1042,4,syscheck,0,0,Weaponization
+100277,11,network,1,0,Command & Control
+1349,4,syscheck,0,0,Weaponization
+1911,6,syscheck,0,0,Weaponization
+31244,5,network,1,0,Reconnaissance
+564,11,syscheck,0,0,Installation
+1557,3,syscheck,0,0,Weaponization
+1146,5,syscheck,0,0,Weaponization
+100378,12,network,1,0,Command & Control
+592,10,syscheck,1,0,Installation
+1824,4,syscheck,0,0,Weaponization
+1353,4,syscheck,0,0,Weaponization
+100200,12,network,1,0,Command & Control
+541,14,network,1,0,Actions on Objectives
+555,10,syscheck,0,0,Installation
+516,14,network,0,0,Actions on Objectives
+3752,5,network,0,0,Delivery
+3975,5,network,1,0,Delivery
+3127,6,network,0,0,Delivery
+100344,12,network,1,0,Command & Control
+525,13,network,0,0,Actions on Objectives
+5722,9,auth,0,6,Exploitation
+31155,2,network,0,0,Reconnaissance
+580,11,syscheck,0,0,Installation
+1455,5,syscheck,0,0,Weaponization
+31111,3,network,0,0,Reconnaissance
+100167,11,network,1,0,Command & Control
+5736,5,auth,0,14,Exploitation
+503,14,network,1,0,Actions on Objectives
+1942,5,syscheck,0,0,Weaponization
+100037,13,network,1,0,Command & Control
+566,9,syscheck,1,0,Installation
+590,9,syscheck,0,0,Installation
+5713,6,auth,0,35,Exploitation
+1103,4,syscheck,0,0,Weaponization
+1127,4,syscheck,0,0,Weaponization
+100280,14,network,1,0,Command & Control
+3711,7,network,0,0,Delivery
+3962,7,network,0,0,Delivery
+31227,2,network,0,0,Reconnaissance
+31189,3,network,0,0,Reconnaissance
+581,9,syscheck,1,0,Installation
+596,9,syscheck,1,0,Installation
+5726,8,auth,0,34,Exploitation
+5747,7,auth,0,24,Exploitation
+5767,7,auth,0,13,Exploitation
+5775,5,auth,0,30,Exploitation
+100105,14,network,1,0,Command & Control
+527,13,network,0,0,Actions on Objectives
+3880,4,network,0,0,Delivery
+5765,6,auth,1,17,Exploitation
+1712,3,syscheck,0,0,Weaponization
+100380,13,network,1,0,Command & Control
+531,12,network,0,0,Actions on Objectives
+100445,14,network,1,0,Command & Control
+100250,11,network,1,0,Command & Control
+31223,4,network,0,0,Reconnaissance
+3636,7,network,1,0,Delivery
+100463,12,network,1,0,Command & Control
+598,9,syscheck,1,0,Installation
+100288,12,network,1,0,Command & Control
+5714,6,auth,0,27,Exploitation
+100093,10,network,1,0,Command & Control
+564,10,syscheck,0,0,Installation
+100429,10,network,1,0,Command & Control
+100427,12,network,1,0,Command & Control
+580,7,syscheck,0,0,Installation
+31338,3,network,0,0,Reconnaissance
+31327,2,network,0,0,Reconnaissance
+1824,5,syscheck,0,0,Weaponization
+574,11,syscheck,1,0,Installation
+500,13,network,0,0,Actions on Objectives
+100309,13,network,1,0,Command & Control
+1494,3,syscheck,0,0,Weaponization
+1578,4,syscheck,0,0,Weaponization
+31486,4,network,0,0,Reconnaissance
+31282,4,network,0,0,Reconnaissance
+518,12,network,1,0,Actions on Objectives
+564,9,syscheck,1,0,Installation
+511,13,network,1,0,Actions on Objectives
+552,7,syscheck,1,0,Installation
+525,13,network,0,0,Actions on Objectives
+520,12,network,0,0,Actions on Objectives
+5726,7,auth,1,21,Exploitation
+100099,10,network,1,0,Command & Control
+1190,5,syscheck,0,0,Weaponization
+31140,5,network,0,0,Reconnaissance
+542,13,network,1,0,Actions on Objectives
+31151,5,network,0,0,Reconnaissance
+31009,5,network,0,0,Reconnaissance
+31364,5,network,0,0,Reconnaissance
+100401,13,network,1,0,Command & Control
+569,7,syscheck,1,0,Installation
+31010,5,network,0,0,Reconnaissance
+1701,5,syscheck,0,0,Weaponization
+31354,5,network,0,0,Reconnaissance
+100256,10,network,1,0,Command & Control
+31442,5,network,0,0,Reconnaissance
+31482,4,network,0,0,Reconnaissance
+100093,11,network,1,0,Command & Control
+31385,3,network,0,0,Reconnaissance
+1697,3,syscheck,0,0,Weaponization
+525,14,network,1,0,Actions on Objectives
+100220,12,network,1,0,Command & Control
+1897,5,syscheck,0,0,Weaponization
+1354,5,syscheck,0,0,Weaponization
+31327,5,network,0,0,Reconnaissance
+100446,14,network,1,0,Command & Control
+1092,3,syscheck,0,0,Weaponization
+5762,5,auth,0,21,Exploitation
+522,14,network,0,0,Actions on Objectives
+5765,8,auth,0,49,Exploitation
+3186,5,network,0,0,Delivery
+31410,5,network,0,0,Reconnaissance
+5764,5,auth,0,14,Exploitation
+536,13,network,0,0,Actions on Objectives
+1430,4,syscheck,0,0,Weaponization
+548,13,network,1,0,Actions on Objectives
+5752,8,auth,1,24,Exploitation
+530,14,network,1,0,Actions on Objectives
+31265,3,network,0,0,Reconnaissance
+527,13,network,0,0,Actions on Objectives
+502,13,network,0,0,Actions on Objectives
+520,12,network,1,0,Actions on Objectives
+5767,5,auth,0,32,Exploitation
+544,12,network,1,0,Actions on Objectives
+5785,7,auth,0,34,Exploitation
+31015,3,network,0,0,Reconnaissance
+100497,12,network,1,0,Command & Control
+1838,4,syscheck,0,0,Weaponization
+1583,4,syscheck,0,0,Weaponization
+100358,11,network,1,0,Command & Control
+3312,4,network,0,0,Delivery
+508,12,network,1,0,Actions on Objectives
+3802,4,network,0,0,Delivery
+533,12,network,0,0,Actions on Objectives
+531,13,network,1,0,Actions on Objectives
+570,7,syscheck,0,0,Installation
+3224,7,network,1,0,Delivery
+100481,12,network,1,0,Command & Control
+3381,6,network,0,0,Delivery
+31356,5,network,0,0,Reconnaissance
+1209,6,syscheck,0,0,Weaponization
+558,9,syscheck,1,0,Installation
+3709,5,network,0,0,Delivery
+562,9,syscheck,1,0,Installation
+3148,6,network,0,0,Delivery
+1684,6,syscheck,0,0,Weaponization
+100375,11,network,1,0,Command & Control
+5799,6,auth,0,8,Exploitation
+5760,7,auth,1,14,Exploitation
+31478,4,network,0,0,Reconnaissance
+31088,2,network,0,0,Reconnaissance
+3538,4,network,0,0,Delivery
+31188,5,network,0,0,Reconnaissance
+503,12,network,0,0,Actions on Objectives
+3270,7,network,0,0,Delivery
+3567,6,network,0,0,Delivery
+1613,4,syscheck,0,0,Weaponization
+31168,4,network,0,0,Reconnaissance
+530,14,network,0,0,Actions on Objectives
+538,13,network,0,0,Actions on Objectives
+547,12,network,1,0,Actions on Objectives
+100037,10,network,1,0,Command & Control
+5726,7,auth,0,21,Exploitation
+5770,7,auth,0,19,Exploitation
+100012,12,network,1,0,Command & Control
+5789,8,auth,1,13,Exploitation
+1771,3,syscheck,0,0,Weaponization
+100273,12,network,1,0,Command & Control
+31348,4,network,0,0,Reconnaissance
+31186,4,network,0,0,Reconnaissance
+31386,3,network,0,0,Reconnaissance
+1216,5,syscheck,0,0,Weaponization
+1535,4,syscheck,0,0,Weaponization
+535,13,network,1,0,Actions on Objectives
+3164,5,network,0,0,Delivery
+514,13,network,0,0,Actions on Objectives
+5728,5,auth,1,26,Exploitation
+3073,6,network,0,0,Delivery
+5755,6,auth,1,17,Exploitation
+31138,4,network,0,0,Reconnaissance
+100197,14,network,1,0,Command & Control
+100055,14,network,1,0,Command & Control
+526,13,network,1,0,Actions on Objectives
+100127,11,network,1,0,Command & Control
+585,8,syscheck,0,0,Installation
+1559,4,syscheck,0,0,Weaponization
+1848,4,syscheck,0,0,Weaponization
+562,7,syscheck,1,0,Installation
+31037,2,network,0,0,Reconnaissance
+3987,4,network,0,0,Delivery
+31157,2,network,0,0,Reconnaissance
+31430,5,network,0,0,Reconnaissance
+573,7,syscheck,0,0,Installation
+31159,3,network,1,0,Reconnaissance
+31146,5,network,0,0,Reconnaissance
+1001,3,syscheck,0,0,Weaponization
+31443,3,network,0,0,Reconnaissance
+31048,5,network,0,0,Reconnaissance
+1642,5,syscheck,0,0,Weaponization
+31049,5,network,0,0,Reconnaissance
+595,8,syscheck,1,0,Installation
+3246,7,network,0,0,Delivery
+565,8,syscheck,0,0,Installation
+31213,5,network,0,0,Reconnaissance
+31475,2,network,0,0,Reconnaissance
+3538,5,network,0,0,Delivery
+1542,5,syscheck,0,0,Weaponization
+5745,5,auth,0,39,Exploitation
+595,11,syscheck,0,0,Installation
+503,14,network,1,0,Actions on Objectives
+524,14,network,0,0,Actions on Objectives
+5735,5,auth,0,34,Exploitation
+3872,5,network,0,0,Delivery
+3879,6,network,0,0,Delivery
+100112,12,network,1,0,Command & Control
+5779,9,auth,0,40,Exploitation
+3121,4,network,1,0,Delivery
+100374,11,network,1,0,Command & Control
+527,12,network,1,0,Actions on Objectives
+5742,9,auth,0,44,Exploitation
+100084,14,network,1,0,Command & Control
+31460,4,network,0,0,Reconnaissance
+3001,5,network,0,0,Delivery
+3637,5,network,0,0,Delivery
+31486,5,network,0,0,Reconnaissance
+5712,7,auth,0,23,Exploitation
+589,8,syscheck,1,0,Installation
+1177,4,syscheck,0,0,Weaponization
+3542,4,network,1,0,Delivery
+3416,5,network,0,0,Delivery
+547,13,network,1,0,Actions on Objectives
+513,12,network,0,0,Actions on Objectives
+3848,6,network,0,0,Delivery
+3816,4,network,0,0,Delivery
+511,14,network,1,0,Actions on Objectives
+100253,14,network,1,0,Command & Control
+3995,6,network,0,0,Delivery
+1215,5,syscheck,0,0,Weaponization
+31144,4,network,0,0,Reconnaissance
+544,12,network,0,0,Actions on Objectives
+3532,7,network,0,0,Delivery
+5766,9,auth,0,36,Exploitation
+1831,6,syscheck,0,0,Weaponization
+504,13,network,1,0,Actions on Objectives
+553,7,syscheck,1,0,Installation
+1686,4,syscheck,0,0,Weaponization
+517,12,network,0,0,Actions on Objectives
+580,9,syscheck,0,0,Installation
+3066,4,network,1,0,Delivery
+31416,5,network,0,0,Reconnaissance
+1857,6,syscheck,0,0,Weaponization
+31269,3,network,0,0,Reconnaissance
+100175,12,network,1,0,Command & Control
+520,12,network,0,0,Actions on Objectives
+5720,9,auth,0,25,Exploitation
+1040,4,syscheck,0,0,Weaponization
+3293,7,network,0,0,Delivery
+596,10,syscheck,1,0,Installation
+5760,7,auth,1,26,Exploitation
+100368,10,network,1,0,Command & Control
+3141,7,network,0,0,Delivery
+587,7,syscheck,1,0,Installation
+3869,6,network,0,0,Delivery
+554,7,syscheck,1,0,Installation
+31204,5,network,0,0,Reconnaissance
+1552,5,syscheck,0,0,Weaponization
+552,9,syscheck,0,0,Installation
+1432,6,syscheck,0,0,Weaponization
+3598,4,network,0,0,Delivery
+31481,2,network,0,0,Reconnaissance
+3572,7,network,1,0,Delivery
+521,12,network,0,0,Actions on Objectives
+529,13,network,1,0,Actions on Objectives
+556,7,syscheck,1,0,Installation
+5771,8,auth,0,9,Exploitation
+31120,2,network,0,0,Reconnaissance
+1793,3,syscheck,0,0,Weaponization
+5738,6,auth,0,12,Exploitation
+5715,9,auth,0,30,Exploitation
+517,13,network,0,0,Actions on Objectives
+5741,8,auth,1,13,Exploitation
+3114,5,network,0,0,Delivery
+3527,7,network,1,0,Delivery
+552,8,syscheck,1,0,Installation
+31140,3,network,0,0,Reconnaissance
+520,14,network,0,0,Actions on Objectives
+521,14,network,0,0,Actions on Objectives
+588,10,syscheck,1,0,Installation
+558,7,syscheck,0,0,Installation
+1274,4,syscheck,0,0,Weaponization
+5792,5,auth,1,42,Exploitation
+5793,8,auth,1,22,Exploitation
+1439,6,syscheck,0,0,Weaponization
+31222,2,network,0,0,Reconnaissance
+31410,2,network,0,0,Reconnaissance
+1991,6,syscheck,0,0,Weaponization
+100354,14,network,1,0,Command & Control
+532,14,network,0,0,Actions on Objectives
+561,9,syscheck,1,0,Installation
+31165,5,network,0,0,Reconnaissance
+3627,7,network,0,0,Delivery
+31009,5,network,0,0,Reconnaissance
+100067,12,network,1,0,Command & Control
+5742,7,auth,1,23,Exploitation
+571,7,syscheck,1,0,Installation
+3272,7,network,0,0,Delivery
+1636,5,syscheck,0,0,Weaponization
+31000,5,network,0,0,Reconnaissance
+504,14,network,1,0,Actions on Objectives
+1688,4,syscheck,0,0,Weaponization
+31338,3,network,0,0,Reconnaissance
+3024,5,network,0,0,Delivery
+3337,5,network,0,0,Delivery
+31110,3,network,0,0,Reconnaissance
+515,14,network,1,0,Actions on Objectives
+537,12,network,0,0,Actions on Objectives
+100234,14,network,1,0,Command & Control
+547,12,network,1,0,Actions on Objectives
+100149,12,network,1,0,Command & Control
+5728,8,auth,1,31,Exploitation
+31268,5,network,0,0,Reconnaissance
+5740,7,auth,0,26,Exploitation
+1439,6,syscheck,0,0,Weaponization
+31488,3,network,1,0,Reconnaissance
+526,12,network,0,0,Actions on Objectives
+1557,5,syscheck,0,0,Weaponization
+563,9,syscheck,0,0,Installation
+100241,14,network,1,0,Command & Control
+572,9,syscheck,0,0,Installation
+31332,5,network,0,0,Reconnaissance
+536,12,network,1,0,Actions on Objectives
+31214,3,network,0,0,Reconnaissance
+31435,3,network,0,0,Reconnaissance
+1756,5,syscheck,0,0,Weaponization
+100170,14,network,1,0,Command & Control
+3704,4,network,0,0,Delivery
+562,11,syscheck,0,0,Installation
+100006,14,network,1,0,Command & Control
+566,7,syscheck,1,0,Installation
+3207,4,network,0,0,Delivery
+564,11,syscheck,1,0,Installation
+596,9,syscheck,1,0,Installation
+5725,6,auth,1,33,Exploitation
+562,7,syscheck,0,0,Installation
+3578,6,network,0,0,Delivery
+539,14,network,0,0,Actions on Objectives
+100358,11,network,1,0,Command & Control
+3426,4,network,0,0,Delivery
+31412,3,network,0,0,Reconnaissance
+518,14,network,1,0,Actions on Objectives
+3142,4,network,0,0,Delivery
+3364,5,network,1,0,Delivery
+31083,2,network,1,0,Reconnaissance
+563,9,syscheck,1,0,Installation
+5782,8,auth,0,35,Exploitation
+508,12,network,0,0,Actions on Objectives
+100315,11,network,1,0,Command & Control
+536,14,network,0,0,Actions on Objectives
+100217,11,network,1,0,Command & Control
+562,9,syscheck,1,0,Installation
+3256,7,network,0,0,Delivery
+551,9,syscheck,1,0,Installation
+3106,7,network,0,0,Delivery
+5774,5,auth,1,20,Exploitation
+505,12,network,0,0,Actions on Objectives
+1570,5,syscheck,0,0,Weaponization
+5771,8,auth,0,30,Exploitation
+531,13,network,0,0,Actions on Objectives
+1792,6,syscheck,0,0,Weaponization
+5760,6,auth,1,40,Exploitation
+31075,2,network,0,0,Reconnaissance
+527,13,network,0,0,Actions on Objectives
+1316,4,syscheck,0,0,Weaponization
+100344,14,network,1,0,Command & Control
+1069,4,syscheck,0,0,Weaponization
+5779,9,auth,0,11,Exploitation
+31433,5,network,0,0,Reconnaissance
+3440,4,network,0,0,Delivery
+100437,14,network,1,0,Command & Control
+100320,14,network,1,0,Command & Control
+584,8,syscheck,0,0,Installation
+545,14,network,0,0,Actions on Objectives
+559,8,syscheck,1,0,Installation
+5724,8,auth,0,44,Exploitation
+545,14,network,0,0,Actions on Objectives
+100085,14,network,1,0,Command & Control
+570,7,syscheck,0,0,Installation
+582,10,syscheck,1,0,Installation
+3307,4,network,0,0,Delivery
+100453,10,network,1,0,Command & Control
+5786,5,auth,0,28,Exploitation
+590,8,syscheck,0,0,Installation
+5768,9,auth,1,32,Exploitation
+100017,13,network,1,0,Command & Control
+3866,5,network,0,0,Delivery
+31370,5,network,0,0,Reconnaissance
+31055,4,network,0,0,Reconnaissance
+5701,5,auth,0,47,Exploitation
+3190,7,network,1,0,Delivery
+1678,5,syscheck,0,0,Weaponization
+1565,3,syscheck,0,0,Weaponization
+3861,7,network,1,0,Delivery
+593,7,syscheck,0,0,Installation
+5794,8,auth,0,5,Exploitation
+3740,5,network,0,0,Delivery
+31381,3,network,0,0,Reconnaissance
+3249,4,network,0,0,Delivery
+1951,5,syscheck,0,0,Weaponization
+565,8,syscheck,0,0,Installation
+5740,6,auth,0,19,Exploitation
+5739,7,auth,0,6,Exploitation
+1367,5,syscheck,0,0,Weaponization
+589,7,syscheck,1,0,Installation
+530,13,network,0,0,Actions on Objectives
+5756,8,auth,1,14,Exploitation
+1145,6,syscheck,0,0,Weaponization
+508,14,network,1,0,Actions on Objectives
+3646,4,network,0,0,Delivery
+31193,4,network,0,0,Reconnaissance
+1367,6,syscheck,0,0,Weaponization
+100003,10,network,1,0,Command & Control
+5705,6,auth,0,21,Exploitation
+5798,9,auth,1,20,Exploitation
+542,13,network,0,0,Actions on Objectives
+597,7,syscheck,1,0,Installation
+534,12,network,1,0,Actions on Objectives
+3283,6,network,0,0,Delivery
+31459,4,network,0,0,Reconnaissance
+3608,6,network,0,0,Delivery
+512,14,network,1,0,Actions on Objectives
+31242,2,network,0,0,Reconnaissance
+31214,5,network,0,0,Reconnaissance
+3695,5,network,0,0,Delivery
+500,14,network,0,0,Actions on Objectives
+31095,2,network,0,0,Reconnaissance
+544,14,network,0,0,Actions on Objectives
+5796,8,auth,1,24,Exploitation
+516,14,network,0,0,Actions on Objectives
+1666,3,syscheck,0,0,Weaponization
+539,12,network,1,0,Actions on Objectives
+100355,14,network,1,0,Command & Control
+544,14,network,1,0,Actions on Objectives
+31438,4,network,0,0,Reconnaissance
+555,8,syscheck,1,0,Installation
+31432,2,network,0,0,Reconnaissance
+5744,8,auth,1,23,Exploitation
+551,10,syscheck,0,0,Installation
+1462,5,syscheck,0,0,Weaponization
+100130,11,network,1,0,Command & Control
+527,14,network,1,0,Actions on Objectives
+3761,5,network,1,0,Delivery
+573,10,syscheck,1,0,Installation
+593,11,syscheck,0,0,Installation
+100157,14,network,1,0,Command & Control
+1210,4,syscheck,0,0,Weaponization
+576,9,syscheck,0,0,Installation
+3762,5,network,0,0,Delivery
+598,7,syscheck,0,0,Installation
+31361,2,network,0,0,Reconnaissance
+504,12,network,0,0,Actions on Objectives
+3410,7,network,0,0,Delivery
+1268,5,syscheck,0,0,Weaponization
+584,11,syscheck,1,0,Installation
+580,7,syscheck,1,0,Installation
+561,9,syscheck,0,0,Installation
+31193,3,network,0,0,Reconnaissance
+3195,6,network,1,0,Delivery
+5724,6,auth,0,33,Exploitation
+31153,5,network,0,0,Reconnaissance
+5747,8,auth,0,28,Exploitation
+526,13,network,0,0,Actions on Objectives
+100259,10,network,1,0,Command & Control
+585,9,syscheck,1,0,Installation
+507,13,network,1,0,Actions on Objectives
+509,12,network,1,0,Actions on Objectives
+1790,5,syscheck,0,0,Weaponization
+5773,9,auth,0,38,Exploitation
+569,11,syscheck,1,0,Installation
+505,14,network,1,0,Actions on Objectives
+5781,7,auth,0,33,Exploitation
+31446,2,network,0,0,Reconnaissance
+1855,5,syscheck,0,0,Weaponization
+100009,12,network,1,0,Command & Control
+5706,5,auth,0,30,Exploitation
+532,13,network,0,0,Actions on Objectives
+530,14,network,0,0,Actions on Objectives
+5782,5,auth,1,16,Exploitation
+512,12,network,0,0,Actions on Objectives
+100135,13,network,1,0,Command & Control
+574,10,syscheck,1,0,Installation
+5751,8,auth,1,25,Exploitation
+590,8,syscheck,0,0,Installation
+31015,2,network,0,0,Reconnaissance
+533,14,network,1,0,Actions on Objectives
+31281,3,network,0,0,Reconnaissance
+540,13,network,1,0,Actions on Objectives
+1891,5,syscheck,0,0,Weaponization
+1782,4,syscheck,0,0,Weaponization
+572,9,syscheck,0,0,Installation
+31113,5,network,0,0,Reconnaissance
+5747,7,auth,1,35,Exploitation
+100073,13,network,1,0,Command & Control
+100405,14,network,1,0,Command & Control
+5792,6,auth,0,33,Exploitation
+3819,5,network,0,0,Delivery
+100446,10,network,1,0,Command & Control
+5789,6,auth,1,29,Exploitation
+3835,7,network,0,0,Delivery
+3312,5,network,0,0,Delivery
+1244,4,syscheck,0,0,Weaponization
+100015,12,network,1,0,Command & Control
+1464,4,syscheck,0,0,Weaponization
+100323,12,network,1,0,Command & Control
+1166,3,syscheck,0,0,Weaponization
+5718,5,auth,1,27,Exploitation
+570,9,syscheck,1,0,Installation
+5724,9,auth,0,40,Exploitation
+3353,4,network,0,0,Delivery
+100004,14,network,1,0,Command & Control
+5785,9,auth,0,13,Exploitation
+571,9,syscheck,0,0,Installation
+1636,4,syscheck,0,0,Weaponization
+559,7,syscheck,1,0,Installation
+100190,12,network,1,0,Command & Control
+3830,6,network,0,0,Delivery
+3945,4,network,0,0,Delivery
+3559,7,network,0,0,Delivery
+5798,6,auth,1,10,Exploitation
+3365,7,network,0,0,Delivery
+3225,4,network,0,0,Delivery
+31080,4,network,0,0,Reconnaissance
+100182,12,network,1,0,Command & Control
+100354,14,network,1,0,Command & Control
+3832,7,network,0,0,Delivery
+1359,5,syscheck,0,0,Weaponization
+505,12,network,1,0,Actions on Objectives
+31050,4,network,0,0,Reconnaissance
+31174,4,network,0,0,Reconnaissance
+3082,4,network,1,0,Delivery
+5732,5,auth,1,14,Exploitation
+505,12,network,1,0,Actions on Objectives
+567,8,syscheck,0,0,Installation
+578,9,syscheck,1,0,Installation
+3546,4,network,1,0,Delivery
+559,11,syscheck,1,0,Installation
+31447,2,network,0,0,Reconnaissance
+1870,4,syscheck,0,0,Weaponization
+5706,9,auth,1,16,Exploitation
+31303,5,network,0,0,Reconnaissance
+3377,6,network,0,0,Delivery
+1316,4,syscheck,0,0,Weaponization
+583,11,syscheck,1,0,Installation
+31473,4,network,0,0,Reconnaissance
+3250,6,network,0,0,Delivery
+100179,14,network,1,0,Command & Control
+528,13,network,1,0,Actions on Objectives
+554,10,syscheck,0,0,Installation
+3592,5,network,0,0,Delivery
+1908,4,syscheck,0,0,Weaponization
+100398,14,network,1,0,Command & Control
+3292,4,network,0,0,Delivery
+534,14,network,1,0,Actions on Objectives
+5793,6,auth,0,40,Exploitation
+31447,3,network,0,0,Reconnaissance
+31423,4,network,0,0,Reconnaissance
+580,9,syscheck,1,0,Installation
+543,14,network,0,0,Actions on Objectives
+1166,6,syscheck,0,0,Weaponization
+5747,5,auth,0,18,Exploitation
+3966,4,network,0,0,Delivery
+31355,5,network,0,0,Reconnaissance
+516,12,network,0,0,Actions on Objectives
+31417,2,network,0,0,Reconnaissance
+515,14,network,0,0,Actions on Objectives
+100113,12,network,1,0,Command & Control
+3636,7,network,1,0,Delivery
+1524,6,syscheck,0,0,Weaponization
+520,13,network,1,0,Actions on Objectives
+1675,6,syscheck,0,0,Weaponization
+586,11,syscheck,1,0,Installation
+1866,3,syscheck,0,0,Weaponization
+100385,11,network,1,0,Command & Control
+31300,4,network,0,0,Reconnaissance
+100127,14,network,1,0,Command & Control
+5700,8,auth,1,23,Exploitation
+502,14,network,1,0,Actions on Objectives
+3593,5,network,0,0,Delivery
+1322,4,syscheck,0,0,Weaponization
+5786,7,auth,1,31,Exploitation
+1491,5,syscheck,0,0,Weaponization
+3819,6,network,0,0,Delivery
+31365,2,network,0,0,Reconnaissance
+3436,7,network,0,0,Delivery
+585,11,syscheck,1,0,Installation
+591,8,syscheck,0,0,Installation
+5771,7,auth,0,25,Exploitation
+31217,4,network,0,0,Reconnaissance
+576,8,syscheck,1,0,Installation
+547,14,network,1,0,Actions on Objectives
+5771,6,auth,0,18,Exploitation
+3115,4,network,0,0,Delivery
+31267,5,network,0,0,Reconnaissance
+3552,4,network,0,0,Delivery
+3856,4,network,1,0,Delivery
+31399,5,network,0,0,Reconnaissance
+570,10,syscheck,1,0,Installation
+100424,13,network,1,0,Command & Control
+31397,4,network,0,0,Reconnaissance
+31220,5,network,0,0,Reconnaissance
+31206,3,network,0,0,Reconnaissance
+100097,11,network,1,0,Command & Control
+3794,7,network,0,0,Delivery
+3529,4,network,0,0,Delivery
+3854,7,network,1,0,Delivery
+527,13,network,1,0,Actions on Objectives
+5763,9,auth,0,11,Exploitation
+555,9,syscheck,1,0,Installation
+3776,7,network,0,0,Delivery
+100167,12,network,1,0,Command & Control
+573,11,syscheck,0,0,Installation
+1374,3,syscheck,0,0,Weaponization
+575,11,syscheck,0,0,Installation
+536,12,network,1,0,Actions on Objectives
+543,13,network,0,0,Actions on Objectives
+31195,4,network,1,0,Reconnaissance
+3726,6,network,0,0,Delivery
+5707,7,auth,1,7,Exploitation
+569,10,syscheck,0,0,Installation
+505,14,network,1,0,Actions on Objectives
+5739,7,auth,0,17,Exploitation
+31204,4,network,0,0,Reconnaissance
+557,7,syscheck,1,0,Installation
+5777,9,auth,0,31,Exploitation
+5778,7,auth,0,45,Exploitation
+5724,6,auth,0,37,Exploitation
+100141,10,network,1,0,Command & Control
+1134,5,syscheck,0,0,Weaponization
+31382,4,network,0,0,Reconnaissance
+31439,5,network,0,0,Reconnaissance
+1418,6,syscheck,0,0,Weaponization
+31143,5,network,0,0,Reconnaissance
+580,7,syscheck,1,0,Installation
+100186,14,network,1,0,Command & Control
+100308,12,network,1,0,Command & Control
+515,14,network,1,0,Actions on Objectives
+532,13,network,1,0,Actions on Objectives
+5719,9,auth,1,33,Exploitation
+100217,10,network,1,0,Command & Control
+1998,5,syscheck,0,0,Weaponization
+571,11,syscheck,0,0,Installation
+31023,4,network,0,0,Reconnaissance
+3171,4,network,0,0,Delivery
+590,8,syscheck,0,0,Installation
+5760,5,auth,0,33,Exploitation
+100154,10,network,1,0,Command & Control
+5733,8,auth,0,37,Exploitation
+500,12,network,0,0,Actions on Objectives
+5750,6,auth,0,10,Exploitation
+566,11,syscheck,0,0,Installation
+566,11,syscheck,1,0,Installation
+3951,6,network,0,0,Delivery
+593,11,syscheck,1,0,Installation
+1098,6,syscheck,0,0,Weaponization
+504,12,network,0,0,Actions on Objectives
+5761,9,auth,0,11,Exploitation
+1489,6,syscheck,0,0,Weaponization
+31474,5,network,0,0,Reconnaissance
+589,7,syscheck,1,0,Installation
+584,7,syscheck,0,0,Installation
+591,10,syscheck,0,0,Installation
+5752,8,auth,1,37,Exploitation
+5768,7,auth,0,40,Exploitation
+100463,13,network,1,0,Command & Control
+545,14,network,1,0,Actions on Objectives
+593,11,syscheck,0,0,Installation
+100048,14,network,1,0,Command & Control
+513,13,network,1,0,Actions on Objectives
+541,14,network,1,0,Actions on Objectives
+3470,4,network,0,0,Delivery
+5762,5,auth,0,47,Exploitation
+3646,4,network,1,0,Delivery
+554,9,syscheck,0,0,Installation
+5779,5,auth,0,8,Exploitation
+501,13,network,0,0,Actions on Objectives
+1148,4,syscheck,0,0,Weaponization
+3756,5,network,0,0,Delivery
+31211,5,network,0,0,Reconnaissance
+3130,4,network,0,0,Delivery
+548,12,network,0,0,Actions on Objectives
+522,13,network,0,0,Actions on Objectives
+31324,4,network,0,0,Reconnaissance
+3411,6,network,0,0,Delivery
+544,14,network,0,0,Actions on Objectives
+3330,4,network,0,0,Delivery
+31373,2,network,0,0,Reconnaissance
+1692,5,syscheck,0,0,Weaponization
+1790,4,syscheck,0,0,Weaponization
+1327,6,syscheck,0,0,Weaponization
+31319,3,network,0,0,Reconnaissance
+31183,2,network,0,0,Reconnaissance
+31046,4,network,1,0,Reconnaissance
+31257,3,network,1,0,Reconnaissance
+100071,13,network,1,0,Command & Control
+1026,3,syscheck,0,0,Weaponization
+545,12,network,0,0,Actions on Objectives
+31059,4,network,0,0,Reconnaissance
+3882,5,network,0,0,Delivery
+1095,3,syscheck,0,0,Weaponization
+31315,3,network,0,0,Reconnaissance
+3245,6,network,0,0,Delivery
+582,11,syscheck,0,0,Installation
+3127,6,network,1,0,Delivery
+3654,6,network,0,0,Delivery
+3279,4,network,0,0,Delivery
+5712,5,auth,0,38,Exploitation
+597,7,syscheck,1,0,Installation
+5720,7,auth,1,48,Exploitation
+5777,6,auth,0,8,Exploitation
+5789,6,auth,1,39,Exploitation
+3901,6,network,0,0,Delivery
+5707,6,auth,0,33,Exploitation
+522,14,network,1,0,Actions on Objectives
+100466,13,network,1,0,Command & Control
+1265,5,syscheck,0,0,Weaponization
+5754,6,auth,0,20,Exploitation
+509,14,network,1,0,Actions on Objectives
+31155,4,network,0,0,Reconnaissance
+5712,9,auth,1,19,Exploitation
+31437,3,network,0,0,Reconnaissance
+5721,9,auth,0,37,Exploitation
+5741,5,auth,0,32,Exploitation
+1341,3,syscheck,0,0,Weaponization
+1578,5,syscheck,0,0,Weaponization
+5771,8,auth,0,21,Exploitation
+5709,5,auth,0,48,Exploitation
+562,9,syscheck,1,0,Installation
+100221,12,network,1,0,Command & Control
+583,10,syscheck,0,0,Installation
+1559,3,syscheck,0,0,Weaponization
+3873,6,network,1,0,Delivery
+31043,2,network,0,0,Reconnaissance
+31291,2,network,0,0,Reconnaissance
+1798,6,syscheck,0,0,Weaponization
+31285,5,network,0,0,Reconnaissance
+3120,4,network,0,0,Delivery
+1187,5,syscheck,0,0,Weaponization
+576,8,syscheck,0,0,Installation
+5771,5,auth,1,32,Exploitation
+1888,5,syscheck,0,0,Weaponization
+570,10,syscheck,0,0,Installation
+100253,11,network,1,0,Command & Control
+561,7,syscheck,0,0,Installation
+3324,6,network,1,0,Delivery
+3513,7,network,0,0,Delivery
+100464,13,network,1,0,Command & Control
+3053,5,network,0,0,Delivery
+100119,10,network,1,0,Command & Control
+100303,14,network,1,0,Command & Control
+100347,10,network,1,0,Command & Control
+5725,7,auth,1,5,Exploitation
+562,11,syscheck,0,0,Installation
+31046,2,network,0,0,Reconnaissance
+3565,5,network,0,0,Delivery
+505,12,network,1,0,Actions on Objectives
+1260,3,syscheck,0,0,Weaponization
+100231,13,network,1,0,Command & Control
+541,13,network,1,0,Actions on Objectives
+5725,9,auth,0,23,Exploitation
+507,14,network,0,0,Actions on Objectives
+1418,5,syscheck,0,0,Weaponization
+584,8,syscheck,1,0,Installation
+31159,3,network,0,0,Reconnaissance
+5719,6,auth,0,22,Exploitation
+31057,2,network,0,0,Reconnaissance
+5705,8,auth,0,12,Exploitation
+5713,9,auth,0,38,Exploitation
+5779,9,auth,0,11,Exploitation
+3589,5,network,0,0,Delivery
+31299,5,network,0,0,Reconnaissance
+5706,7,auth,0,28,Exploitation
+100069,11,network,1,0,Command & Control
+3287,4,network,0,0,Delivery
+31308,5,network,0,0,Reconnaissance
+3165,5,network,0,0,Delivery
+588,11,syscheck,1,0,Installation
+100244,10,network,1,0,Command & Control
+31115,2,network,0,0,Reconnaissance
+100124,10,network,1,0,Command & Control
+1895,6,syscheck,0,0,Weaponization
+1516,5,syscheck,0,0,Weaponization
+1785,4,syscheck,0,0,Weaponization
+31031,2,network,0,0,Reconnaissance
+31341,2,network,0,0,Reconnaissance
+31087,5,network,0,0,Reconnaissance
+536,14,network,0,0,Actions on Objectives
+5745,5,auth,0,30,Exploitation
+100373,13,network,1,0,Command & Control
+100458,14,network,1,0,Command & Control
+507,14,network,1,0,Actions on Objectives
+578,8,syscheck,1,0,Installation
+561,8,syscheck,0,0,Installation
+3249,6,network,0,0,Delivery
+541,14,network,0,0,Actions on Objectives
+512,13,network,0,0,Actions on Objectives
+591,7,syscheck,0,0,Installation
+100334,13,network,1,0,Command & Control
+1375,4,syscheck,0,0,Weaponization
+100107,10,network,1,0,Command & Control
+503,13,network,1,0,Actions on Objectives
+3606,7,network,0,0,Delivery
+508,14,network,0,0,Actions on Objectives
+100160,14,network,1,0,Command & Control
+511,12,network,1,0,Actions on Objectives
+553,10,syscheck,0,0,Installation
+3077,5,network,0,0,Delivery
+5740,6,auth,0,44,Exploitation
+100133,11,network,1,0,Command & Control
+100094,10,network,1,0,Command & Control
+31060,5,network,0,0,Reconnaissance
+568,10,syscheck,1,0,Installation
+536,12,network,1,0,Actions on Objectives
+31165,4,network,0,0,Reconnaissance
+513,13,network,0,0,Actions on Objectives
+542,12,network,1,0,Actions on Objectives
+533,13,network,0,0,Actions on Objectives
+100383,11,network,1,0,Command & Control
+100179,14,network,1,0,Command & Control
+31033,5,network,0,0,Reconnaissance
+5756,7,auth,0,27,Exploitation
+571,11,syscheck,1,0,Installation
+5783,5,auth,0,33,Exploitation
+523,13,network,0,0,Actions on Objectives
+100292,14,network,1,0,Command & Control
+5797,6,auth,0,46,Exploitation
+514,14,network,0,0,Actions on Objectives
+31106,3,network,1,0,Reconnaissance
+31124,2,network,0,0,Reconnaissance
+547,13,network,1,0,Actions on Objectives
+3342,4,network,0,0,Delivery
+500,13,network,1,0,Actions on Objectives
+569,7,syscheck,1,0,Installation
+5785,9,auth,0,32,Exploitation
+592,7,syscheck,1,0,Installation
+1010,5,syscheck,0,0,Weaponization
+5794,7,auth,1,21,Exploitation
+3896,4,network,0,0,Delivery
+553,10,syscheck,0,0,Installation
+5752,9,auth,1,44,Exploitation
+581,11,syscheck,0,0,Installation
+5760,5,auth,0,38,Exploitation
+100016,10,network,1,0,Command & Control
+31019,2,network,0,0,Reconnaissance
+532,13,network,1,0,Actions on Objectives
+100144,10,network,1,0,Command & Control
+3992,4,network,0,0,Delivery
+3453,6,network,0,0,Delivery
+100109,12,network,1,0,Command & Control
+509,14,network,0,0,Actions on Objectives
+3475,6,network,0,0,Delivery
+3041,6,network,0,0,Delivery
+5737,9,auth,0,30,Exploitation
+1757,5,syscheck,0,0,Weaponization
+31316,5,network,0,0,Reconnaissance
+1463,4,syscheck,0,0,Weaponization
+31149,2,network,0,0,Reconnaissance
+31223,3,network,0,0,Reconnaissance
+100273,11,network,1,0,Command & Control
+5708,7,auth,0,25,Exploitation
+100475,13,network,1,0,Command & Control
+1033,6,syscheck,0,0,Weaponization
+1815,5,syscheck,0,0,Weaponization
+3753,5,network,0,0,Delivery
+514,12,network,0,0,Actions on Objectives
+1863,4,syscheck,0,0,Weaponization
+545,14,network,0,0,Actions on Objectives
+514,12,network,1,0,Actions on Objectives
+527,14,network,1,0,Actions on Objectives
+1501,3,syscheck,0,0,Weaponization
+5746,7,auth,0,38,Exploitation
+31474,2,network,0,0,Reconnaissance
+100370,11,network,1,0,Command & Control
+5722,5,auth,0,27,Exploitation
+100095,14,network,1,0,Command & Control
+1226,3,syscheck,0,0,Weaponization
+544,12,network,0,0,Actions on Objectives
+554,10,syscheck,0,0,Installation
+573,10,syscheck,0,0,Installation
+100393,14,network,1,0,Command & Control
+31115,5,network,1,0,Reconnaissance
+521,13,network,1,0,Actions on Objectives
+100411,12,network,1,0,Command & Control
+541,14,network,1,0,Actions on Objectives
+1663,3,syscheck,0,0,Weaponization
+550,11,syscheck,0,0,Installation
+5749,9,auth,1,7,Exploitation
+31410,5,network,0,0,Reconnaissance
+5718,7,auth,1,48,Exploitation
+501,12,network,1,0,Actions on Objectives
+100368,14,network,1,0,Command & Control
+31165,2,network,0,0,Reconnaissance
+3857,7,network,1,0,Delivery
+31016,5,network,0,0,Reconnaissance
+545,13,network,1,0,Actions on Objectives
+5796,7,auth,0,33,Exploitation
+3401,7,network,0,0,Delivery
+1873,3,syscheck,0,0,Weaponization
+1369,3,syscheck,0,0,Weaponization
+100386,10,network,1,0,Command & Control
+551,8,syscheck,1,0,Installation
+1235,4,syscheck,0,0,Weaponization
+1787,3,syscheck,0,0,Weaponization
+5744,8,auth,0,46,Exploitation
+504,12,network,0,0,Actions on Objectives
+5736,6,auth,1,22,Exploitation
+100274,10,network,1,0,Command & Control
+5798,9,auth,0,47,Exploitation
+31364,2,network,0,0,Reconnaissance
+100388,13,network,1,0,Command & Control
+100490,10,network,1,0,Command & Control
+569,9,syscheck,1,0,Installation
+547,12,network,1,0,Actions on Objectives
+3192,4,network,0,0,Delivery
+100153,10,network,1,0,Command & Control
+1648,4,syscheck,0,0,Weaponization
+3524,4,network,0,0,Delivery
+31088,5,network,1,0,Reconnaissance
+5762,8,auth,1,10,Exploitation
+3247,7,network,0,0,Delivery
+3685,4,network,0,0,Delivery
+506,13,network,1,0,Actions on Objectives
+100130,10,network,1,0,Command & Control
+595,8,syscheck,1,0,Installation
+100274,12,network,1,0,Command & Control
+5753,9,auth,0,37,Exploitation
+584,9,syscheck,0,0,Installation
+100023,12,network,1,0,Command & Control
+3837,7,network,0,0,Delivery
+5761,6,auth,0,37,Exploitation
+585,9,syscheck,1,0,Installation
+5710,8,auth,0,29,Exploitation
+1258,5,syscheck,0,0,Weaponization
+5727,7,auth,1,47,Exploitation
+100275,12,network,1,0,Command & Control
+5726,9,auth,0,17,Exploitation
+100034,13,network,1,0,Command & Control
+595,8,syscheck,0,0,Installation
+595,11,syscheck,0,0,Installation
+31346,5,network,0,0,Reconnaissance
+530,14,network,1,0,Actions on Objectives
+596,9,syscheck,1,0,Installation
+100082,12,network,1,0,Command & Control
+31359,3,network,0,0,Reconnaissance
+564,9,syscheck,1,0,Installation
+515,12,network,1,0,Actions on Objectives
+3522,7,network,0,0,Delivery
+1525,4,syscheck,0,0,Weaponization
+1583,3,syscheck,0,0,Weaponization
+515,14,network,1,0,Actions on Objectives
+590,10,syscheck,0,0,Installation
+31110,5,network,0,0,Reconnaissance
+585,11,syscheck,1,0,Installation
+31047,3,network,0,0,Reconnaissance
+563,10,syscheck,1,0,Installation
+1254,6,syscheck,0,0,Weaponization
+1748,3,syscheck,0,0,Weaponization
+100254,11,network,1,0,Command & Control
+31276,5,network,1,0,Reconnaissance
+31068,2,network,0,0,Reconnaissance
+3303,7,network,0,0,Delivery
+5732,9,auth,1,12,Exploitation
+581,8,syscheck,0,0,Installation
+100016,12,network,1,0,Command & Control
+5736,7,auth,0,46,Exploitation
+5723,9,auth,0,21,Exploitation
+3940,6,network,0,0,Delivery
+3853,7,network,0,0,Delivery
+1898,5,syscheck,0,0,Weaponization
+100080,12,network,1,0,Command & Control
+549,13,network,1,0,Actions on Objectives
+546,14,network,1,0,Actions on Objectives
+31042,4,network,0,0,Reconnaissance
+31228,2,network,0,0,Reconnaissance
+5769,6,auth,0,47,Exploitation
+5755,9,auth,1,13,Exploitation
+3217,7,network,1,0,Delivery
+5795,5,auth,0,20,Exploitation
+3367,6,network,0,0,Delivery
+500,13,network,1,0,Actions on Objectives
+558,10,syscheck,1,0,Installation
+100263,11,network,1,0,Command & Control
+31297,4,network,0,0,Reconnaissance
+31293,2,network,0,0,Reconnaissance
+5759,7,auth,1,6,Exploitation
+100052,11,network,1,0,Command & Control
+5747,6,auth,0,17,Exploitation
+5707,6,auth,0,31,Exploitation
+1748,6,syscheck,0,0,Weaponization
+548,14,network,0,0,Actions on Objectives
+31166,2,network,0,0,Reconnaissance
+506,14,network,0,0,Actions on Objectives
+1753,5,syscheck,0,0,Weaponization
+586,7,syscheck,1,0,Installation
+100358,10,network,1,0,Command & Control
+100410,10,network,1,0,Command & Control
+5787,7,auth,0,31,Exploitation
+3923,6,network,0,0,Delivery
+1432,4,syscheck,0,0,Weaponization
+100125,10,network,1,0,Command & Control
+585,11,syscheck,1,0,Installation
+5788,5,auth,0,46,Exploitation
+528,12,network,0,0,Actions on Objectives
+3769,7,network,0,0,Delivery
+100300,14,network,1,0,Command & Control
+533,14,network,1,0,Actions on Objectives
+31268,3,network,0,0,Reconnaissance
+5758,9,auth,1,24,Exploitation
+1388,4,syscheck,0,0,Weaponization
+5742,5,auth,0,21,Exploitation
+571,11,syscheck,1,0,Installation
+5753,6,auth,1,27,Exploitation
+100339,14,network,1,0,Command & Control
+543,12,network,1,0,Actions on Objectives
+1753,3,syscheck,0,0,Weaponization
+100179,10,network,1,0,Command & Control
+5707,7,auth,0,14,Exploitation
+31030,2,network,0,0,Reconnaissance
+31030,3,network,0,0,Reconnaissance
+585,7,syscheck,0,0,Installation
+1131,3,syscheck,0,0,Weaponization
+31029,4,network,0,0,Reconnaissance
+594,11,syscheck,1,0,Installation
+100480,13,network,1,0,Command & Control
+100106,14,network,1,0,Command & Control
+500,12,network,1,0,Actions on Objectives
+596,9,syscheck,0,0,Installation
+1328,3,syscheck,0,0,Weaponization
+3437,6,network,0,0,Delivery
+100198,13,network,1,0,Command & Control
+589,10,syscheck,1,0,Installation
+504,12,network,1,0,Actions on Objectives
+5768,5,auth,0,6,Exploitation
+3294,5,network,0,0,Delivery
+567,10,syscheck,1,0,Installation
+100293,11,network,1,0,Command & Control
+31101,4,network,0,0,Reconnaissance
+542,12,network,1,0,Actions on Objectives
+517,14,network,0,0,Actions on Objectives
+31444,4,network,0,0,Reconnaissance
+597,8,syscheck,1,0,Installation
+100115,11,network,1,0,Command & Control
+593,9,syscheck,0,0,Installation
+1859,3,syscheck,0,0,Weaponization
+5743,8,auth,0,38,Exploitation
+544,12,network,0,0,Actions on Objectives
+3943,4,network,0,0,Delivery
+31077,4,network,0,0,Reconnaissance
+3220,6,network,0,0,Delivery
+527,13,network,1,0,Actions on Objectives
+5762,9,auth,0,26,Exploitation
+1617,6,syscheck,0,0,Weaponization
+3046,4,network,1,0,Delivery
+1945,4,syscheck,0,0,Weaponization
+100065,14,network,1,0,Command & Control
+582,8,syscheck,0,0,Installation
+1132,4,syscheck,0,0,Weaponization
+564,10,syscheck,0,0,Installation
+511,12,network,1,0,Actions on Objectives
+100090,13,network,1,0,Command & Control
+1800,4,syscheck,0,0,Weaponization
+1355,6,syscheck,0,0,Weaponization
+31186,4,network,0,0,Reconnaissance
+3054,5,network,0,0,Delivery
+5715,6,auth,1,21,Exploitation
+100009,12,network,1,0,Command & Control
+1573,3,syscheck,0,0,Weaponization
+100322,10,network,1,0,Command & Control
+3212,4,network,1,0,Delivery
+100059,12,network,1,0,Command & Control
+100067,14,network,1,0,Command & Control
+1577,6,syscheck,0,0,Weaponization
+100367,11,network,1,0,Command & Control
+31357,2,network,0,0,Reconnaissance
+100377,14,network,1,0,Command & Control
+100393,12,network,1,0,Command & Control
+561,7,syscheck,1,0,Installation
+583,11,syscheck,0,0,Installation
+549,14,network,1,0,Actions on Objectives
+1678,4,syscheck,0,0,Weaponization
+31044,5,network,0,0,Reconnaissance
+542,14,network,0,0,Actions on Objectives
+1848,3,syscheck,0,0,Weaponization
+100061,11,network,1,0,Command & Control
+31279,4,network,0,0,Reconnaissance
+100430,12,network,1,0,Command & Control
+31012,2,network,0,0,Reconnaissance
+3786,5,network,0,0,Delivery
+31378,5,network,0,0,Reconnaissance
+3063,4,network,0,0,Delivery
+1842,3,syscheck,0,0,Weaponization
+509,14,network,0,0,Actions on Objectives
+3933,4,network,0,0,Delivery
+1930,6,syscheck,0,0,Weaponization
+31295,3,network,0,0,Reconnaissance
+505,13,network,0,0,Actions on Objectives
+534,12,network,0,0,Actions on Objectives
+528,12,network,0,0,Actions on Objectives
+532,13,network,1,0,Actions on Objectives
+1974,3,syscheck,0,0,Weaponization
+1174,4,syscheck,0,0,Weaponization
+588,8,syscheck,1,0,Installation
+100020,10,network,1,0,Command & Control
+1035,5,syscheck,0,0,Weaponization
+3232,7,network,0,0,Delivery
+100425,14,network,1,0,Command & Control
+5790,5,auth,1,33,Exploitation
+3850,5,network,0,0,Delivery
+575,11,syscheck,0,0,Installation
+1686,6,syscheck,0,0,Weaponization
+100282,13,network,1,0,Command & Control
+1606,5,syscheck,0,0,Weaponization
+566,10,syscheck,0,0,Installation
+5712,7,auth,0,22,Exploitation
+100174,12,network,1,0,Command & Control
+31089,5,network,1,0,Reconnaissance
+100194,14,network,1,0,Command & Control
+549,13,network,0,0,Actions on Objectives
+1002,5,syscheck,0,0,Weaponization
+5735,7,auth,0,44,Exploitation
+532,14,network,0,0,Actions on Objectives
+5751,7,auth,1,18,Exploitation
+100463,13,network,1,0,Command & Control
+31237,3,network,0,0,Reconnaissance
+100017,10,network,1,0,Command & Control
+31229,5,network,0,0,Reconnaissance
+599,11,syscheck,0,0,Installation
+3547,6,network,0,0,Delivery
+3299,5,network,0,0,Delivery
+1049,6,syscheck,0,0,Weaponization
+557,11,syscheck,1,0,Installation
+31025,3,network,0,0,Reconnaissance
+5711,7,auth,1,48,Exploitation
+100228,12,network,1,0,Command & Control
+1591,5,syscheck,0,0,Weaponization
+3484,4,network,0,0,Delivery
+100254,13,network,1,0,Command & Control
+5743,5,auth,1,46,Exploitation
+100333,14,network,1,0,Command & Control
+31198,5,network,0,0,Reconnaissance
+5701,7,auth,1,7,Exploitation
+5775,7,auth,0,5,Exploitation
+31271,2,network,0,0,Reconnaissance
+31058,4,network,0,0,Reconnaissance
+540,14,network,1,0,Actions on Objectives
+3266,7,network,0,0,Delivery
+100180,13,network,1,0,Command & Control
+534,13,network,0,0,Actions on Objectives
+3289,4,network,0,0,Delivery
+3326,6,network,0,0,Delivery
+100102,13,network,1,0,Command & Control
+585,7,syscheck,1,0,Installation
+31313,5,network,1,0,Reconnaissance
+5749,8,auth,0,31,Exploitation
+31272,2,network,0,0,Reconnaissance
+581,8,syscheck,0,0,Installation
+31029,5,network,0,0,Reconnaissance
+31248,2,network,0,0,Reconnaissance
+5764,5,auth,0,8,Exploitation
+1461,3,syscheck,0,0,Weaponization
+5724,6,auth,0,11,Exploitation
+1140,6,syscheck,0,0,Weaponization
+1554,3,syscheck,0,0,Weaponization
+5713,6,auth,0,31,Exploitation
+1164,5,syscheck,0,0,Weaponization
+511,12,network,0,0,Actions on Objectives
+1771,4,syscheck,0,0,Weaponization
+5778,9,auth,1,20,Exploitation
+518,12,network,1,0,Actions on Objectives
+3529,5,network,0,0,Delivery
+31239,3,network,0,0,Reconnaissance
+527,12,network,0,0,Actions on Objectives
+1277,3,syscheck,0,0,Weaponization
+5712,5,auth,1,45,Exploitation
+100319,12,network,1,0,Command & Control
+545,13,network,0,0,Actions on Objectives
+511,12,network,0,0,Actions on Objectives
+31360,5,network,0,0,Reconnaissance
+31497,5,network,0,0,Reconnaissance
+100153,14,network,1,0,Command & Control
+5770,9,auth,0,12,Exploitation
+544,14,network,1,0,Actions on Objectives
+586,7,syscheck,1,0,Installation
+31261,5,network,1,0,Reconnaissance
+540,12,network,1,0,Actions on Objectives
+557,11,syscheck,0,0,Installation
+3859,5,network,0,0,Delivery
+3933,7,network,0,0,Delivery
+5776,5,auth,0,15,Exploitation
+31343,3,network,0,0,Reconnaissance
+1101,5,syscheck,0,0,Weaponization
+100324,12,network,1,0,Command & Control
+575,10,syscheck,0,0,Installation
+547,12,network,1,0,Actions on Objectives
+100439,11,network,1,0,Command & Control
+3283,5,network,0,0,Delivery
+578,7,syscheck,0,0,Installation
+31076,2,network,0,0,Reconnaissance
+513,14,network,1,0,Actions on Objectives
+581,9,syscheck,1,0,Installation
+100371,13,network,1,0,Command & Control
+516,13,network,1,0,Actions on Objectives
+3669,4,network,0,0,Delivery
+100021,13,network,1,0,Command & Control
+31251,4,network,1,0,Reconnaissance
+570,7,syscheck,1,0,Installation
+576,9,syscheck,1,0,Installation
+1622,3,syscheck,0,0,Weaponization
+31047,4,network,0,0,Reconnaissance
+31160,4,network,0,0,Reconnaissance
+522,14,network,1,0,Actions on Objectives
+100472,14,network,1,0,Command & Control
+547,12,network,1,0,Actions on Objectives
+31395,2,network,0,0,Reconnaissance
+5712,8,auth,0,8,Exploitation
+100033,13,network,1,0,Command & Control
+1385,3,syscheck,0,0,Weaponization
+529,13,network,0,0,Actions on Objectives
+525,13,network,1,0,Actions on Objectives
+5774,6,auth,1,27,Exploitation
+590,10,syscheck,1,0,Installation
+1944,5,syscheck,0,0,Weaponization
+100329,11,network,1,0,Command & Control
+100027,13,network,1,0,Command & Control
+594,8,syscheck,0,0,Installation
+595,11,syscheck,0,0,Installation
+1938,5,syscheck,0,0,Weaponization
+1014,5,syscheck,0,0,Weaponization
+31164,4,network,0,0,Reconnaissance
+3161,4,network,0,0,Delivery
+522,14,network,1,0,Actions on Objectives
+5738,8,auth,0,21,Exploitation
+3373,7,network,0,0,Delivery
+545,14,network,1,0,Actions on Objectives
+100102,10,network,1,0,Command & Control
+3349,4,network,0,0,Delivery
+555,10,syscheck,1,0,Installation
+100407,10,network,1,0,Command & Control
+1824,3,syscheck,0,0,Weaponization
+589,10,syscheck,0,0,Installation
+100410,12,network,1,0,Command & Control
+3158,5,network,0,0,Delivery
+31082,5,network,0,0,Reconnaissance
+31074,3,network,0,0,Reconnaissance
+100442,11,network,1,0,Command & Control
+3798,6,network,0,0,Delivery
+100244,14,network,1,0,Command & Control
+100093,11,network,1,0,Command & Control
+1986,6,syscheck,0,0,Weaponization
+507,14,network,1,0,Actions on Objectives
+3510,7,network,1,0,Delivery
+511,14,network,0,0,Actions on Objectives
+100479,10,network,1,0,Command & Control
+598,9,syscheck,1,0,Installation
+582,8,syscheck,0,0,Installation
+3580,4,network,0,0,Delivery
+557,11,syscheck,1,0,Installation
+31066,3,network,0,0,Reconnaissance
+3698,5,network,0,0,Delivery
+3038,7,network,0,0,Delivery
+31335,2,network,0,0,Reconnaissance
+586,10,syscheck,1,0,Installation
+1377,3,syscheck,0,0,Weaponization
+100239,11,network,1,0,Command & Control
+3912,4,network,0,0,Delivery
+5754,9,auth,0,31,Exploitation
+544,12,network,1,0,Actions on Objectives
+100467,14,network,1,0,Command & Control
+5765,7,auth,1,23,Exploitation
+586,8,syscheck,1,0,Installation
+100131,12,network,1,0,Command & Control
+538,13,network,0,0,Actions on Objectives
+502,14,network,0,0,Actions on Objectives
+1233,6,syscheck,0,0,Weaponization
+31315,4,network,0,0,Reconnaissance
+513,13,network,1,0,Actions on Objectives
+100461,10,network,1,0,Command & Control
+1275,5,syscheck,0,0,Weaponization
+100464,13,network,1,0,Command & Control
+5772,7,auth,1,37,Exploitation
+509,14,network,0,0,Actions on Objectives
+31048,5,network,0,0,Reconnaissance
+5722,6,auth,0,27,Exploitation
+31189,3,network,0,0,Reconnaissance
+522,12,network,0,0,Actions on Objectives
+3801,4,network,0,0,Delivery
+568,9,syscheck,1,0,Installation
+1806,3,syscheck,0,0,Weaponization
+1767,4,syscheck,0,0,Weaponization
+3927,4,network,0,0,Delivery
+3513,4,network,0,0,Delivery
+100311,12,network,1,0,Command & Control
+546,12,network,1,0,Actions on Objectives
+1461,6,syscheck,0,0,Weaponization
+100488,13,network,1,0,Command & Control
+517,12,network,0,0,Actions on Objectives
+5740,8,auth,0,34,Exploitation
+5745,6,auth,0,12,Exploitation
+504,12,network,0,0,Actions on Objectives
+5777,8,auth,1,29,Exploitation
+5767,9,auth,1,19,Exploitation
+587,10,syscheck,0,0,Installation
+5784,8,auth,0,39,Exploitation
+31200,2,network,0,0,Reconnaissance
+588,8,syscheck,0,0,Installation
+100378,10,network,1,0,Command & Control
+5778,5,auth,0,12,Exploitation
+100024,11,network,1,0,Command & Control
+3968,4,network,0,0,Delivery
+100206,12,network,1,0,Command & Control
+564,8,syscheck,1,0,Installation
+3103,5,network,0,0,Delivery
+3038,5,network,0,0,Delivery
+539,14,network,1,0,Actions on Objectives
+3818,6,network,1,0,Delivery
+524,12,network,0,0,Actions on Objectives
+1916,6,syscheck,0,0,Weaponization
+31227,3,network,0,0,Reconnaissance
+592,10,syscheck,1,0,Installation
+576,9,syscheck,0,0,Installation
+1434,5,syscheck,0,0,Weaponization
+3615,7,network,1,0,Delivery
+590,9,syscheck,1,0,Installation
+523,12,network,0,0,Actions on Objectives
+5722,5,auth,0,12,Exploitation
+501,13,network,0,0,Actions on Objectives
+100470,14,network,1,0,Command & Control
+100124,14,network,1,0,Command & Control
+5732,9,auth,0,27,Exploitation
+1130,3,syscheck,0,0,Weaponization
+594,11,syscheck,1,0,Installation
+31368,4,network,0,0,Reconnaissance
+31107,5,network,0,0,Reconnaissance
+557,9,syscheck,1,0,Installation
+3901,7,network,0,0,Delivery
+3764,5,network,0,0,Delivery
+31282,4,network,0,0,Reconnaissance
+580,10,syscheck,0,0,Installation
+3261,4,network,1,0,Delivery
+5773,9,auth,0,45,Exploitation
+1497,3,syscheck,0,0,Weaponization
+31279,2,network,0,0,Reconnaissance
+1827,3,syscheck,0,0,Weaponization
+1758,6,syscheck,0,0,Weaponization
+100277,12,network,1,0,Command & Control
+542,12,network,1,0,Actions on Objectives
+556,7,syscheck,1,0,Installation
+3325,7,network,0,0,Delivery
+536,12,network,1,0,Actions on Objectives
+1395,4,syscheck,0,0,Weaponization
+100219,12,network,1,0,Command & Control
+1850,3,syscheck,0,0,Weaponization
+1644,3,syscheck,0,0,Weaponization
+3027,5,network,0,0,Delivery
+31233,2,network,0,0,Reconnaissance
+5757,5,auth,1,29,Exploitation
+582,7,syscheck,1,0,Installation
+100022,13,network,1,0,Command & Control
+100205,12,network,1,0,Command & Control
+505,14,network,0,0,Actions on Objectives
+511,13,network,1,0,Actions on Objectives
+584,10,syscheck,1,0,Installation
+5721,7,auth,1,7,Exploitation
+100453,11,network,1,0,Command & Control
+1316,4,syscheck,0,0,Weaponization
+31337,4,network,0,0,Reconnaissance
+512,13,network,1,0,Actions on Objectives
+5781,5,auth,1,44,Exploitation
+3791,5,network,0,0,Delivery
+582,11,syscheck,1,0,Installation
+31461,3,network,0,0,Reconnaissance
+100121,13,network,1,0,Command & Control
+525,13,network,0,0,Actions on Objectives
+31462,5,network,0,0,Reconnaissance
+100315,11,network,1,0,Command & Control
+573,8,syscheck,0,0,Installation
+5724,6,auth,1,16,Exploitation
+5786,6,auth,0,34,Exploitation
+31163,5,network,1,0,Reconnaissance
+100345,11,network,1,0,Command & Control
+5764,8,auth,0,44,Exploitation
+31024,4,network,0,0,Reconnaissance
+100281,13,network,1,0,Command & Control
+529,13,network,1,0,Actions on Objectives
+3742,6,network,1,0,Delivery
+31077,3,network,0,0,Reconnaissance
+5777,8,auth,0,25,Exploitation
+5796,5,auth,0,48,Exploitation
+3810,6,network,0,0,Delivery
+1156,6,syscheck,0,0,Weaponization
+1114,6,syscheck,0,0,Weaponization
+1656,5,syscheck,0,0,Weaponization
+1879,4,syscheck,0,0,Weaponization
+31170,2,network,0,0,Reconnaissance
+100340,14,network,1,0,Command & Control
+593,11,syscheck,0,0,Installation
+567,11,syscheck,1,0,Installation
+5797,6,auth,0,28,Exploitation
+31037,5,network,0,0,Reconnaissance
+3954,4,network,1,0,Delivery
+517,14,network,1,0,Actions on Objectives
+100042,11,network,1,0,Command & Control
+540,14,network,0,0,Actions on Objectives
+5776,9,auth,0,8,Exploitation
+5735,9,auth,0,30,Exploitation
+514,14,network,1,0,Actions on Objectives
+3358,5,network,0,0,Delivery
+1349,3,syscheck,0,0,Weaponization
+31253,3,network,0,0,Reconnaissance
+3042,6,network,0,0,Delivery
+553,10,syscheck,1,0,Installation
+31461,4,network,1,0,Reconnaissance
+100397,12,network,1,0,Command & Control
+525,14,network,1,0,Actions on Objectives
+515,13,network,1,0,Actions on Objectives
+3095,5,network,1,0,Delivery
+100282,12,network,1,0,Command & Control
+31119,3,network,0,0,Reconnaissance
+31341,3,network,0,0,Reconnaissance
+3108,6,network,1,0,Delivery
+100073,11,network,1,0,Command & Control
+100332,14,network,1,0,Command & Control
+100424,14,network,1,0,Command & Control
+31190,2,network,0,0,Reconnaissance
+558,9,syscheck,0,0,Installation
+539,12,network,1,0,Actions on Objectives
+518,13,network,1,0,Actions on Objectives
+1509,5,syscheck,0,0,Weaponization
+100183,10,network,1,0,Command & Control
+3509,6,network,0,0,Delivery
+1080,4,syscheck,0,0,Weaponization
+5718,7,auth,1,23,Exploitation
+31434,4,network,0,0,Reconnaissance
+3068,5,network,0,0,Delivery
+1903,4,syscheck,0,0,Weaponization
+5741,9,auth,0,46,Exploitation
+3499,4,network,0,0,Delivery
+552,9,syscheck,0,0,Installation
+1684,4,syscheck,0,0,Weaponization
+548,14,network,1,0,Actions on Objectives
+31488,4,network,0,0,Reconnaissance
+31215,2,network,0,0,Reconnaissance
+515,14,network,1,0,Actions on Objectives
+524,13,network,0,0,Actions on Objectives
+544,12,network,0,0,Actions on Objectives
+532,12,network,0,0,Actions on Objectives
+31235,3,network,0,0,Reconnaissance
+1027,6,syscheck,0,0,Weaponization
+505,14,network,1,0,Actions on Objectives
+5774,9,auth,0,22,Exploitation
+3898,5,network,0,0,Delivery
+579,11,syscheck,0,0,Installation
+5737,6,auth,0,42,Exploitation
+5720,5,auth,0,22,Exploitation
+31374,2,network,0,0,Reconnaissance
+5774,8,auth,0,13,Exploitation
+31313,4,network,0,0,Reconnaissance
+572,7,syscheck,0,0,Installation
+595,10,syscheck,0,0,Installation
+526,14,network,0,0,Actions on Objectives
+5775,7,auth,1,37,Exploitation
+5794,6,auth,0,39,Exploitation
+530,13,network,1,0,Actions on Objectives
+590,7,syscheck,1,0,Installation
+514,12,network,1,0,Actions on Objectives
+100271,11,network,1,0,Command & Control
+1141,5,syscheck,0,0,Weaponization
+100097,13,network,1,0,Command & Control
+595,9,syscheck,1,0,Installation
+100235,13,network,1,0,Command & Control
+532,14,network,1,0,Actions on Objectives
+31385,2,network,0,0,Reconnaissance
+591,10,syscheck,0,0,Installation
+100354,13,network,1,0,Command & Control
+538,13,network,1,0,Actions on Objectives
+5750,9,auth,0,13,Exploitation
+100012,12,network,1,0,Command & Control
+100219,13,network,1,0,Command & Control
+5701,6,auth,0,49,Exploitation
+1497,3,syscheck,0,0,Weaponization
+100192,14,network,1,0,Command & Control
+1974,6,syscheck,0,0,Weaponization
+1042,3,syscheck,0,0,Weaponization
+513,13,network,0,0,Actions on Objectives
+100431,14,network,1,0,Command & Control
+518,14,network,0,0,Actions on Objectives
+586,9,syscheck,1,0,Installation
+31215,5,network,0,0,Reconnaissance
+1344,5,syscheck,0,0,Weaponization
+5777,6,auth,0,20,Exploitation
+5714,6,auth,0,26,Exploitation
+100373,13,network,1,0,Command & Control
+1311,4,syscheck,0,0,Weaponization
+514,12,network,1,0,Actions on Objectives
+551,10,syscheck,1,0,Installation
+31181,4,network,0,0,Reconnaissance
+5746,7,auth,0,33,Exploitation
+31199,2,network,1,0,Reconnaissance
+5785,6,auth,0,16,Exploitation
+3856,5,network,1,0,Delivery
+3929,6,network,1,0,Delivery
+506,12,network,0,0,Actions on Objectives
+5759,8,auth,0,28,Exploitation
+1380,4,syscheck,0,0,Weaponization
+100345,11,network,1,0,Command & Control
+1016,3,syscheck,0,0,Weaponization
+100257,14,network,1,0,Command & Control
+3968,6,network,0,0,Delivery
+100008,10,network,1,0,Command & Control
+3983,4,network,0,0,Delivery
+542,14,network,1,0,Actions on Objectives
+3958,7,network,0,0,Delivery
+505,12,network,0,0,Actions on Objectives
+3908,6,network,0,0,Delivery
+31464,5,network,0,0,Reconnaissance
+100263,10,network,1,0,Command & Control
+567,10,syscheck,1,0,Installation
+1769,4,syscheck,0,0,Weaponization
+3525,7,network,1,0,Delivery
+561,10,syscheck,1,0,Installation
+100216,13,network,1,0,Command & Control
+1035,4,syscheck,0,0,Weaponization
+3768,4,network,1,0,Delivery
+100068,12,network,1,0,Command & Control
+545,13,network,0,0,Actions on Objectives
+31463,5,network,0,0,Reconnaissance
+526,12,network,1,0,Actions on Objectives
+1177,3,syscheck,0,0,Weaponization
+1567,4,syscheck,0,0,Weaponization
+100205,10,network,1,0,Command & Control
+5703,6,auth,0,5,Exploitation
+1188,6,syscheck,0,0,Weaponization
+1009,5,syscheck,0,0,Weaponization
+1444,6,syscheck,0,0,Weaponization
+3551,4,network,0,0,Delivery
+5770,5,auth,0,38,Exploitation
+5722,7,auth,1,17,Exploitation
+3563,6,network,0,0,Delivery
+576,10,syscheck,0,0,Installation
+589,9,syscheck,0,0,Installation
+5740,9,auth,0,26,Exploitation
+1201,4,syscheck,0,0,Weaponization
+5728,5,auth,1,30,Exploitation
+595,9,syscheck,0,0,Installation
+31429,5,network,1,0,Reconnaissance
+31103,5,network,0,0,Reconnaissance
+3379,6,network,0,0,Delivery
+555,8,syscheck,0,0,Installation
+31239,3,network,0,0,Reconnaissance
+511,14,network,1,0,Actions on Objectives
+100270,14,network,1,0,Command & Control
+5776,8,auth,0,35,Exploitation
+1063,3,syscheck,0,0,Weaponization
+3008,6,network,0,0,Delivery
+100297,11,network,1,0,Command & Control
+100072,13,network,1,0,Command & Control
+3020,5,network,0,0,Delivery
+508,12,network,1,0,Actions on Objectives
+589,9,syscheck,1,0,Installation
+1832,4,syscheck,0,0,Weaponization
+100181,13,network,1,0,Command & Control
+100260,10,network,1,0,Command & Control
+100473,14,network,1,0,Command & Control
+100159,12,network,1,0,Command & Control
+1494,5,syscheck,0,0,Weaponization
+533,14,network,1,0,Actions on Objectives
+3619,7,network,0,0,Delivery
+1307,3,syscheck,0,0,Weaponization
+3505,4,network,0,0,Delivery
+100420,12,network,1,0,Command & Control
+3222,4,network,0,0,Delivery
+5797,8,auth,0,8,Exploitation
+5708,6,auth,0,8,Exploitation
+31058,2,network,0,0,Reconnaissance
+568,11,syscheck,0,0,Installation
+599,7,syscheck,1,0,Installation
+100133,14,network,1,0,Command & Control
+507,13,network,1,0,Actions on Objectives
+31351,3,network,0,0,Reconnaissance
+579,10,syscheck,0,0,Installation
+549,13,network,1,0,Actions on Objectives
+513,14,network,1,0,Actions on Objectives
+590,11,syscheck,0,0,Installation
+578,9,syscheck,0,0,Installation
+100351,13,network,1,0,Command & Control
+518,13,network,1,0,Actions on Objectives
+31203,2,network,0,0,Reconnaissance
+1475,5,syscheck,0,0,Weaponization
+31209,4,network,0,0,Reconnaissance
+100055,11,network,1,0,Command & Control
+1529,6,syscheck,0,0,Weaponization
+516,14,network,1,0,Actions on Objectives
+1521,3,syscheck,0,0,Weaponization
+552,9,syscheck,1,0,Installation
+3965,5,network,1,0,Delivery
+3017,4,network,0,0,Delivery
+100463,13,network,1,0,Command & Control
+3171,6,network,0,0,Delivery
+5796,6,auth,1,49,Exploitation
+100097,12,network,1,0,Command & Control
+100343,13,network,1,0,Command & Control
+31360,2,network,0,0,Reconnaissance
+1786,5,syscheck,0,0,Weaponization
+31402,5,network,0,0,Reconnaissance
+1982,6,syscheck,0,0,Weaponization
+5703,8,auth,0,48,Exploitation
+539,12,network,0,0,Actions on Objectives
+560,9,syscheck,0,0,Installation
+5771,5,auth,1,22,Exploitation
+3939,7,network,0,0,Delivery
+549,13,network,0,0,Actions on Objectives
+1669,4,syscheck,0,0,Weaponization
+1030,6,syscheck,0,0,Weaponization
+569,7,syscheck,0,0,Installation
+541,12,network,1,0,Actions on Objectives
+3370,7,network,1,0,Delivery
+502,14,network,1,0,Actions on Objectives
+556,8,syscheck,1,0,Installation
+5735,9,auth,0,13,Exploitation
+3598,5,network,1,0,Delivery
+1706,5,syscheck,0,0,Weaponization
+1506,5,syscheck,0,0,Weaponization
+1910,5,syscheck,0,0,Weaponization
+3542,7,network,0,0,Delivery
+31211,5,network,0,0,Reconnaissance
+3859,4,network,0,0,Delivery
+1553,4,syscheck,0,0,Weaponization
+1227,4,syscheck,0,0,Weaponization
+1844,5,syscheck,0,0,Weaponization
+569,8,syscheck,0,0,Installation
+100477,11,network,1,0,Command & Control
+1677,5,syscheck,0,0,Weaponization
+5773,5,auth,1,23,Exploitation
+31471,5,network,0,0,Reconnaissance
+1890,6,syscheck,0,0,Weaponization
+5727,6,auth,0,13,Exploitation
+561,11,syscheck,0,0,Installation
+539,14,network,0,0,Actions on Objectives
+1408,3,syscheck,0,0,Weaponization
+100260,12,network,1,0,Command & Control
+3007,4,network,0,0,Delivery
+31104,4,network,0,0,Reconnaissance
+514,12,network,0,0,Actions on Objectives
+505,14,network,0,0,Actions on Objectives
+31091,2,network,0,0,Reconnaissance
+530,14,network,0,0,Actions on Objectives
+1618,5,syscheck,0,0,Weaponization
+3061,6,network,1,0,Delivery
+3659,5,network,0,0,Delivery
+1888,5,syscheck,0,0,Weaponization
+509,12,network,0,0,Actions on Objectives
+100499,14,network,1,0,Command & Control
+1012,5,syscheck,0,0,Weaponization
+549,14,network,0,0,Actions on Objectives
+5766,9,auth,0,8,Exploitation
+31078,2,network,0,0,Reconnaissance
+518,14,network,0,0,Actions on Objectives
+518,12,network,1,0,Actions on Objectives
+5711,9,auth,1,26,Exploitation
+100171,13,network,1,0,Command & Control
+5790,7,auth,1,45,Exploitation
+1806,3,syscheck,0,0,Weaponization
+31363,2,network,0,0,Reconnaissance
+531,12,network,1,0,Actions on Objectives
+578,7,syscheck,1,0,Installation
+509,13,network,1,0,Actions on Objectives
+31406,5,network,0,0,Reconnaissance
+31350,4,network,0,0,Reconnaissance
+100124,14,network,1,0,Command & Control
+549,13,network,0,0,Actions on Objectives
+570,8,syscheck,1,0,Installation
+553,10,syscheck,0,0,Installation
+1737,4,syscheck,0,0,Weaponization
+519,13,network,1,0,Actions on Objectives
+3776,6,network,0,0,Delivery
+3958,7,network,0,0,Delivery
+545,12,network,0,0,Actions on Objectives
+535,12,network,1,0,Actions on Objectives
+3993,6,network,0,0,Delivery
+31492,4,network,0,0,Reconnaissance
+563,9,syscheck,1,0,Installation
+5707,9,auth,1,8,Exploitation
+100399,13,network,1,0,Command & Control
+100118,10,network,1,0,Command & Control
+505,14,network,0,0,Actions on Objectives
+552,9,syscheck,1,0,Installation
+1369,3,syscheck,0,0,Weaponization
+3905,4,network,0,0,Delivery
+561,7,syscheck,0,0,Installation
+5756,9,auth,0,40,Exploitation
+596,10,syscheck,0,0,Installation
+5750,9,auth,1,10,Exploitation
+31448,5,network,0,0,Reconnaissance
+100064,11,network,1,0,Command & Control
+3258,5,network,0,0,Delivery
+100190,13,network,1,0,Command & Control
+551,8,syscheck,1,0,Installation
+1086,4,syscheck,0,0,Weaponization
+100150,13,network,1,0,Command & Control
+31029,5,network,0,0,Reconnaissance
+531,12,network,1,0,Actions on Objectives
+31171,4,network,0,0,Reconnaissance
+540,12,network,1,0,Actions on Objectives
+5742,8,auth,0,23,Exploitation
+504,14,network,0,0,Actions on Objectives
+599,11,syscheck,1,0,Installation
+5747,8,auth,0,14,Exploitation
+100085,10,network,1,0,Command & Control
+597,8,syscheck,1,0,Installation
+511,13,network,1,0,Actions on Objectives
+1297,6,syscheck,0,0,Weaponization
+580,9,syscheck,1,0,Installation
+558,9,syscheck,0,0,Installation
+5752,6,auth,0,12,Exploitation
+3366,7,network,0,0,Delivery
+100054,10,network,1,0,Command & Control
+1445,6,syscheck,0,0,Weaponization
+547,12,network,1,0,Actions on Objectives
+31475,3,network,0,0,Reconnaissance
+560,11,syscheck,0,0,Installation
+517,12,network,0,0,Actions on Objectives
+100000,11,network,1,0,Command & Control
+100068,12,network,1,0,Command & Control
+31348,4,network,1,0,Reconnaissance
+100436,13,network,1,0,Command & Control
+5781,6,auth,0,27,Exploitation
+576,7,syscheck,0,0,Installation
+599,9,syscheck,0,0,Installation
+1377,4,syscheck,0,0,Weaponization
+505,14,network,1,0,Actions on Objectives
+1684,6,syscheck,0,0,Weaponization
+3613,4,network,0,0,Delivery
+1602,3,syscheck,0,0,Weaponization
+31230,2,network,0,0,Reconnaissance
+3306,6,network,0,0,Delivery
+3213,5,network,0,0,Delivery
+100066,14,network,1,0,Command & Control
+31027,5,network,0,0,Reconnaissance
+3716,4,network,0,0,Delivery
+570,9,syscheck,0,0,Installation
+100165,10,network,1,0,Command & Control
+3232,4,network,0,0,Delivery
+506,14,network,1,0,Actions on Objectives
+550,7,syscheck,0,0,Installation
+31391,2,network,0,0,Reconnaissance
+31274,5,network,0,0,Reconnaissance
+100334,13,network,1,0,Command & Control
+543,14,network,0,0,Actions on Objectives
+100100,14,network,1,0,Command & Control
+1143,6,syscheck,0,0,Weaponization
+547,14,network,0,0,Actions on Objectives
+3044,4,network,0,0,Delivery
+527,14,network,0,0,Actions on Objectives
+100241,11,network,1,0,Command & Control
+3301,7,network,1,0,Delivery
+589,8,syscheck,0,0,Installation
+5781,6,auth,0,26,Exploitation
+3661,4,network,0,0,Delivery
+592,8,syscheck,0,0,Installation
+540,12,network,0,0,Actions on Objectives
+540,13,network,0,0,Actions on Objectives
+1131,4,syscheck,0,0,Weaponization
+5701,6,auth,0,18,Exploitation
+5788,6,auth,1,32,Exploitation
+545,12,network,0,0,Actions on Objectives
+536,13,network,0,0,Actions on Objectives
+31145,4,network,0,0,Reconnaissance
+526,12,network,1,0,Actions on Objectives
+1368,4,syscheck,0,0,Weaponization
+536,12,network,0,0,Actions on Objectives
+1033,5,syscheck,0,0,Weaponization
+502,12,network,1,0,Actions on Objectives
+100301,12,network,1,0,Command & Control
+31111,2,network,1,0,Reconnaissance
+31144,5,network,0,0,Reconnaissance
+1826,4,syscheck,0,0,Weaponization
+526,13,network,1,0,Actions on Objectives
+5721,8,auth,1,5,Exploitation
+3194,7,network,0,0,Delivery
+586,7,syscheck,0,0,Installation
+5763,7,auth,0,27,Exploitation
+526,14,network,0,0,Actions on Objectives
+507,13,network,1,0,Actions on Objectives
+541,13,network,1,0,Actions on Objectives
+542,13,network,0,0,Actions on Objectives
+534,14,network,1,0,Actions on Objectives
+31461,5,network,0,0,Reconnaissance
+31025,5,network,1,0,Reconnaissance
+100393,11,network,1,0,Command & Control
+575,10,syscheck,1,0,Installation
+31141,3,network,0,0,Reconnaissance
+5781,8,auth,0,21,Exploitation
+1785,4,syscheck,0,0,Weaponization
+3057,4,network,0,0,Delivery
+585,7,syscheck,1,0,Installation
+530,14,network,1,0,Actions on Objectives
+3820,7,network,0,0,Delivery
+571,10,syscheck,0,0,Installation
+1130,5,syscheck,0,0,Weaponization
+5739,5,auth,1,12,Exploitation
+1168,4,syscheck,0,0,Weaponization
+3995,6,network,0,0,Delivery
+588,7,syscheck,1,0,Installation
+5709,6,auth,0,28,Exploitation
+100424,10,network,1,0,Command & Control
+31108,5,network,0,0,Reconnaissance
+31362,4,network,0,0,Reconnaissance
+552,11,syscheck,0,0,Installation
+100058,13,network,1,0,Command & Control
+100385,14,network,1,0,Command & Control
+539,12,network,0,0,Actions on Objectives
+5767,9,auth,0,24,Exploitation
+31214,2,network,0,0,Reconnaissance
+31320,3,network,0,0,Reconnaissance
+533,13,network,0,0,Actions on Objectives
+3341,6,network,0,0,Delivery
+502,12,network,1,0,Actions on Objectives
+3364,6,network,0,0,Delivery
+3078,4,network,1,0,Delivery
+1031,5,syscheck,0,0,Weaponization
+508,12,network,1,0,Actions on Objectives
+100067,13,network,1,0,Command & Control
+5713,8,auth,1,35,Exploitation
+31371,4,network,0,0,Reconnaissance
+31031,2,network,0,0,Reconnaissance
+516,12,network,0,0,Actions on Objectives
+559,9,syscheck,0,0,Installation
+3219,4,network,1,0,Delivery
+5776,6,auth,0,49,Exploitation
+31070,5,network,0,0,Reconnaissance
+5780,8,auth,0,15,Exploitation
+503,14,network,1,0,Actions on Objectives
+5790,6,auth,0,24,Exploitation
+578,7,syscheck,0,0,Installation
+3137,4,network,0,0,Delivery
+582,8,syscheck,0,0,Installation
+550,7,syscheck,1,0,Installation
+5714,8,auth,1,26,Exploitation
+1173,4,syscheck,0,0,Weaponization
+31249,2,network,0,0,Reconnaissance
+542,14,network,1,0,Actions on Objectives
+1165,5,syscheck,0,0,Weaponization
+3924,7,network,0,0,Delivery
+3998,6,network,0,0,Delivery
+536,12,network,1,0,Actions on Objectives
+5786,9,auth,0,35,Exploitation
+1817,3,syscheck,0,0,Weaponization
+1377,4,syscheck,0,0,Weaponization
+3695,7,network,0,0,Delivery
+31208,5,network,0,0,Reconnaissance
+100007,14,network,1,0,Command & Control
+1735,5,syscheck,0,0,Weaponization
+100489,13,network,1,0,Command & Control
+5738,8,auth,1,30,Exploitation
+31291,4,network,0,0,Reconnaissance
+511,12,network,1,0,Actions on Objectives
+1920,6,syscheck,0,0,Weaponization
+568,10,syscheck,1,0,Installation
+31102,5,network,0,0,Reconnaissance
+31044,5,network,0,0,Reconnaissance
+508,14,network,0,0,Actions on Objectives
+1638,3,syscheck,0,0,Weaponization
+5771,9,auth,0,23,Exploitation
+580,10,syscheck,0,0,Installation
+1770,3,syscheck,0,0,Weaponization
+5754,9,auth,1,35,Exploitation
+516,14,network,0,0,Actions on Objectives
+5702,7,auth,0,33,Exploitation
+1445,6,syscheck,0,0,Weaponization
+100013,12,network,1,0,Command & Control
+5757,6,auth,1,35,Exploitation
+584,8,syscheck,1,0,Installation
+5713,9,auth,1,28,Exploitation
+594,7,syscheck,1,0,Installation
+5774,6,auth,0,34,Exploitation
+505,14,network,0,0,Actions on Objectives
+539,12,network,0,0,Actions on Objectives
+3161,6,network,0,0,Delivery
+3072,4,network,1,0,Delivery
+502,13,network,0,0,Actions on Objectives
+3389,7,network,0,0,Delivery
+574,9,syscheck,0,0,Installation
+529,14,network,1,0,Actions on Objectives
+522,12,network,0,0,Actions on Objectives
+31419,5,network,0,0,Reconnaissance
+545,12,network,1,0,Actions on Objectives
+517,12,network,1,0,Actions on Objectives
+5715,6,auth,0,20,Exploitation
+510,13,network,0,0,Actions on Objectives
+100380,14,network,1,0,Command & Control
+5737,8,auth,0,21,Exploitation
+31031,5,network,0,0,Reconnaissance
+542,13,network,1,0,Actions on Objectives
+1622,5,syscheck,0,0,Weaponization
+509,12,network,1,0,Actions on Objectives
+1378,3,syscheck,0,0,Weaponization
+1338,4,syscheck,0,0,Weaponization
+564,8,syscheck,1,0,Installation
+599,11,syscheck,1,0,Installation
+1666,3,syscheck,0,0,Weaponization
+31398,5,network,0,0,Reconnaissance
+590,11,syscheck,0,0,Installation
+100050,13,network,1,0,Command & Control
+5780,7,auth,0,18,Exploitation
+31204,2,network,0,0,Reconnaissance
+31144,5,network,0,0,Reconnaissance
+100245,12,network,1,0,Command & Control
+31258,3,network,0,0,Reconnaissance
+551,8,syscheck,0,0,Installation
+31349,5,network,0,0,Reconnaissance
+3792,5,network,0,0,Delivery
+31392,4,network,0,0,Reconnaissance
+1824,3,syscheck,0,0,Weaponization
+561,8,syscheck,1,0,Installation
+538,12,network,0,0,Actions on Objectives
+3147,6,network,1,0,Delivery
+100340,13,network,1,0,Command & Control
+3112,6,network,0,0,Delivery
+522,14,network,1,0,Actions on Objectives
+1908,6,syscheck,0,0,Weaponization
+5781,5,auth,0,40,Exploitation
+3656,7,network,0,0,Delivery
+3696,4,network,0,0,Delivery
+501,13,network,0,0,Actions on Objectives
+586,10,syscheck,0,0,Installation
+1188,6,syscheck,0,0,Weaponization
+3595,5,network,0,0,Delivery
+576,9,syscheck,0,0,Installation
+100010,11,network,1,0,Command & Control
+519,14,network,0,0,Actions on Objectives
+570,8,syscheck,0,0,Installation
+5776,6,auth,1,29,Exploitation
+576,10,syscheck,0,0,Installation
+31421,4,network,1,0,Reconnaissance
+31020,3,network,0,0,Reconnaissance
+547,14,network,1,0,Actions on Objectives
+31195,5,network,0,0,Reconnaissance
+5764,5,auth,0,5,Exploitation
+1309,5,syscheck,0,0,Weaponization
+505,13,network,0,0,Actions on Objectives
+5722,7,auth,0,12,Exploitation
+524,14,network,0,0,Actions on Objectives
+1154,5,syscheck,0,0,Weaponization
+5780,7,auth,0,19,Exploitation
+1493,4,syscheck,0,0,Weaponization
+3903,6,network,0,0,Delivery
+597,11,syscheck,1,0,Installation
+5722,9,auth,0,24,Exploitation
+5756,9,auth,1,37,Exploitation
+5759,8,auth,0,21,Exploitation
+5713,7,auth,0,7,Exploitation
+31299,5,network,0,0,Reconnaissance
+1769,4,syscheck,0,0,Weaponization
+553,7,syscheck,0,0,Installation
+100423,14,network,1,0,Command & Control
+5737,9,auth,1,33,Exploitation
+5734,8,auth,1,27,Exploitation
+545,14,network,1,0,Actions on Objectives
+5707,6,auth,0,25,Exploitation
+547,12,network,1,0,Actions on Objectives
+5737,7,auth,0,27,Exploitation
+520,12,network,0,0,Actions on Objectives
+525,14,network,1,0,Actions on Objectives
+521,14,network,0,0,Actions on Objectives
+1541,4,syscheck,0,0,Weaponization
+100105,11,network,1,0,Command & Control
+100329,11,network,1,0,Command & Control
+506,12,network,0,0,Actions on Objectives
+100017,14,network,1,0,Command & Control
+31487,5,network,0,0,Reconnaissance
+31101,4,network,0,0,Reconnaissance
+539,14,network,1,0,Actions on Objectives
+534,13,network,1,0,Actions on Objectives
+31318,5,network,0,0,Reconnaissance
+531,12,network,1,0,Actions on Objectives
+5778,6,auth,0,44,Exploitation
+100475,12,network,1,0,Command & Control
+100317,10,network,1,0,Command & Control
+550,7,syscheck,1,0,Installation
+582,9,syscheck,0,0,Installation
+528,13,network,0,0,Actions on Objectives
+100089,13,network,1,0,Command & Control
+3944,4,network,0,0,Delivery
+5724,8,auth,0,37,Exploitation
+516,13,network,0,0,Actions on Objectives
+5757,5,auth,0,17,Exploitation
+5706,7,auth,1,37,Exploitation
+31339,5,network,0,0,Reconnaissance
+1801,5,syscheck,0,0,Weaponization
+573,9,syscheck,0,0,Installation
+508,12,network,0,0,Actions on Objectives
+5712,7,auth,0,47,Exploitation
+5706,6,auth,0,47,Exploitation
+1740,3,syscheck,0,0,Weaponization
+593,8,syscheck,1,0,Installation
+3274,7,network,0,0,Delivery
+536,13,network,1,0,Actions on Objectives
+5792,9,auth,1,41,Exploitation
+100057,11,network,1,0,Command & Control
+5758,7,auth,0,16,Exploitation
+533,13,network,0,0,Actions on Objectives
+100086,14,network,1,0,Command & Control
+31445,5,network,0,0,Reconnaissance
+591,7,syscheck,0,0,Installation
+507,14,network,1,0,Actions on Objectives
+1034,3,syscheck,0,0,Weaponization
+31159,5,network,0,0,Reconnaissance
+576,11,syscheck,1,0,Installation
+1364,5,syscheck,0,0,Weaponization
+1365,4,syscheck,0,0,Weaponization
+100331,12,network,1,0,Command & Control
+31124,2,network,0,0,Reconnaissance
+5739,7,auth,0,48,Exploitation
+571,8,syscheck,1,0,Installation
+3655,5,network,0,0,Delivery
+1514,6,syscheck,0,0,Weaponization
+100388,11,network,1,0,Command & Control
+5728,6,auth,0,9,Exploitation
+576,7,syscheck,0,0,Installation
+573,10,syscheck,1,0,Installation
+31052,3,network,0,0,Reconnaissance
+1449,5,syscheck,0,0,Weaponization
+524,14,network,0,0,Actions on Objectives
+31363,3,network,0,0,Reconnaissance
+569,11,syscheck,1,0,Installation
+5771,8,auth,0,25,Exploitation
+577,9,syscheck,0,0,Installation
+503,14,network,0,0,Actions on Objectives
+3124,6,network,1,0,Delivery
+597,8,syscheck,1,0,Installation
+31155,3,network,0,0,Reconnaissance
+3900,4,network,0,0,Delivery
+3167,4,network,0,0,Delivery
+1481,6,syscheck,0,0,Weaponization
+580,9,syscheck,0,0,Installation
+31405,3,network,0,0,Reconnaissance
+1047,3,syscheck,0,0,Weaponization
+31234,2,network,0,0,Reconnaissance
+3172,5,network,1,0,Delivery
+100039,11,network,1,0,Command & Control
+528,14,network,1,0,Actions on Objectives
+3525,7,network,0,0,Delivery
+510,13,network,0,0,Actions on Objectives
+1158,3,syscheck,0,0,Weaponization
+100471,10,network,1,0,Command & Control
+5714,9,auth,1,31,Exploitation
+5711,7,auth,1,27,Exploitation
+1646,4,syscheck,0,0,Weaponization
+588,9,syscheck,0,0,Installation
+3941,7,network,0,0,Delivery
+31495,4,network,0,0,Reconnaissance
+596,8,syscheck,1,0,Installation
+100137,13,network,1,0,Command & Control
+31301,4,network,0,0,Reconnaissance
+5796,8,auth,0,42,Exploitation
+100025,14,network,1,0,Command & Control
+3449,6,network,0,0,Delivery
+3368,5,network,0,0,Delivery
+3209,7,network,1,0,Delivery
+31389,3,network,0,0,Reconnaissance
+100114,12,network,1,0,Command & Control
+31226,4,network,0,0,Reconnaissance
+100241,10,network,1,0,Command & Control
+589,8,syscheck,1,0,Installation
+31118,3,network,0,0,Reconnaissance
+1482,3,syscheck,0,0,Weaponization
+5782,5,auth,0,14,Exploitation
+595,11,syscheck,0,0,Installation
+100306,14,network,1,0,Command & Control
+1374,5,syscheck,0,0,Weaponization
+1948,5,syscheck,0,0,Weaponization
+574,9,syscheck,1,0,Installation
+5789,9,auth,0,22,Exploitation
+31141,5,network,0,0,Reconnaissance
+533,13,network,0,0,Actions on Objectives
+3340,5,network,0,0,Delivery
+5753,8,auth,0,11,Exploitation
+100120,11,network,1,0,Command & Control
+559,9,syscheck,0,0,Installation
+100122,13,network,1,0,Command & Control
+100074,14,network,1,0,Command & Control
+100224,12,network,1,0,Command & Control
+523,13,network,0,0,Actions on Objectives
+5761,7,auth,1,28,Exploitation
+100417,13,network,1,0,Command & Control
+31009,3,network,0,0,Reconnaissance
+3037,6,network,0,0,Delivery
+5709,9,auth,0,7,Exploitation
+31132,3,network,1,0,Reconnaissance
+1569,3,syscheck,0,0,Weaponization
+550,9,syscheck,1,0,Installation
+1319,3,syscheck,0,0,Weaponization
+31328,5,network,0,0,Reconnaissance
+556,9,syscheck,0,0,Installation
+5778,6,auth,0,22,Exploitation
+100241,11,network,1,0,Command & Control
+100369,10,network,1,0,Command & Control
+502,13,network,1,0,Actions on Objectives
+100060,13,network,1,0,Command & Control
+565,11,syscheck,0,0,Installation
+100485,11,network,1,0,Command & Control
+100358,10,network,1,0,Command & Control
+1058,3,syscheck,0,0,Weaponization
+5789,5,auth,0,8,Exploitation
+571,9,syscheck,1,0,Installation
+598,9,syscheck,1,0,Installation
+572,7,syscheck,1,0,Installation
+31150,2,network,0,0,Reconnaissance
+1645,3,syscheck,0,0,Weaponization
+100240,14,network,1,0,Command & Control
+5703,9,auth,0,49,Exploitation
+1746,6,syscheck,0,0,Weaponization
+31236,2,network,0,0,Reconnaissance
+589,7,syscheck,0,0,Installation
+558,8,syscheck,1,0,Installation
+3627,4,network,0,0,Delivery
+100441,12,network,1,0,Command & Control
+3754,7,network,0,0,Delivery
+595,8,syscheck,0,0,Installation
+1512,4,syscheck,0,0,Weaponization
+31037,3,network,0,0,Reconnaissance
+100337,10,network,1,0,Command & Control
+100183,12,network,1,0,Command & Control
+31382,5,network,0,0,Reconnaissance
+31295,2,network,0,0,Reconnaissance
+31395,2,network,1,0,Reconnaissance
+5753,5,auth,0,8,Exploitation
+100301,14,network,1,0,Command & Control
+31321,5,network,0,0,Reconnaissance
+535,13,network,1,0,Actions on Objectives
+31360,5,network,0,0,Reconnaissance
+100128,10,network,1,0,Command & Control
+3231,6,network,0,0,Delivery
+31320,4,network,0,0,Reconnaissance
+100223,10,network,1,0,Command & Control
+100477,13,network,1,0,Command & Control
+543,12,network,1,0,Actions on Objectives
+31462,3,network,0,0,Reconnaissance
+5751,9,auth,0,5,Exploitation
+1913,5,syscheck,0,0,Weaponization
+1816,6,syscheck,0,0,Weaponization
+100085,11,network,1,0,Command & Control
+1392,3,syscheck,0,0,Weaponization
+542,13,network,1,0,Actions on Objectives
+100160,10,network,1,0,Command & Control
+3375,6,network,0,0,Delivery
+1142,5,syscheck,0,0,Weaponization
+5791,8,auth,1,14,Exploitation
+100184,12,network,1,0,Command & Control
+31490,3,network,0,0,Reconnaissance
+581,8,syscheck,0,0,Installation
+1526,3,syscheck,0,0,Weaponization
+3785,6,network,0,0,Delivery
+573,9,syscheck,1,0,Installation
+546,14,network,1,0,Actions on Objectives
+543,13,network,0,0,Actions on Objectives
+5763,5,auth,0,9,Exploitation
+557,8,syscheck,1,0,Installation
+100029,14,network,1,0,Command & Control
+504,14,network,0,0,Actions on Objectives
+559,11,syscheck,1,0,Installation
+1536,6,syscheck,0,0,Weaponization
+520,13,network,1,0,Actions on Objectives
+531,13,network,0,0,Actions on Objectives
+517,13,network,0,0,Actions on Objectives
+572,7,syscheck,1,0,Installation
+1693,6,syscheck,0,0,Weaponization
+31390,4,network,0,0,Reconnaissance
+538,13,network,0,0,Actions on Objectives
+3030,4,network,0,0,Delivery
+572,9,syscheck,1,0,Installation
+549,12,network,1,0,Actions on Objectives
+3219,4,network,0,0,Delivery
+31241,4,network,1,0,Reconnaissance
+3181,4,network,0,0,Delivery
+530,13,network,0,0,Actions on Objectives
+100287,11,network,1,0,Command & Control
+31391,3,network,0,0,Reconnaissance
+31403,5,network,0,0,Reconnaissance
+31199,5,network,0,0,Reconnaissance
+31104,2,network,0,0,Reconnaissance
+3276,4,network,0,0,Delivery
+553,7,syscheck,0,0,Installation
+31478,3,network,0,0,Reconnaissance
+3709,4,network,0,0,Delivery
+538,13,network,1,0,Actions on Objectives
+31379,4,network,0,0,Reconnaissance
+31091,2,network,0,0,Reconnaissance
+5719,5,auth,0,47,Exploitation
+31408,3,network,0,0,Reconnaissance
+511,14,network,1,0,Actions on Objectives
+31452,4,network,0,0,Reconnaissance
+566,9,syscheck,1,0,Installation
+3753,5,network,1,0,Delivery
+5718,7,auth,0,23,Exploitation
+3038,4,network,0,0,Delivery
+3942,7,network,0,0,Delivery
+511,13,network,0,0,Actions on Objectives
+3298,5,network,0,0,Delivery
+31145,2,network,0,0,Reconnaissance
+594,11,syscheck,0,0,Installation
+587,7,syscheck,0,0,Installation
+5796,6,auth,1,28,Exploitation
+549,12,network,1,0,Actions on Objectives
+559,7,syscheck,0,0,Installation
+514,13,network,1,0,Actions on Objectives
+100228,11,network,1,0,Command & Control
+5703,9,auth,0,20,Exploitation
+31473,5,network,0,0,Reconnaissance
+5755,6,auth,0,40,Exploitation
+537,13,network,1,0,Actions on Objectives
+599,9,syscheck,0,0,Installation
+100096,11,network,1,0,Command & Control
+100130,14,network,1,0,Command & Control
+526,12,network,0,0,Actions on Objectives
+521,14,network,1,0,Actions on Objectives
+505,13,network,1,0,Actions on Objectives
+31210,4,network,0,0,Reconnaissance
+5786,5,auth,0,33,Exploitation
+517,12,network,0,0,Actions on Objectives
+100131,10,network,1,0,Command & Control
+31122,4,network,0,0,Reconnaissance
+514,13,network,0,0,Actions on Objectives
+100401,11,network,1,0,Command & Control
+5719,7,auth,0,6,Exploitation
+3025,4,network,0,0,Delivery
+1242,6,syscheck,0,0,Weaponization
+5761,6,auth,0,24,Exploitation
+1408,6,syscheck,0,0,Weaponization
+31052,3,network,0,0,Reconnaissance
+5742,7,auth,0,16,Exploitation
+551,9,syscheck,1,0,Installation
+591,9,syscheck,1,0,Installation
+31378,2,network,0,0,Reconnaissance
+3077,6,network,0,0,Delivery
+1084,5,syscheck,0,0,Weaponization
+503,12,network,1,0,Actions on Objectives
+596,9,syscheck,1,0,Installation
+5794,9,auth,0,35,Exploitation
+529,12,network,0,0,Actions on Objectives
+100054,10,network,1,0,Command & Control
+5768,5,auth,0,31,Exploitation
+100332,13,network,1,0,Command & Control
+594,11,syscheck,1,0,Installation
+564,10,syscheck,0,0,Installation
+504,13,network,1,0,Actions on Objectives
+5731,6,auth,0,33,Exploitation
+574,11,syscheck,1,0,Installation
+5771,8,auth,0,24,Exploitation
+525,13,network,1,0,Actions on Objectives
+3932,4,network,0,0,Delivery
+3861,6,network,0,0,Delivery
+572,11,syscheck,1,0,Installation
+3667,5,network,0,0,Delivery
+1693,3,syscheck,0,0,Weaponization
+31142,3,network,0,0,Reconnaissance
+31442,2,network,0,0,Reconnaissance
+3287,6,network,0,0,Delivery
+3812,4,network,0,0,Delivery
+3665,4,network,0,0,Delivery
+31254,5,network,0,0,Reconnaissance
+100258,12,network,1,0,Command & Control
+557,9,syscheck,1,0,Installation
+3924,7,network,0,0,Delivery
+525,13,network,1,0,Actions on Objectives
+1056,5,syscheck,0,0,Weaponization
+100047,13,network,1,0,Command & Control
+31114,5,network,0,0,Reconnaissance
+5799,8,auth,1,44,Exploitation
+3656,4,network,1,0,Delivery
+100277,13,network,1,0,Command & Control
+3042,6,network,0,0,Delivery
+100344,13,network,1,0,Command & Control
+1880,3,syscheck,0,0,Weaponization
+100448,13,network,1,0,Command & Control
+588,7,syscheck,1,0,Installation
+100409,10,network,1,0,Command & Control
+5755,7,auth,0,40,Exploitation
+100072,10,network,1,0,Command & Control
+558,11,syscheck,1,0,Installation
+1874,6,syscheck,0,0,Weaponization
+569,10,syscheck,0,0,Installation
+579,8,syscheck,1,0,Installation
+573,11,syscheck,1,0,Installation
+1553,4,syscheck,0,0,Weaponization
+5707,9,auth,0,17,Exploitation
+520,13,network,1,0,Actions on Objectives
+589,8,syscheck,0,0,Installation
+31118,5,network,0,0,Reconnaissance
+5794,6,auth,0,29,Exploitation
+580,8,syscheck,0,0,Installation
+1370,5,syscheck,0,0,Weaponization
+100166,14,network,1,0,Command & Control

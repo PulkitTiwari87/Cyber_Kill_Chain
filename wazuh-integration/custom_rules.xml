@@ -1,0 +1,48 @@
+<!-- 
+  Custom Local Rules for Kill Chain Detection 
+  To be placed in /var/ossec/etc/rules/local_rules.xml in Wazuh Manager
+-->
+<group name="local,kill_chain,">
+
+  <!-- RECONNAISSANCE: Detect internal network scanning (e.g. Nmap) 
+       Assuming rule 31100 catches generalized scanning attempts -->
+  <rule id="31101" level="4">
+    <if_sid>31100</if_sid>
+    <match>nmap|Nmap|masscan|zmap</match>
+    <description>Kill Chain - Reconnaissance: Network scanner detected.</description>
+    <group>recon,scanning,mitre_t1595,</group>
+  </rule>
+
+  <!-- EXPLOITATION: High volume of failed SSH authentications -->
+  <rule id="5710" level="8" frequency="10" timeframe="60">
+    <if_matched_sid>5716</if_matched_sid> <!-- Base wazuh rule for SSH auth failure -->
+    <same_source_ip />
+    <description>Kill Chain - Exploitation: Potential Brute Force Attack detected from same IP.</description>
+    <group>authentication_failed,brute_force,mitre_t1110,</group>
+  </rule>
+
+  <!-- INSTALLATION: Critical file modifications via syscheck -->
+  <rule id="550" level="10">
+    <if_sid>550</if_sid> <!-- syscheck integrity checksum changed -->
+    <match>/etc/shadow|/etc/passwd|/bin/login|/root/.ssh/authorized_keys</match>
+    <description>Kill Chain - Installation: Critical system or authentication file modified.</description>
+    <group>syscheck,rootkit,mitre_t1543,</group>
+  </rule>
+
+  <!-- COMMAND & CONTROL: Suricata integration or DNS anomalous requests (using fake ID for demo) -->
+  <rule id="100100" level="12">
+    <if_group>suricata</if_group>
+    <match>C2|Trojan|Beacon</match>
+    <description>Kill Chain - Command &amp; Control: C2 Server communication detected.</description>
+    <group>c2,malware,mitre_t1071,</group>
+  </rule>
+
+  <!-- ACTIONS ON OBJECTIVES: Unexpected large network transfer (demo proxy rule) -->
+  <rule id="500" level="12">
+    <if_sid>500</if_sid>
+    <match>archive.tar.gz|backup_db.sql</match>
+    <description>Kill Chain - Actions on Objectives: Potential Data Exfiltration detected.</description>
+    <group>exfiltration,mitre_t1041,</group>
+  </rule>
+
+</group>
